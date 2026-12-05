@@ -29,9 +29,13 @@ services:
       # Motor del agente: 'auto' usa LLM si hay LLM_API_KEY; si no, reglas.
       - key: AGENT_ENGINE
         value: auto
+      # LLM compatible con OpenAI (aquí DeepSeek). Clave en el panel de Render.
       - key: LLM_API_KEY
         sync: false
       - key: LLM_MODEL
-        value: gpt-4o-mini
+        value: deepseek-flash
       - key: LLM_BASE_URL
-        value: https://api.openai.com/v1
+        value: https://api.deepseek.com
+      # DeepSeek activa "thinking" por defecto; lo desactivamos para respuestas rápidas.
+      - key: LLM_THINKING
+        value: disabled

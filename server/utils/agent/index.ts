@@ -20,7 +20,8 @@ function getEngine(): AgentEngine {
     return createLlmEngine({
       apiKey,
       model: process.env.LLM_MODEL || 'gpt-4o-mini',
-      baseUrl: (process.env.LLM_BASE_URL || 'https://api.openai.com/v1').replace(/\/$/, '')
+      baseUrl: (process.env.LLM_BASE_URL || 'https://api.openai.com/v1').replace(/\/$/, ''),
+      thinking: process.env.LLM_THINKING || undefined
     })
   }
   return rulesEngine

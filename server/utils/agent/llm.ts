@@ -11,6 +11,9 @@ interface LlmConfig {
   apiKey: string
   model: string
   baseUrl: string
+  // Modo "thinking" de proveedores tipo DeepSeek: 'enabled' | 'disabled'.
+  // Si se omite, no se envía y se usa el comportamiento por defecto del proveedor.
+  thinking?: string
 }
 
 const CABINS: CabinClass[] = ['economy', 'premium_economy', 'business', 'first']
@@ -52,22 +55,27 @@ export function createLlmEngine(config: LlmConfig): AgentEngine {
         'Be concise and warm. Never invent flights, prices, or offer ids.'
       ].join('\n')
 
+      const body: Record<string, unknown> = {
+        model: config.model,
+        temperature: 0.2,
+        response_format: { type: 'json_object' },
+        messages: [
+          { role: 'system', content: system },
+          ...ctx.history.slice(-8).map(m => ({ role: m.role, content: m.content })),
+          { role: 'user', content: ctx.message }
+        ]
+      }
+      // DeepSeek y compatibles activan "thinking" por defecto; desactivarlo agiliza
+      // la extracción JSON (LLM_THINKING=disabled). Con OpenAI se omite.
+      if (config.thinking) body.thinking = { type: config.thinking }
+
       const response = await fetch(`${config.baseUrl}/chat/completions`, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
           Authorization: `Bearer ${config.apiKey}`
         },
-        body: JSON.stringify({
-          model: config.model,
-          temperature: 0.2,
-          response_format: { type: 'json_object' },
-          messages: [
-            { role: 'system', content: system },
-            ...ctx.history.slice(-8).map(m => ({ role: m.role, content: m.content })),
-            { role: 'user', content: ctx.message }
-          ]
-        })
+        body: JSON.stringify(body)
       })
 
       if (!response.ok) throw new Error(`LLM respondió ${response.status}`)
