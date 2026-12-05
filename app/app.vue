@@ -39,6 +39,18 @@
           </NuxtLink>
         </nav>
       </div>
+      <div class="mx-auto mt-4 max-w-6xl px-4 text-center text-xs text-slate-600">
+        Spacefly ·
+        <a
+          href="https://www.solheisolutions.com"
+          class="transition hover:text-slate-400"
+          target="_blank"
+          rel="noopener"
+        >
+          Solhei Solutions
+        </a>
+        · KVK 42121863
+      </div>
     </footer>
   </div>
 </template>

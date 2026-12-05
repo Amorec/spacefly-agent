@@ -15,9 +15,9 @@ useHead({ title: 'Contacto — Spacefly' })
     <section class="mt-8 space-y-3 text-slate-300">
       <h2 class="text-lg font-semibold text-slate-100">Datos del prestador</h2>
       <ul class="space-y-1.5">
-        <li><span class="text-slate-500">Nombre comercial:</span> Spacefly</li>
-        <li><span class="text-slate-500">Forma jurídica:</span> Eenmanszaak (empresario individual)</li>
-        <li><span class="text-slate-500">KVK-nummer:</span> [TU KVK-NUMMER]</li>
+        <li><span class="text-slate-500">Marca:</span> Spacefly</li>
+        <li><span class="text-slate-500">Empresa:</span> Solhei Solutions (eenmanszaak)</li>
+        <li><span class="text-slate-500">KVK-nummer:</span> 42121863</li>
         <li><span class="text-slate-500">BTW (VAT):</span> NL[TU BTW-NUMMER]B01</li>
         <li><span class="text-slate-500">Dirección:</span> [TU DIRECCIÓN], Países Bajos</li>
         <li>
@@ -27,6 +27,12 @@ useHead({ title: 'Contacto — Spacefly' })
         <li>
           <span class="text-slate-500">Web:</span>
           <a class="text-sky-400 hover:underline" href="https://spacefly.io">https://spacefly.io</a>
+        </li>
+        <li>
+          <span class="text-slate-500">Empresa web:</span>
+          <a class="text-sky-400 hover:underline" href="https://www.solheisolutions.com">
+            www.solheisolutions.com
+          </a>
         </li>
       </ul>
     </section>

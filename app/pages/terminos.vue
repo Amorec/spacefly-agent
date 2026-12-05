@@ -11,10 +11,13 @@ useHead({ title: 'Términos y condiciones — Spacefly' })
     <section class="mt-8 space-y-3 text-slate-300">
       <h2 class="text-lg font-semibold text-slate-100">1. Identificación del prestador</h2>
       <p>
-        Este sitio web, Spacefly, es operado por una eenmanszaak registrada en los Países Bajos, con
-        KVK-nummer [TU KVK-NUMMER] y BTW-nummer NL[TU BTW-NUMMER]B01 (en adelante, «Spacefly»,
-        «nosotros»). Puedes contactarnos en
+        Este sitio web, Spacefly, es operado por Solhei Solutions (eenmanszaak), registrada en los
+        Países Bajos con KVK-nummer 42121863 y BTW-nummer NL[TU BTW-NUMMER]B01 (en adelante,
+        «Spacefly», «nosotros»). Puedes contactarnos en
         <a class="text-sky-400 hover:underline" href="mailto:info@spacefly.io">info@spacefly.io</a>.
+        Más información sobre la empresa en
+        <a class="text-sky-400 hover:underline" href="https://www.solheisolutions.com">
+          www.solheisolutions.com</a>.
       </p>
     </section>
 
