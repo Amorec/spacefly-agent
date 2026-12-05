@@ -112,5 +112,28 @@
     "rateLimit": "Te veel zoekopdrachten achter elkaar. Wacht een paar seconden en probeer het opnieuw.",
     "validation": "De zoekparameters zijn niet geldig.",
     "generic": "De zoekopdracht kon niet worden voltooid."
+  },
+  "checkout": {
+    "title": "Je boeking bevestigen",
+    "passenger": "Passagier {n}",
+    "titleField": "Aanhef",
+    "firstName": "Voornaam",
+    "lastName": "Achternaam",
+    "birthDate": "Geboortedatum",
+    "gender": "Geslacht",
+    "male": "Man",
+    "female": "Vrouw",
+    "email": "E-mail",
+    "phone": "Telefoon",
+    "confirm": "Boeking bevestigen",
+    "testNote": "Testmodus: er wordt geen echte betaling gedaan.",
+    "success": "Boeking bevestigd!",
+    "reference": "Boekingsreferentie",
+    "backHome": "Terug naar home",
+    "error": "We konden de boeking niet afronden.",
+    "missing": "Geen aanbod geselecteerd.",
+    "backToSearch": "Vluchten zoeken",
+    "titleMr": "Dhr.",
+    "titleMs": "Mevr."
   }
 }

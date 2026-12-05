@@ -71,3 +71,30 @@ export interface FlightProvider {
   /** Enlace de búsqueda del socio (solo proveedores de afiliado). */
   buildSearchUrl?(params: FlightSearchParams): string
 }
+
+// --- Reserva (creación de orden en Duffel) ---------------------------------
+
+/** Tratamiento del pasajero, tal como lo exige Duffel. */
+export type PassengerTitle = 'mr' | 'ms' | 'mrs' | 'miss' | 'dr'
+
+/** Datos de un pasajero necesarios para crear la orden. */
+export interface OrderPassenger {
+  title: PassengerTitle
+  givenName: string
+  familyName: string
+  /** Fecha de nacimiento en formato YYYY-MM-DD. */
+  bornOn: string
+  gender: 'm' | 'f'
+  email: string
+  phoneNumber: string
+}
+
+/** Confirmación de la reserva creada. */
+export interface OrderConfirmation {
+  id: string
+  /** Referencia de reserva de la aerolínea (PNR). */
+  bookingReference: string
+  totalAmount: number
+  currency: string
+  passengerCount: number
+}

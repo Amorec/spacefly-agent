@@ -112,5 +112,28 @@
     "rateLimit": "For mange søgninger i træk. Vent et par sekunder, og prøv igen.",
     "validation": "Søgeparametrene er ikke gyldige.",
     "generic": "Søgningen kunne ikke gennemføres."
+  },
+  "checkout": {
+    "title": "Bekræft din booking",
+    "passenger": "Passager {n}",
+    "titleField": "Titel",
+    "firstName": "Fornavn",
+    "lastName": "Efternavn",
+    "birthDate": "Fødselsdato",
+    "gender": "Køn",
+    "male": "Mand",
+    "female": "Kvinde",
+    "email": "E-mail",
+    "phone": "Telefon",
+    "confirm": "Bekræft booking",
+    "testNote": "Testtilstand: der gennemføres ingen rigtig betaling.",
+    "success": "Booking bekræftet!",
+    "reference": "Bookingreference",
+    "backHome": "Tilbage til forsiden",
+    "error": "Vi kunne ikke gennemføre bookingen.",
+    "missing": "Ingen tilbud valgt.",
+    "backToSearch": "Søg fly",
+    "titleMr": "Hr.",
+    "titleMs": "Fru"
   }
 }

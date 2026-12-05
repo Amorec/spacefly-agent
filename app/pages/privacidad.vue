@@ -40,8 +40,10 @@ useHead({ title: 'Política de privacidad — Spacefly' })
       <h2 class="text-lg font-semibold text-slate-100">4. Con quién compartimos los datos</h2>
       <p>
         Para completar una reserva compartimos los datos necesarios con aerolíneas y proveedores de
-        contenido, incluido nuestro proveedor tecnológico Duffel, y con los medios de pago. No
-        vendemos tus datos a terceros.
+        contenido, incluido nuestro proveedor tecnológico Duffel, y con los medios de pago. También
+        podemos compartir datos de navegación con nuestros socios de comparación de vuelos y
+        afiliados (por ejemplo, Travelpayouts / Aviasales) cuando haces clic en un enlace que te
+        redirige a su sitio. No vendemos tus datos a terceros.
       </p>
     </section>
 
@@ -69,6 +71,12 @@ useHead({ title: 'Política de privacidad — Spacefly' })
       <p>
         Usamos cookies técnicas necesarias para el funcionamiento del sitio y para recordar tu
         idioma preferido. No usamos cookies de publicidad sin tu consentimiento.
+      </p>
+      <p>
+        Además, cuando interactúas con enlaces a nuestros socios de comparación de vuelos
+        (Travelpayouts / Aviasales), estos pueden usar cookies y tecnologías de seguimiento para
+        medir las reservas originadas en nuestro sitio y atribuir las comisiones correspondientes.
+        Puedes bloquear o eliminar estas cookies desde la configuración de tu navegador.
       </p>
     </section>
 

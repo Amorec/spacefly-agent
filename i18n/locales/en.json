@@ -115,5 +115,28 @@
     "rateLimit": "Too many searches in a row. Wait a few seconds and try again.",
     "validation": "The search parameters are not valid.",
     "generic": "The search could not be completed."
+  },
+  "checkout": {
+    "title": "Confirm your booking",
+    "passenger": "Passenger {n}",
+    "titleField": "Title",
+    "firstName": "First name",
+    "lastName": "Last name",
+    "birthDate": "Date of birth",
+    "gender": "Gender",
+    "male": "Male",
+    "female": "Female",
+    "email": "Email",
+    "phone": "Phone",
+    "confirm": "Confirm booking",
+    "testNote": "Test mode: no real charge will be made.",
+    "success": "Booking confirmed!",
+    "reference": "Booking reference",
+    "backHome": "Back to home",
+    "error": "We couldn't complete the booking.",
+    "missing": "No offer selected.",
+    "backToSearch": "Search flights",
+    "titleMr": "Mr.",
+    "titleMs": "Ms."
   }
 }

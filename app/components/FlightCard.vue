@@ -1,9 +1,21 @@
 <script setup lang="ts">
 // Claudia 2025-12-05: Tarjeta de una oferta de vuelo.
 
-const props = defineProps<{ offer: FlightOffer; recommended?: boolean }>()
+const props = defineProps<{ offer: FlightOffer; recommended?: boolean; passengers?: number }>()
 
 const { t, locale } = useI18n()
+const router = useRouter()
+
+// Guarda la oferta elegida para la página de reserva (sobrevive a la navegación).
+const selection = useState<{ offer: FlightOffer; passengers: number } | null>(
+  'checkoutSelection',
+  () => null
+)
+
+function viewOffer() {
+  selection.value = { offer: props.offer, passengers: props.passengers ?? 1 }
+  router.push('/reserva')
+}
 
 const carriers = computed(() => {
   const names = new Set<string>()
@@ -99,6 +111,7 @@ function legTitle(index: number): string {
         </div>
         <button
           class="rounded-lg bg-sky-500 px-4 py-2 text-sm font-semibold text-slate-950 transition hover:bg-sky-400"
+          @click="viewOffer"
         >
           {{ $t('card.viewOffer') }}
         </button>

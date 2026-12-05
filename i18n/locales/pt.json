@@ -112,5 +112,28 @@
     "rateLimit": "Demasiadas pesquisas seguidas. Aguarde alguns segundos e tente novamente.",
     "validation": "Os parâmetros de pesquisa não são válidos.",
     "generic": "Não foi possível concluir a pesquisa."
+  },
+  "checkout": {
+    "title": "Confirmar a reserva",
+    "passenger": "Passageiro {n}",
+    "titleField": "Tratamento",
+    "firstName": "Nome",
+    "lastName": "Apelido(s)",
+    "birthDate": "Data de nascimento",
+    "gender": "Sexo",
+    "male": "Masculino",
+    "female": "Feminino",
+    "email": "E-mail",
+    "phone": "Telefone",
+    "confirm": "Confirmar reserva",
+    "testNote": "Modo de teste: não será efetuada qualquer cobrança real.",
+    "success": "Reserva confirmada!",
+    "reference": "Referência da reserva",
+    "backHome": "Voltar ao início",
+    "error": "Não foi possível concluir a reserva.",
+    "missing": "Nenhuma oferta selecionada.",
+    "backToSearch": "Procurar voos",
+    "titleMr": "Sr.",
+    "titleMs": "Sra."
   }
 }

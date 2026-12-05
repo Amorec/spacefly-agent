@@ -85,6 +85,14 @@ interface DuffelPaymentIntent {
   status: string
 }
 
+interface DuffelOrder {
+  id: string
+  booking_reference: string
+  total_amount: string
+  total_currency: string
+  passengers?: { id: string }[]
+}
+
 function daysUntil(dateStr: string): number {
   const target = new Date(`${dateStr}T00:00:00Z`).getTime()
   const today = new Date(`${new Date().toISOString().slice(0, 10)}T00:00:00Z`).getTime()
@@ -271,6 +279,64 @@ export class DuffelFlightProvider implements FlightProvider {
       amount: intent.amount,
       currency: intent.currency,
       status: intent.status
+    }
+  }
+
+  /**
+   * Crea (y paga) la orden en Duffel para una oferta y sus pasajeros.
+   * En modo test el pago se hace con `balance` (saldo ilimitado); en live
+   * habría que sustituirlo por el pago con tarjeta del usuario.
+   */
+  async createOrder(offerId: string, passengers: OrderPassenger[]): Promise<OrderConfirmation> {
+    if (!this.token) {
+      throw new Error('DUFFEL_TOKEN no está configurado en el servidor.')
+    }
+
+    // El importe se toma del propio Duffel (no del cliente) para evitar manipulaciones.
+    const { offer } = await this.getOffer(offerId)
+
+    const body = {
+      data: {
+        type: 'instant' as const,
+        selected_offers: [offerId],
+        passengers: passengers.map(passenger => ({
+          type: 'adult' as const,
+          title: passenger.title,
+          given_name: passenger.givenName,
+          family_name: passenger.familyName,
+          born_on: passenger.bornOn,
+          gender: passenger.gender,
+          email: passenger.email,
+          phone_number: passenger.phoneNumber
+        })),
+        payments: [
+          {
+            type: 'balance' as const,
+            amount: offer.total_amount,
+            currency: offer.total_currency || 'EUR'
+          }
+        ]
+      }
+    }
+
+    let response: { data: DuffelOrder }
+    try {
+      response = await $fetch<{ data: DuffelOrder }>(`${DUFFEL_API}/air/orders`, {
+        method: 'POST',
+        headers: this.headers(),
+        body
+      })
+    } catch (error) {
+      throw new Error(this.describeError(error))
+    }
+
+    const order = response.data
+    return {
+      id: order.id,
+      bookingReference: order.booking_reference,
+      totalAmount: Math.round(Number.parseFloat(order.total_amount)),
+      currency: order.total_currency || 'EUR',
+      passengerCount: order.passengers?.length ?? passengers.length
     }
   }
 

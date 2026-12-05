@@ -112,5 +112,28 @@
     "rateLimit": "Příliš mnoho vyhledávání za sebou. Počkejte několik sekund a zkuste to znovu.",
     "validation": "Parametry vyhledávání nejsou platné.",
     "generic": "Vyhledávání se nepodařilo dokončit."
+  },
+  "checkout": {
+    "title": "Potvrdit rezervaci",
+    "passenger": "Cestující {n}",
+    "titleField": "Titul",
+    "firstName": "Jméno",
+    "lastName": "Příjmení",
+    "birthDate": "Datum narození",
+    "gender": "Pohlaví",
+    "male": "Muž",
+    "female": "Žena",
+    "email": "E-mail",
+    "phone": "Telefon",
+    "confirm": "Potvrdit rezervaci",
+    "testNote": "Testovací režim: nebude provedena žádná skutečná platba.",
+    "success": "Rezervace potvrzena!",
+    "reference": "Reference rezervace",
+    "backHome": "Zpět na úvod",
+    "error": "Rezervaci se nepodařilo dokončit.",
+    "missing": "Není vybrána žádná nabídka.",
+    "backToSearch": "Hledat lety",
+    "titleMr": "Pan",
+    "titleMs": "Paní"
   }
 }

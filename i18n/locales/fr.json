@@ -112,5 +112,28 @@
     "rateLimit": "Trop de recherches d'affilée. Attendez quelques secondes et réessayez.",
     "validation": "Les paramètres de recherche ne sont pas valides.",
     "generic": "La recherche n'a pas pu être effectuée."
+  },
+  "checkout": {
+    "title": "Confirmer votre réservation",
+    "passenger": "Passager {n}",
+    "titleField": "Civilité",
+    "firstName": "Prénom",
+    "lastName": "Nom",
+    "birthDate": "Date de naissance",
+    "gender": "Sexe",
+    "male": "Homme",
+    "female": "Femme",
+    "email": "E-mail",
+    "phone": "Téléphone",
+    "confirm": "Confirmer la réservation",
+    "testNote": "Mode test : aucun débit réel ne sera effectué.",
+    "success": "Réservation confirmée !",
+    "reference": "Référence de réservation",
+    "backHome": "Retour à l'accueil",
+    "error": "Nous n'avons pas pu finaliser la réservation.",
+    "missing": "Aucune offre sélectionnée.",
+    "backToSearch": "Rechercher des vols",
+    "titleMr": "M.",
+    "titleMs": "Mme"
   }
 }

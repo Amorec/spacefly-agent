@@ -112,5 +112,28 @@
     "rateLimit": "Massa cerques seguides. Espera uns segons i torna-ho a provar.",
     "validation": "Els paràmetres de cerca no són vàlids.",
     "generic": "No s'ha pogut completar la cerca."
+  },
+  "checkout": {
+    "title": "Confirma la teva reserva",
+    "passenger": "Passatger {n}",
+    "titleField": "Tractament",
+    "firstName": "Nom",
+    "lastName": "Cognoms",
+    "birthDate": "Data de naixement",
+    "gender": "Sexe",
+    "male": "Home",
+    "female": "Dona",
+    "email": "Correu electrònic",
+    "phone": "Telèfon",
+    "confirm": "Confirmar reserva",
+    "testNote": "Mode de prova: no es farà cap càrrec real.",
+    "success": "Reserva confirmada!",
+    "reference": "Referència de reserva",
+    "backHome": "Tornar a l'inici",
+    "error": "No s'ha pogut completar la reserva.",
+    "missing": "Cap oferta seleccionada.",
+    "backToSearch": "Cercar vols",
+    "titleMr": "Sr.",
+    "titleMs": "Sra."
   }
 }

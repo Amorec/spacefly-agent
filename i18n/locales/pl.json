@@ -112,5 +112,28 @@
     "rateLimit": "Zbyt wiele wyszukiwań pod rząd. Poczekaj kilka sekund i spróbuj ponownie.",
     "validation": "Parametry wyszukiwania są nieprawidłowe.",
     "generic": "Nie udało się ukończyć wyszukiwania."
+  },
+  "checkout": {
+    "title": "Potwierdź rezerwację",
+    "passenger": "Pasażer {n}",
+    "titleField": "Tytuł",
+    "firstName": "Imię",
+    "lastName": "Nazwisko",
+    "birthDate": "Data urodzenia",
+    "gender": "Płeć",
+    "male": "Mężczyzna",
+    "female": "Kobieta",
+    "email": "E-mail",
+    "phone": "Telefon",
+    "confirm": "Potwierdź rezerwację",
+    "testNote": "Tryb testowy: żadna prawdziwa płatność nie zostanie pobrana.",
+    "success": "Rezerwacja potwierdzona!",
+    "reference": "Numer rezerwacji",
+    "backHome": "Powrót do strony głównej",
+    "error": "Nie udało się dokończyć rezerwacji.",
+    "missing": "Nie wybrano żadnej oferty.",
+    "backToSearch": "Szukaj lotów",
+    "titleMr": "Pan",
+    "titleMs": "Pani"
   }
 }

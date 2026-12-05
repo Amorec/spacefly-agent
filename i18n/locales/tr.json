@@ -112,5 +112,28 @@
     "rateLimit": "Arka arkaya çok fazla arama yaptınız. Birkaç saniye bekleyip tekrar deneyin.",
     "validation": "Arama parametreleri geçerli değil.",
     "generic": "Arama tamamlanamadı."
+  },
+  "checkout": {
+    "title": "Rezervasyonu onayla",
+    "passenger": "Yolcu {n}",
+    "titleField": "Unvan",
+    "firstName": "Ad",
+    "lastName": "Soyad",
+    "birthDate": "Doğum tarihi",
+    "gender": "Cinsiyet",
+    "male": "Erkek",
+    "female": "Kadın",
+    "email": "E-posta",
+    "phone": "Telefon",
+    "confirm": "Rezervasyonu onayla",
+    "testNote": "Test modu: gerçek bir ödeme alınmaz.",
+    "success": "Rezervasyon onaylandı!",
+    "reference": "Rezervasyon referansı",
+    "backHome": "Ana sayfaya dön",
+    "error": "Rezervasyon tamamlanamadı.",
+    "missing": "Hiçbir teklif seçilmedi.",
+    "backToSearch": "Uçuş ara",
+    "titleMr": "Bay",
+    "titleMs": "Bayan"
   }
 }

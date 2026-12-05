@@ -112,5 +112,28 @@
     "rateLimit": "För många sökningar i rad. Vänta några sekunder och försök igen.",
     "validation": "Sökparametrarna är inte giltiga.",
     "generic": "Sökningen kunde inte slutföras."
+  },
+  "checkout": {
+    "title": "Bekräfta din bokning",
+    "passenger": "Passagerare {n}",
+    "titleField": "Titel",
+    "firstName": "Förnamn",
+    "lastName": "Efternamn",
+    "birthDate": "Födelsedatum",
+    "gender": "Kön",
+    "male": "Man",
+    "female": "Kvinna",
+    "email": "E-post",
+    "phone": "Telefon",
+    "confirm": "Bekräfta bokning",
+    "testNote": "Testläge: ingen riktig betalning görs.",
+    "success": "Bokning bekräftad!",
+    "reference": "Bokningsreferens",
+    "backHome": "Tillbaka till startsidan",
+    "error": "Vi kunde inte slutföra bokningen.",
+    "missing": "Inget erbjudande valt.",
+    "backToSearch": "Sök flyg",
+    "titleMr": "Herr",
+    "titleMs": "Fru"
   }
 }

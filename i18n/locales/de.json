@@ -112,5 +112,28 @@
     "rateLimit": "Zu viele Suchen hintereinander. Warten Sie einige Sekunden und versuchen Sie es erneut.",
     "validation": "Die Suchparameter sind ungültig.",
     "generic": "Die Suche konnte nicht abgeschlossen werden."
+  },
+  "checkout": {
+    "title": "Buchung bestätigen",
+    "passenger": "Reisende(r) {n}",
+    "titleField": "Anrede",
+    "firstName": "Vorname",
+    "lastName": "Nachname",
+    "birthDate": "Geburtsdatum",
+    "gender": "Geschlecht",
+    "male": "Männlich",
+    "female": "Weiblich",
+    "email": "E-Mail",
+    "phone": "Telefon",
+    "confirm": "Buchung bestätigen",
+    "testNote": "Testmodus: Es wird keine echte Zahlung ausgeführt.",
+    "success": "Buchung bestätigt!",
+    "reference": "Buchungsreferenz",
+    "backHome": "Zurück zur Startseite",
+    "error": "Die Buchung konnte nicht abgeschlossen werden.",
+    "missing": "Kein Angebot ausgewählt.",
+    "backToSearch": "Flüge suchen",
+    "titleMr": "Herr",
+    "titleMs": "Frau"
   }
 }

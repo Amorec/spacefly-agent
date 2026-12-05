@@ -159,6 +159,7 @@ function goToResults(params: FlightSearchParams) {
               :key="offer.id"
               :offer="offer"
               :recommended="offerIndex === 0"
+              :passengers="message.params?.passengers ?? 1"
             />
           </div>
           <button
@@ -201,6 +202,7 @@ function goToResults(params: FlightSearchParams) {
               :key="deal.offer.id"
               :offer="deal.offer"
               :recommended="dealIndex === 0"
+              :passengers="1"
             />
           </div>
         </template>

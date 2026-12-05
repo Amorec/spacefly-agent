@@ -112,5 +112,28 @@
     "rateLimit": "Troppe ricerche di fila. Attendi qualche secondo e riprova.",
     "validation": "I parametri di ricerca non sono validi.",
     "generic": "Impossibile completare la ricerca."
+  },
+  "checkout": {
+    "title": "Conferma la prenotazione",
+    "passenger": "Passeggero {n}",
+    "titleField": "Titolo",
+    "firstName": "Nome",
+    "lastName": "Cognome",
+    "birthDate": "Data di nascita",
+    "gender": "Sesso",
+    "male": "Uomo",
+    "female": "Donna",
+    "email": "Email",
+    "phone": "Telefono",
+    "confirm": "Conferma prenotazione",
+    "testNote": "Modalità di prova: non verrà effettuato alcun addebito reale.",
+    "success": "Prenotazione confermata!",
+    "reference": "Riferimento prenotazione",
+    "backHome": "Torna alla home",
+    "error": "Non è stato possibile completare la prenotazione.",
+    "missing": "Nessuna offerta selezionata.",
+    "backToSearch": "Cerca voli",
+    "titleMr": "Sig.",
+    "titleMs": "Sig.ra"
   }
 }

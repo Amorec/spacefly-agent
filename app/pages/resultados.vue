@@ -148,6 +148,7 @@ function onSearch(next: FlightSearchParams) {
           :key="offer.id"
           :offer="offer"
           :recommended="sortBy === 'value' && index === 0"
+          :passengers="params.passengers"
         />
       </div>
     </template>

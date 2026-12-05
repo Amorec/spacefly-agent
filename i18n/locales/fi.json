@@ -112,5 +112,28 @@
     "rateLimit": "Liian monta hakua peräkkäin. Odota muutama sekunti ja yritä uudelleen.",
     "validation": "Haun parametrit eivät ole kelvollisia.",
     "generic": "Hakua ei voitu suorittaa loppuun."
+  },
+  "checkout": {
+    "title": "Vahvista varaus",
+    "passenger": "Matkustaja {n}",
+    "titleField": "Titteli",
+    "firstName": "Etunimi",
+    "lastName": "Sukunimi",
+    "birthDate": "Syntymäaika",
+    "gender": "Sukupuoli",
+    "male": "Mies",
+    "female": "Nainen",
+    "email": "Sähköposti",
+    "phone": "Puhelin",
+    "confirm": "Vahvista varaus",
+    "testNote": "Testitila: maksua ei veloiteta.",
+    "success": "Varaus vahvistettu!",
+    "reference": "Varausviite",
+    "backHome": "Takaisin etusivulle",
+    "error": "Varausta ei voitu viimeistellä.",
+    "missing": "Tarjousta ei ole valittu.",
+    "backToSearch": "Etsi lentoja",
+    "titleMr": "Herra",
+    "titleMs": "Rouva"
   }
 }

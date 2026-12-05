@@ -112,5 +112,28 @@
     "rateLimit": "Prea multe căutări la rând. Așteaptă câteva secunde și încearcă din nou.",
     "validation": "Parametrii căutării nu sunt valizi.",
     "generic": "Căutarea nu a putut fi finalizată."
+  },
+  "checkout": {
+    "title": "Confirmă rezervarea",
+    "passenger": "Pasager {n}",
+    "titleField": "Titlu",
+    "firstName": "Prenume",
+    "lastName": "Nume",
+    "birthDate": "Data nașterii",
+    "gender": "Sex",
+    "male": "Bărbat",
+    "female": "Femeie",
+    "email": "E-mail",
+    "phone": "Telefon",
+    "confirm": "Confirmă rezervarea",
+    "testNote": "Mod de test: nu se va efectua nicio plată reală.",
+    "success": "Rezervare confirmată!",
+    "reference": "Referință rezervare",
+    "backHome": "Înapoi la început",
+    "error": "Nu am putut finaliza rezervarea.",
+    "missing": "Nicio ofertă selectată.",
+    "backToSearch": "Caută zboruri",
+    "titleMr": "D-l",
+    "titleMs": "D-na"
   }
 }
