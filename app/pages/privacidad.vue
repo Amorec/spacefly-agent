@@ -6,14 +6,14 @@ useHead({ title: 'Política de privacidad — Spacefly' })
 <template>
   <div class="mx-auto max-w-3xl px-4 py-10">
     <h1 class="text-3xl font-bold text-slate-100">Política de privacidad</h1>
-    <p class="mt-3 text-slate-400">Última actualización: [FECHA].</p>
+    <p class="mt-3 text-slate-400">Última actualización: 5 de diciembre de 2026.</p>
 
     <section class="mt-8 space-y-3 text-slate-300">
       <h2 class="text-lg font-semibold text-slate-100">1. Responsable del tratamiento</h2>
       <p>
         El responsable del tratamiento de tus datos es Solhei Solutions (eenmanszaak, KVK-nummer
         42121863, Países Bajos), que opera el sitio Spacefly. Puedes contactarnos en
-        <a class="text-sky-400 hover:underline" href="mailto:info@spacefly.io">info@spacefly.io</a>.
+        <a class="text-sky-400 hover:underline" href="mailto:contact@solheisolutions.com">contact@solheisolutions.com</a>.
       </p>
     </section>
 
@@ -57,7 +57,7 @@ useHead({ title: 'Política de privacidad — Spacefly' })
       <p>
         Puedes ejercer tus derechos de acceso, rectificación, supresión, limitación, portabilidad y
         oposición escribiendo a
-        <a class="text-sky-400 hover:underline" href="mailto:info@spacefly.io">info@spacefly.io</a>.
+        <a class="text-sky-400 hover:underline" href="mailto:contact@solheisolutions.com">contact@solheisolutions.com</a>.
         También puedes presentar una reclamación ante la autoridad de control neerlandesa
         (Autoriteit Persoonsgegevens) o ante la de tu país de residencia.
       </p>
@@ -75,7 +75,7 @@ useHead({ title: 'Política de privacidad — Spacefly' })
       <h2 class="text-lg font-semibold text-slate-100">8. Contacto</h2>
       <p>
         Para cualquier cuestión sobre privacidad, escríbenos a
-        <a class="text-sky-400 hover:underline" href="mailto:info@spacefly.io">info@spacefly.io</a>.
+        <a class="text-sky-400 hover:underline" href="mailto:contact@solheisolutions.com">contact@solheisolutions.com</a>.
       </p>
     </section>
   </div>

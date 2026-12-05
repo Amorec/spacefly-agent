@@ -18,11 +18,11 @@ useHead({ title: 'Contacto — Spacefly' })
         <li><span class="text-slate-500">Marca:</span> Spacefly</li>
         <li><span class="text-slate-500">Empresa:</span> Solhei Solutions (eenmanszaak)</li>
         <li><span class="text-slate-500">KVK-nummer:</span> 42121863</li>
-        <li><span class="text-slate-500">BTW (VAT):</span> NL[TU BTW-NUMMER]B01</li>
+        <li><span class="text-slate-500">BTW (VAT):</span> NL221019224B03</li>
         <li><span class="text-slate-500">Dirección:</span> [TU DIRECCIÓN], Países Bajos</li>
         <li>
           <span class="text-slate-500">Email:</span>
-          <a class="text-sky-400 hover:underline" href="mailto:info@spacefly.io">info@spacefly.io</a>
+          <a class="text-sky-400 hover:underline" href="mailto:contact@solheisolutions.com">contact@solheisolutions.com</a>
         </li>
         <li>
           <span class="text-slate-500">Web:</span>

@@ -6,15 +6,15 @@ useHead({ title: 'Términos y condiciones — Spacefly' })
 <template>
   <div class="mx-auto max-w-3xl px-4 py-10">
     <h1 class="text-3xl font-bold text-slate-100">Términos y condiciones</h1>
-    <p class="mt-3 text-slate-400">Última actualización: [FECHA].</p>
+    <p class="mt-3 text-slate-400">Última actualización: 5 de diciembre de 2026.</p>
 
     <section class="mt-8 space-y-3 text-slate-300">
       <h2 class="text-lg font-semibold text-slate-100">1. Identificación del prestador</h2>
       <p>
         Este sitio web, Spacefly, es operado por Solhei Solutions (eenmanszaak), registrada en los
-        Países Bajos con KVK-nummer 42121863 y BTW-nummer NL[TU BTW-NUMMER]B01 (en adelante,
+        Países Bajos con KVK-nummer 42121863 y BTW-nummer NL221019224B03 (en adelante,
         «Spacefly», «nosotros»). Puedes contactarnos en
-        <a class="text-sky-400 hover:underline" href="mailto:info@spacefly.io">info@spacefly.io</a>.
+        <a class="text-sky-400 hover:underline" href="mailto:contact@solheisolutions.com">contact@solheisolutions.com</a>.
         Más información sobre la empresa en
         <a class="text-sky-400 hover:underline" href="https://www.solheisolutions.com">
           www.solheisolutions.com</a>.
@@ -80,7 +80,7 @@ useHead({ title: 'Términos y condiciones — Spacefly' })
       <h2 class="text-lg font-semibold text-slate-100">8. Contacto</h2>
       <p>
         Para cualquier consulta sobre estos términos, escríbenos a
-        <a class="text-sky-400 hover:underline" href="mailto:info@spacefly.io">info@spacefly.io</a>.
+        <a class="text-sky-400 hover:underline" href="mailto:contact@solheisolutions.com">contact@solheisolutions.com</a>.
       </p>
     </section>
   </div>
