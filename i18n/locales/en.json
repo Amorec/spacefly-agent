@@ -12,7 +12,10 @@
     "language": "Language"
   },
   "footer": {
-    "notice": "Demo prices while no real data provider is connected."
+    "notice": "Real-time prices subject to airline availability.",
+    "contact": "Contact",
+    "terms": "Terms & Conditions",
+    "privacy": "Privacy"
   },
   "home": {
     "title": "Find cheap flights and",

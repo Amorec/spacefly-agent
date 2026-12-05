@@ -12,7 +12,10 @@
     "language": "Idioma"
   },
   "footer": {
-    "notice": "Precios de demostración mientras no hay proveedor de datos real conectado."
+    "notice": "Precios en tiempo real según disponibilidad de las aerolíneas.",
+    "contact": "Contacto",
+    "terms": "Términos y condiciones",
+    "privacy": "Privacidad"
   },
   "home": {
     "title": "Encuentra vuelos baratos y",

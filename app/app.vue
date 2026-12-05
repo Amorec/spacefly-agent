@@ -23,8 +23,21 @@
     </main>
 
     <footer class="border-t border-slate-800 py-6">
-      <div class="mx-auto max-w-6xl px-4 text-center text-xs text-slate-500">
-        {{ $t('footer.notice') }}
+      <div
+        class="mx-auto flex max-w-6xl flex-col items-center gap-3 px-4 text-xs text-slate-500 sm:flex-row sm:justify-between"
+      >
+        <span>{{ $t('footer.notice') }}</span>
+        <nav class="flex items-center gap-4">
+          <NuxtLink to="/contacto" class="transition hover:text-slate-300">
+            {{ $t('footer.contact') }}
+          </NuxtLink>
+          <NuxtLink to="/terminos" class="transition hover:text-slate-300">
+            {{ $t('footer.terms') }}
+          </NuxtLink>
+          <NuxtLink to="/privacidad" class="transition hover:text-slate-300">
+            {{ $t('footer.privacy') }}
+          </NuxtLink>
+        </nav>
       </div>
     </footer>
   </div>
