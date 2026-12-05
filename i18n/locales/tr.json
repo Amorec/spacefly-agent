@@ -96,7 +96,11 @@
     "dateTomorrow": "Yarın",
     "dateWeek": "Bir hafta içinde",
     "dateTwoWeeks": "İki hafta içinde",
-    "dateNextMonth": "Gelecek ay"
+    "dateNextMonth": "Gelecek ay",
+    "hotDeals": "Fırsat radarı: {count} son dakika fırsatı (2 saatten kısa süre önce önbelleğe alındı).",
+    "hotDealsEmpty": "Radar şu anda boş. Bana rotanı ve tarihlerini söyle, en iyi fiyatları avlayayım.",
+    "paymentReady": "{amount} {currency} ödemesini hazırladım. Kartınla veya Apple/Google Pay ile kendin onayla: satın almayı asla ben tamamlamam.",
+    "paymentError": "Bu teklif için ödemeyi hazırlayamadım. Süresi dolmuş olabilir."
   },
   "errors": {
     "rateLimit": "Arka arkaya çok fazla arama yaptınız. Birkaç saniye bekleyip tekrar deneyin.",

@@ -96,7 +96,11 @@
     "dateTomorrow": "Amanhã",
     "dateWeek": "Daqui a uma semana",
     "dateTwoWeeks": "Daqui a duas semanas",
-    "dateNextMonth": "No próximo mês"
+    "dateNextMonth": "No próximo mês",
+    "hotDeals": "Radar de ofertas: {count} pechinchas de última hora (em cache há menos de 2 h).",
+    "hotDealsEmpty": "O radar está vazio agora mesmo. Diga-me a sua rota e datas e eu caço os melhores preços.",
+    "paymentReady": "Preparei o pagamento de {amount} {currency}. Confirme-o você mesmo com o seu cartão ou Apple/Google Pay: eu nunca fecho a compra.",
+    "paymentError": "Não consegui preparar o pagamento dessa oferta. Pode ter expirado."
   },
   "errors": {
     "rateLimit": "Demasiadas pesquisas seguidas. Aguarde alguns segundos e tente novamente.",

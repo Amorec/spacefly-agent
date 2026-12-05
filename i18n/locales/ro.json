@@ -96,7 +96,11 @@
     "dateTomorrow": "Mâine",
     "dateWeek": "Într-o săptămână",
     "dateTwoWeeks": "În două săptămâni",
-    "dateNextMonth": "Luna viitoare"
+    "dateNextMonth": "Luna viitoare",
+    "hotDeals": "Radar de oferte: {count} chilipiruri de ultimă oră (în cache de mai puțin de 2 h).",
+    "hotDealsEmpty": "Radarul este gol chiar acum. Spune-mi ruta și datele tale și vânez cele mai bune prețuri.",
+    "paymentReady": "Am pregătit plata de {amount} {currency}. Confirmă-o tu cu cardul sau Apple/Google Pay: eu nu închid niciodată achiziția.",
+    "paymentError": "Nu am putut pregăti plata pentru acea ofertă. S-ar putea să fi expirat."
   },
   "errors": {
     "rateLimit": "Prea multe căutări la rând. Așteaptă câteva secunde și încearcă din nou.",

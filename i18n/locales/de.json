@@ -96,7 +96,11 @@
     "dateTomorrow": "Morgen",
     "dateWeek": "In einer Woche",
     "dateTwoWeeks": "In zwei Wochen",
-    "dateNextMonth": "Nächsten Monat"
+    "dateNextMonth": "Nächsten Monat",
+    "hotDeals": "Angebots-Radar: {count} Last-Minute-Schnäppchen (vor weniger als 2 Std. zwischengespeichert).",
+    "hotDealsEmpty": "Das Radar ist gerade leer. Nennen Sie mir Ihre Route und Daten und ich jage die besten Preise.",
+    "paymentReady": "Ich habe die Zahlung von {amount} {currency} vorbereitet. Bestätigen Sie sie selbst mit Ihrer Karte oder Apple/Google Pay: Ich schließe den Kauf nie ab.",
+    "paymentError": "Ich konnte die Zahlung für dieses Angebot nicht vorbereiten. Möglicherweise ist es abgelaufen."
   },
   "errors": {
     "rateLimit": "Zu viele Suchen hintereinander. Warten Sie einige Sekunden und versuchen Sie es erneut.",

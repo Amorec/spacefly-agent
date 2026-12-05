@@ -96,7 +96,11 @@
     "dateTomorrow": "I morgon",
     "dateWeek": "Om en vecka",
     "dateTwoWeeks": "Om två veckor",
-    "dateNextMonth": "Nästa månad"
+    "dateNextMonth": "Nästa månad",
+    "hotDeals": "Erbjudanderadar: {count} last minute-klipp (cachade för mindre än 2 h sedan).",
+    "hotDealsEmpty": "Radarn är tom just nu. Berätta din rutt och dina datum så jagar jag bästa priserna.",
+    "paymentReady": "Jag har förberett betalningen på {amount} {currency}. Bekräfta den själv med ditt kort eller Apple/Google Pay: jag avslutar aldrig köpet.",
+    "paymentError": "Jag kunde inte förbereda betalningen för det erbjudandet. Det kan ha gått ut."
   },
   "errors": {
     "rateLimit": "För många sökningar i rad. Vänta några sekunder och försök igen.",

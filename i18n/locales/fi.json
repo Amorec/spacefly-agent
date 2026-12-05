@@ -96,7 +96,11 @@
     "dateTomorrow": "Huomenna",
     "dateWeek": "Viikon päästä",
     "dateTwoWeeks": "Kahden viikon päästä",
-    "dateNextMonth": "Ensi kuussa"
+    "dateNextMonth": "Ensi kuussa",
+    "hotDeals": "Tarjousvahti: {count} last minute -löytöä (välimuistissa alle 2 h).",
+    "hotDealsEmpty": "Vahti on juuri nyt tyhjä. Kerro reittisi ja päivämääräsi, niin metsästän parhaat hinnat.",
+    "paymentReady": "Olen valmistellut {amount} {currency} maksun. Vahvista se itse kortillasi tai Apple/Google Paylla: en koskaan viimeistele ostoa.",
+    "paymentError": "En voinut valmistella maksua kyseiselle tarjoukselle. Se on ehkä vanhentunut."
   },
   "errors": {
     "rateLimit": "Liian monta hakua peräkkäin. Odota muutama sekunti ja yritä uudelleen.",

@@ -96,7 +96,11 @@
     "dateTomorrow": "Demà",
     "dateWeek": "D'aquí a una setmana",
     "dateTwoWeeks": "D'aquí a dues setmanes",
-    "dateNextMonth": "El mes que ve"
+    "dateNextMonth": "El mes que ve",
+    "hotDeals": "Radar d'ofertes: {count} gangues d'última hora (en memòria cau fa menys de 2 h).",
+    "hotDealsEmpty": "El radar és buit ara mateix. Digue'm la teva ruta i dates i caço els millors preus.",
+    "paymentReady": "He preparat el pagament de {amount} {currency}. Confirma'l tu mateix amb la teva targeta o Apple/Google Pay: jo mai tanco la compra.",
+    "paymentError": "No he pogut preparar el pagament d'aquesta oferta. Potser ja ha caducat."
   },
   "errors": {
     "rateLimit": "Massa cerques seguides. Espera uns segons i torna-ho a provar.",

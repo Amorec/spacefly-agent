@@ -96,7 +96,11 @@
     "dateTomorrow": "I morgen",
     "dateWeek": "Om en uke",
     "dateTwoWeeks": "Om to uker",
-    "dateNextMonth": "Neste måned"
+    "dateNextMonth": "Neste måned",
+    "hotDeals": "Tilbudsradar: {count} last minute-kupp (hurtiglagret for under 2 t siden).",
+    "hotDealsEmpty": "Radaren er tom akkurat nå. Fortell meg ruten og datoene dine, så jakter jeg de beste prisene.",
+    "paymentReady": "Jeg har forberedt betalingen på {amount} {currency}. Bekreft den selv med kortet ditt eller Apple/Google Pay: jeg fullfører aldri kjøpet.",
+    "paymentError": "Jeg kunne ikke forberede betalingen for det tilbudet. Det kan ha utløpt."
   },
   "errors": {
     "rateLimit": "For mange søk på rad. Vent noen sekunder og prøv igjen.",

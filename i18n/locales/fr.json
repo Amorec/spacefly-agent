@@ -96,7 +96,11 @@
     "dateTomorrow": "Demain",
     "dateWeek": "Dans une semaine",
     "dateTwoWeeks": "Dans deux semaines",
-    "dateNextMonth": "Le mois prochain"
+    "dateNextMonth": "Le mois prochain",
+    "hotDeals": "Radar des offres : {count} bonnes affaires de dernière minute (en cache depuis moins de 2 h).",
+    "hotDealsEmpty": "Le radar est vide pour le moment. Donnez-moi votre itinéraire et vos dates et je chasse les meilleurs prix.",
+    "paymentReady": "J'ai préparé le paiement de {amount} {currency}. Confirmez-le vous-même avec votre carte ou Apple/Google Pay : je ne finalise jamais l'achat.",
+    "paymentError": "Je n'ai pas pu préparer le paiement de cette offre. Elle a peut-être expiré."
   },
   "errors": {
     "rateLimit": "Trop de recherches d'affilée. Attendez quelques secondes et réessayez.",

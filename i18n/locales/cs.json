@@ -96,7 +96,11 @@
     "dateTomorrow": "Zítra",
     "dateWeek": "Za týden",
     "dateTwoWeeks": "Za dva týdny",
-    "dateNextMonth": "Příští měsíc"
+    "dateNextMonth": "Příští měsíc",
+    "hotDeals": "Radar nabídek: {count} last minute výhodných nabídek (v mezipaměti méně než 2 h).",
+    "hotDealsEmpty": "Radar je právě teď prázdný. Řekněte mi svou trasu a termíny a ulovím nejlepší ceny.",
+    "paymentReady": "Připravil jsem platbu {amount} {currency}. Potvrďte ji sami svou kartou nebo Apple/Google Pay: nikdy nedokončuji nákup.",
+    "paymentError": "Nepodařilo se připravit platbu za tuto nabídku. Možná vypršela."
   },
   "errors": {
     "rateLimit": "Příliš mnoho vyhledávání za sebou. Počkejte několik sekund a zkuste to znovu.",
