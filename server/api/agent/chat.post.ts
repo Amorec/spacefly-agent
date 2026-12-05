@@ -59,6 +59,7 @@ export default defineEventHandler(async event => {
   let reply = interpretation.reply
   let searchParams: FlightSearchParams | null = null
   let result: FlightSearchResult | null = null
+  let stayResult: StaySearchResult | null = null
   let hotDeals: HotDeal[] | undefined
   let payment: PaymentPreparation | undefined
   let usedTool: AgentToolName | undefined
@@ -81,6 +82,42 @@ export default defineEventHandler(async event => {
         radar.count > 0
           ? translate(locale, 'agent.hotDeals', { count: radar.count })
           : translate(locale, 'agent.hotDealsEmpty')
+    } else if (tool === 'search_stays' && ready && slots.city && slots.checkInDate && slots.checkOutDate) {
+      // Alojamiento (Duffel Stays): producto separado de los vuelos.
+      usedTool = 'search_stays'
+      const provider = getStaysProvider()
+      const validated = staySearchSchema.safeParse({
+        city: slots.city,
+        checkInDate: slots.checkInDate,
+        checkOutDate: slots.checkOutDate,
+        guests: slots.guests ?? 1,
+        rooms: slots.rooms ?? 1
+      })
+      if (!provider) throw new Error('El proveedor de alojamiento no está configurado.')
+      if (!validated.success) throw new Error('Parámetros de alojamiento no válidos.')
+
+      const offers = await provider.searchStays(validated.data)
+      const nights = Math.max(
+        Math.round(
+          (new Date(`${validated.data.checkOutDate}T00:00:00Z`).getTime() -
+            new Date(`${validated.data.checkInDate}T00:00:00Z`).getTime()) /
+            86400000
+        ),
+        1
+      )
+      stayResult = {
+        provider: provider.name,
+        city: validated.data.city,
+        checkInDate: validated.data.checkInDate,
+        checkOutDate: validated.data.checkOutDate,
+        nights,
+        count: offers.length,
+        offers
+      }
+      reply =
+        offers.length > 0
+          ? translate(locale, 'agent.stayFound', { count: offers.length })
+          : translate(locale, 'agent.stayNoResults')
     } else if (ready && slots.origin && slots.destination && slots.departureDate) {
       const candidate = {
         origin: slots.origin,
@@ -133,7 +170,8 @@ export default defineEventHandler(async event => {
     suggestions,
     tool: usedTool,
     hotDeals,
-    payment
+    payment,
+    stayResult
   }
   return response
 })

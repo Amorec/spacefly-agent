@@ -1,6 +1,6 @@
 {
   "app": {
-    "brand": "Cestovní agent",
+    "brand": "Spacefly.io",
     "tagline": "Letenky, hotely a balíčky za nejlepší cenu"
   },
   "nav": {
@@ -99,6 +99,11 @@
     "dateNextMonth": "Příští měsíc",
     "hotDeals": "Radar nabídek: {count} last minute výhodných nabídek (v mezipaměti méně než 2 h).",
     "hotDealsEmpty": "Radar je právě teď prázdný. Řekněte mi svou trasu a termíny a ulovím nejlepší ceny.",
+    "askStayCity": "Ve kterém městě se chcete ubytovat?",
+    "askCheckIn": "Který den se chcete ubytovat (check-in)?",
+    "askCheckOut": "A který den se chcete odhlásit (check-out)?",
+    "stayFound": "Našel jsem {count} ubytování seřazených podle ceny. Nejlevnější je zvýrazněné.",
+    "stayNoResults": "Pro tyto termíny jsem nenašel ubytování. Zkusíme jiné?",
     "paymentReady": "Připravil jsem platbu {amount} {currency}. Potvrďte ji sami svou kartou nebo Apple/Google Pay: nikdy nedokončuji nákup.",
     "paymentError": "Nepodařilo se připravit platbu za tuto nabídku. Možná vypršela."
   },

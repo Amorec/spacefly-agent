@@ -5,7 +5,7 @@
 import type { AgentContext, AgentEngine, AgentInterpretation } from './types'
 import type { AgentField, AgentSlots, AgentSuggestion, AgentToolName } from '#shared/types/agent'
 import type { CabinClass } from '#shared/types/flight'
-import { detectOfferId, wantsHotDeals } from '../agentTools'
+import { detectOfferId, wantsHotDeals, wantsStays } from '../agentTools'
 
 interface LlmConfig {
   apiKey: string
@@ -42,15 +42,17 @@ export function createLlmEngine(config: LlmConfig): AgentEngine {
         `Always answer in the user's language (locale: ${ctx.locale}).`,
         'Your job: understand the user, collect the flight search fields, and reply briefly.',
         'Return ONLY a JSON object with exactly this shape:',
-        '{"reply": string, "tool": "search|get_hot_deals|prepare_duffel_payment", "offerId": string, "slots": {"origin": string, "destination": string, "departureDate": "YYYY-MM-DD", "passengers": number, "cabin": "economy|premium_economy|business|first"}, "suggestions": [{"label": string, "value": string}]}',
+        '{"reply": string, "tool": "search|get_hot_deals|prepare_duffel_payment|search_stays", "offerId": string, "slots": {"origin": string, "destination": string, "departureDate": "YYYY-MM-DD", "passengers": number, "cabin": "economy|premium_economy|business|first", "city": string, "checkInDate": "YYYY-MM-DD", "checkOutDate": "YYYY-MM-DD", "guests": number, "rooms": number}, "suggestions": [{"label": string, "value": string}]}',
         'origin and destination MUST be 3-letter IATA codes chosen from this list:',
         buildCatalog(),
+        '"city" is a plain city name (free text), NOT an IATA code.',
         'If a field is not yet known, omit it from "slots".',
         'Choose "tool":',
-        '- "get_hot_deals" when the user asks for cheap last-minute deals/offers WITHOUT giving a full route (e.g. "what is cheap to leave right now?").',
+        '- "get_hot_deals" when the user asks for cheap last-minute flight deals/offers WITHOUT giving a full route (e.g. "what is cheap to leave right now?").',
         '- "prepare_duffel_payment" ONLY when the user provides a real offer id starting with "off_" (also copy it into "offerId").',
+        '- "search_stays" when the user wants a hotel or accommodation (choose it and fill city, checkInDate, checkOutDate).',
         '- otherwise "search".',
-        'Ask a short question for the FIRST missing field (origin, then destination, then departureDate).',
+        'Ask a short question for the FIRST missing field: for "search" use origin, then destination, then departureDate; for "search_stays" use city, then checkInDate, then checkOutDate.',
         'When something is missing, add up to 6 quick-reply "suggestions" (label shown as a button; value is the text sent back).',
         'Be concise and warm. Never invent flights, prices, or offer ids.'
       ].join('\n')
@@ -108,18 +110,47 @@ export function createLlmEngine(config: LlmConfig): AgentEngine {
         slots.cabin = incoming.cabin as CabinClass
       }
 
-      const missing: AgentField[] = []
-      if (!slots.origin) missing.push('origin')
-      if (!slots.destination) missing.push('destination')
-      if (!slots.departureDate) missing.push('departureDate')
+      // Alojamiento (Duffel Stays): ciudad y fechas de la estancia.
+      if (typeof incoming.city === 'string' && incoming.city.trim()) {
+        slots.city = incoming.city.trim()
+      }
+      const checkInDate = toDate(incoming.checkInDate)
+      if (checkInDate) slots.checkInDate = checkInDate
+      const checkOutDate = toDate(incoming.checkOutDate)
+      if (checkOutDate) slots.checkOutDate = checkOutDate
+      const guests = Number(incoming.guests)
+      if (Number.isFinite(guests) && guests >= 1) {
+        slots.guests = Math.min(Math.round(guests), 9)
+      }
+      const rooms = Number(incoming.rooms)
+      if (Number.isFinite(rooms) && rooms >= 1) {
+        slots.rooms = Math.min(Math.round(rooms), 5)
+      }
 
-      // Herramienta (Tool): el offer_id real siempre gana; el radar, si no hay ruta completa.
+      // Herramienta (Tool): el offer_id real siempre gana; luego alojamiento o el radar.
       const offerId =
         detectOfferId(ctx.message) ??
         (typeof parsed.offerId === 'string' ? detectOfferId(parsed.offerId) : undefined)
+
+      // Intención de alojamiento: si el LLM la pide o si el usuario menciona un hotel.
+      const isStay = !offerId && (parsed.tool === 'search_stays' || wantsStays(ctx.message))
+
+      const missing: AgentField[] = []
+      if (isStay) {
+        if (!slots.city) missing.push('city')
+        if (!slots.checkInDate) missing.push('checkInDate')
+        if (!slots.checkOutDate) missing.push('checkOutDate')
+      } else {
+        if (!slots.origin) missing.push('origin')
+        if (!slots.destination) missing.push('destination')
+        if (!slots.departureDate) missing.push('departureDate')
+      }
+
       let tool: AgentToolName = 'search_flexible_last_minute'
       if (offerId) {
         tool = 'prepare_duffel_payment'
+      } else if (isStay) {
+        tool = 'search_stays'
       } else if (parsed.tool === 'get_hot_deals' || (missing.length > 0 && wantsHotDeals(ctx.message))) {
         tool = 'get_hot_deals'
       }

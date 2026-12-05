@@ -1,6 +1,6 @@
 {
   "app": {
-    "brand": "Agent de voyages",
+    "brand": "Spacefly.io",
     "tagline": "Vols, hôtels et forfaits au meilleur prix"
   },
   "nav": {
@@ -99,6 +99,11 @@
     "dateNextMonth": "Le mois prochain",
     "hotDeals": "Radar des offres : {count} bonnes affaires de dernière minute (en cache depuis moins de 2 h).",
     "hotDealsEmpty": "Le radar est vide pour le moment. Donnez-moi votre itinéraire et vos dates et je chasse les meilleurs prix.",
+    "askStayCity": "Dans quelle ville souhaitez-vous séjourner ?",
+    "askCheckIn": "À quelle date voulez-vous arriver (check-in) ?",
+    "askCheckOut": "Et à quelle date voulez-vous partir (check-out) ?",
+    "stayFound": "J'ai trouvé {count} hébergements classés par prix. Le moins cher est mis en avant.",
+    "stayNoResults": "Je n'ai pas trouvé d'hébergement pour ces dates. On essaie d'autres dates ?",
     "paymentReady": "J'ai préparé le paiement de {amount} {currency}. Confirmez-le vous-même avec votre carte ou Apple/Google Pay : je ne finalise jamais l'achat.",
     "paymentError": "Je n'ai pas pu préparer le paiement de cette offre. Elle a peut-être expiré."
   },

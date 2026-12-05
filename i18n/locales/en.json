@@ -1,6 +1,6 @@
 {
   "app": {
-    "brand": "Travel Agent",
+    "brand": "Spacefly.io",
     "tagline": "Flights, hotels and packages at the best price"
   },
   "nav": {
@@ -102,6 +102,11 @@
     "dateNextMonth": "Next month",
     "hotDeals": "Deals radar: found {count} last-minute bargains (cached under 2 h ago).",
     "hotDealsEmpty": "The radar is empty right now. Tell me your route and dates and I'll hunt the best prices.",
+    "askStayCity": "Which city would you like to stay in?",
+    "askCheckIn": "What date do you want to check in?",
+    "askCheckOut": "And what date do you want to check out?",
+    "stayFound": "I found {count} accommodations sorted by price. The cheapest is highlighted.",
+    "stayNoResults": "I couldn't find any accommodation for those dates. Shall we try other dates?",
     "paymentReady": "I've prepared the payment of {amount} {currency}. Confirm it yourself with your card or Apple/Google Pay: I never close the purchase.",
     "paymentError": "I couldn't prepare the payment for that offer. It may have expired."
   },

@@ -1,6 +1,6 @@
 {
   "app": {
-    "brand": "Agent de viatges",
+    "brand": "Spacefly.io",
     "tagline": "Vols, hotels i paquets al millor preu"
   },
   "nav": {
@@ -99,6 +99,11 @@
     "dateNextMonth": "El mes que ve",
     "hotDeals": "Radar d'ofertes: {count} gangues d'última hora (en memòria cau fa menys de 2 h).",
     "hotDealsEmpty": "El radar és buit ara mateix. Digue'm la teva ruta i dates i caço els millors preus.",
+    "askStayCity": "En quina ciutat vols allotjar-te?",
+    "askCheckIn": "Quin dia vols entrar (check-in)?",
+    "askCheckOut": "I quin dia vols sortir (check-out)?",
+    "stayFound": "He trobat {count} allotjaments ordenats per preu. El més barat està destacat.",
+    "stayNoResults": "No he trobat allotjament per a aquestes dates. Provem altres?",
     "paymentReady": "He preparat el pagament de {amount} {currency}. Confirma'l tu mateix amb la teva targeta o Apple/Google Pay: jo mai tanco la compra.",
     "paymentError": "No he pogut preparar el pagament d'aquesta oferta. Potser ja ha caducat."
   },

@@ -7,7 +7,7 @@
 import type { AgentContext, AgentEngine, AgentInterpretation } from './types'
 import type { AgentField, AgentSlots, AgentSuggestion } from '#shared/types/agent'
 import { translate } from './i18n'
-import { detectOfferId, wantsHotDeals } from '../agentTools'
+import { detectOfferId, wantsHotDeals, wantsStays } from '../agentTools'
 
 // --- Utilidades de texto ---------------------------------------------------
 
@@ -45,6 +45,22 @@ function formatDateForLocale(iso: string, locale: string): string {
   } catch {
     return iso
   }
+}
+
+/** Suma días a una fecha AAAA-MM-DD (para la salida del hotel). */
+function shiftIso(iso: string, days: number): string {
+  const date = new Date(`${iso}T00:00:00Z`)
+  date.setUTCDate(date.getUTCDate() + days)
+  return date.toISOString().slice(0, 10)
+}
+
+/** Nº de noches indicado por el usuario ("3 noches"), en cualquier idioma soportado. */
+function findNights(norm: string): number | undefined {
+  const words =
+    'noches?|noches?|nights?|nachten?|nuits?|notti|noites?|natter|yot?|ноч\\w*|gece|nuits?'
+  const match = norm.match(new RegExp(`(\\d+)\\s*(?:${words})`))
+  if (!match) return undefined
+  return Math.min(Math.max(Number(match[1]), 1), 30)
 }
 
 // --- Detección de ciudades -------------------------------------------------
@@ -286,6 +302,50 @@ export const rulesEngine: AgentEngine = {
         suggestions: [],
         tool: 'prepare_duffel_payment',
         offerId
+      }
+    }
+
+    // Alojamiento: si el usuario pide hotel, recogemos ciudad y fechas de la estancia.
+    if (wantsStays(ctx.message)) {
+      const staySlots: AgentSlots = { ...ctx.slots }
+
+      if (!staySlots.city) {
+        const city = findCityHits(ctx.message)[0]
+        if (city) staySlots.city = cityName(city.code)
+      }
+
+      const date = findDate(ctx.message, ctx.locale)
+      if (!staySlots.checkInDate && date) staySlots.checkInDate = date
+      if (!staySlots.checkOutDate && staySlots.checkInDate) {
+        const nights = findNights(normalize(ctx.message))
+        if (nights) staySlots.checkOutDate = shiftIso(staySlots.checkInDate, nights)
+      }
+
+      const stayMissing: AgentField[] = []
+      if (!staySlots.city) stayMissing.push('city')
+      if (!staySlots.checkInDate) stayMissing.push('checkInDate')
+      if (!staySlots.checkOutDate) stayMissing.push('checkOutDate')
+
+      let stayReply = ''
+      let staySuggestions: AgentSuggestion[] = []
+      if (stayMissing.includes('city')) {
+        stayReply = translate(ctx.locale, 'agent.askStayCity')
+        staySuggestions = citySuggestions()
+      } else if (stayMissing.includes('checkInDate')) {
+        stayReply = translate(ctx.locale, 'agent.askCheckIn')
+        staySuggestions = dateSuggestions(ctx.locale)
+      } else if (stayMissing.includes('checkOutDate')) {
+        stayReply = translate(ctx.locale, 'agent.askCheckOut')
+        staySuggestions = dateSuggestions(ctx.locale)
+      }
+
+      return {
+        reply: stayReply,
+        slots: staySlots,
+        missing: stayMissing,
+        ready: stayMissing.length === 0,
+        suggestions: staySuggestions,
+        tool: 'search_stays'
       }
     }
 

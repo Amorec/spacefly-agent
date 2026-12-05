@@ -1,6 +1,6 @@
 {
   "app": {
-    "brand": "Travel Agent",
+    "brand": "Spacefly.io",
     "tagline": "Vluchten, hotels en pakketten tegen de beste prijs"
   },
   "nav": {
@@ -99,6 +99,11 @@
     "dateNextMonth": "Volgende maand",
     "hotDeals": "Aanbiedingenradar: {count} last-minute koopjes (minder dan 2 uur geleden gecached).",
     "hotDealsEmpty": "De radar is nu leeg. Geef me je route en data en ik jaag op de beste prijzen.",
+    "askStayCity": "In welke stad wil je verblijven?",
+    "askCheckIn": "Op welke datum wil je inchecken?",
+    "askCheckOut": "En op welke datum wil je uitchecken?",
+    "stayFound": "Ik heb {count} accommodaties op prijs gesorteerd gevonden. De goedkoopste is gemarkeerd.",
+    "stayNoResults": "Ik heb geen accommodatie gevonden voor die data. Proberen we andere data?",
     "paymentReady": "Ik heb de betaling van {amount} {currency} voorbereid. Bevestig deze zelf met je kaart of Apple/Google Pay: ik rond de aankoop nooit af.",
     "paymentError": "Ik kon de betaling voor die aanbieding niet voorbereiden. Mogelijk is deze verlopen."
   },

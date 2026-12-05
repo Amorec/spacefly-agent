@@ -6,7 +6,7 @@
 import { z } from 'zod'
 
 const toolsSchema = z.object({
-  tool: z.enum(['search_flexible_last_minute', 'get_hot_deals', 'prepare_duffel_payment']),
+  tool: z.enum(['search_flexible_last_minute', 'get_hot_deals', 'prepare_duffel_payment', 'search_stays']),
   params: z.record(z.unknown()).optional()
 })
 
@@ -54,6 +54,43 @@ export default defineEventHandler(async event => {
 
     if (parsed.data.tool === 'get_hot_deals') {
       return await getHotDeals(clampNumber(params.limit, 1, 20, 5))
+    }
+
+    if (parsed.data.tool === 'search_stays') {
+      const core = staySearchSchema.safeParse(params)
+      if (!core.success) {
+        throw createError({
+          statusCode: 400,
+          statusMessage: 'Parámetros de alojamiento no válidos.',
+          data: core.error.flatten()
+        })
+      }
+      const provider = getStaysProvider()
+      if (!provider) {
+        throw createError({
+          statusCode: 503,
+          statusMessage: 'El proveedor de alojamiento no está configurado.'
+        })
+      }
+      const offers = await provider.searchStays(core.data)
+      const nights = Math.max(
+        Math.round(
+          (new Date(`${core.data.checkOutDate}T00:00:00Z`).getTime() -
+            new Date(`${core.data.checkInDate}T00:00:00Z`).getTime()) /
+            86400000
+        ),
+        1
+      )
+      const stays: StaySearchResult = {
+        provider: provider.name,
+        city: core.data.city,
+        checkInDate: core.data.checkInDate,
+        checkOutDate: core.data.checkOutDate,
+        nights,
+        count: offers.length,
+        offers
+      }
+      return stays
     }
 
     // prepare_duffel_payment

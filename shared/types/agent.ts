@@ -1,8 +1,18 @@
 // Claudia 2025-12-05: Tipos del agente conversacional, compartidos app <-> servidor.
 
 import type { CabinClass, FlightOffer, FlightSearchParams, FlightSearchResult } from './flight'
+import type { StaySearchResult } from './stay'
 
-export type AgentField = 'origin' | 'destination' | 'departureDate' | 'returnDate' | 'passengers' | 'cabin'
+export type AgentField =
+  | 'origin'
+  | 'destination'
+  | 'departureDate'
+  | 'returnDate'
+  | 'passengers'
+  | 'cabin'
+  | 'city'
+  | 'checkInDate'
+  | 'checkOutDate'
 
 /** Datos que el agente va rellenando a lo largo de la conversación. */
 export interface AgentSlots {
@@ -12,6 +22,12 @@ export interface AgentSlots {
   returnDate?: string
   passengers?: number
   cabin?: CabinClass
+  /** Búsqueda de alojamiento (Duffel Stays). */
+  city?: string
+  checkInDate?: string
+  checkOutDate?: string
+  guests?: number
+  rooms?: number
 }
 
 /** Botón rápido sugerido por el agente. */
@@ -32,6 +48,7 @@ export type AgentToolName =
   | 'search_flexible_last_minute'
   | 'get_hot_deals'
   | 'prepare_duffel_payment'
+  | 'search_stays'
 
 /** Petición del cliente al agente. */
 export interface AgentChatRequest {
@@ -55,6 +72,8 @@ export interface AgentResponse {
   searchParams: FlightSearchParams | null
   /** Resultados reales ya buscados y ordenados por el algoritmo (cuando ready). */
   result: FlightSearchResult | null
+  /** Alojamientos reales ya buscados (cuando el motor invoca search_stays). */
+  stayResult?: StaySearchResult | null
   /** Botones rápidos sugeridos. */
   suggestions: AgentSuggestion[]
   /** Herramienta (Tool) que el agente decidió invocar en este turno. */

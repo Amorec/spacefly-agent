@@ -1,6 +1,6 @@
 {
   "app": {
-    "brand": "Reiseagent",
+    "brand": "Spacefly.io",
     "tagline": "Fly, hoteller og pakker til beste pris"
   },
   "nav": {
@@ -99,6 +99,11 @@
     "dateNextMonth": "Neste måned",
     "hotDeals": "Tilbudsradar: {count} last minute-kupp (hurtiglagret for under 2 t siden).",
     "hotDealsEmpty": "Radaren er tom akkurat nå. Fortell meg ruten og datoene dine, så jakter jeg de beste prisene.",
+    "askStayCity": "Hvilken by vil du bo i?",
+    "askCheckIn": "Hvilken dag vil du sjekke inn?",
+    "askCheckOut": "Og hvilken dag vil du sjekke ut?",
+    "stayFound": "Jeg fant {count} overnattingssteder sortert etter pris. Det billigste er uthevet.",
+    "stayNoResults": "Jeg fant ingen overnatting for disse datoene. Prøver vi andre?",
     "paymentReady": "Jeg har forberedt betalingen på {amount} {currency}. Bekreft den selv med kortet ditt eller Apple/Google Pay: jeg fullfører aldri kjøpet.",
     "paymentError": "Jeg kunne ikke forberede betalingen for det tilbudet. Det kan ha utløpt."
   },

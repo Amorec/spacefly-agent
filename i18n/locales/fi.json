@@ -1,6 +1,6 @@
 {
   "app": {
-    "brand": "Matka-agentti",
+    "brand": "Spacefly.io",
     "tagline": "Lennot, hotellit ja paketit parhaaseen hintaan"
   },
   "nav": {
@@ -99,6 +99,11 @@
     "dateNextMonth": "Ensi kuussa",
     "hotDeals": "Tarjousvahti: {count} last minute -löytöä (välimuistissa alle 2 h).",
     "hotDealsEmpty": "Vahti on juuri nyt tyhjä. Kerro reittisi ja päivämääräsi, niin metsästän parhaat hinnat.",
+    "askStayCity": "Missä kaupungissa haluat majoittua?",
+    "askCheckIn": "Minä päivänä haluat kirjautua sisään (check-in)?",
+    "askCheckOut": "Ja minä päivänä haluat kirjautua ulos (check-out)?",
+    "stayFound": "Löysin {count} majoituskohdetta hinnan mukaan järjestettynä. Halvin on korostettu.",
+    "stayNoResults": "En löytänyt majoitusta näille päiville. Kokeillaanko toisia?",
     "paymentReady": "Olen valmistellut {amount} {currency} maksun. Vahvista se itse kortillasi tai Apple/Google Paylla: en koskaan viimeistele ostoa.",
     "paymentError": "En voinut valmistella maksua kyseiselle tarjoukselle. Se on ehkä vanhentunut."
   },

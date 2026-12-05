@@ -7,6 +7,9 @@
 //    (mejores ofertas de las últimas 2 horas para salir en 1-14 días).
 // 3) prepare_duffel_payment      : prepara el pago con Duffel Payments y devuelve
 //    el clientToken para abrir el componente de pago. NUNCA confirma la orden.
+// 4) search_stays                : busca alojamiento (Duffel Stays) por ciudad y
+//    fechas de entrada/salida, ordenado por precio. Producto SEPARADO de los vuelos
+//    (no se empaquetan, para no asumir obligaciones de organizador de viajes combinados).
 //
 // El LLM (si está activo) o la app las invocan por su nombre a través del
 // registro AGENT_TOOLS. La IA jamás crea ni confirma una orden por sí sola.
@@ -67,6 +70,27 @@ const BAGGAGE_KEYWORDS = [
   'checked bag', 'hand luggage', 'bagage', 'gepaeck', 'koffer', 'bagaglio', 'bagagem'
 ]
 
+// Frases (ya normalizadas) con las que el usuario pide alojamiento en vez de vuelos.
+const STAY_KEYWORDS = [
+  'hotel', 'alojamiento', 'alojarme', 'alojar', 'hospedaje', 'hostal', 'albergue',
+  'apartamento', 'habitacion', 'dormir', 'pernoctar',
+  'accommodation', 'lodging', 'hostel', 'apartment', 'room',
+  'logement', 'hebergement', 'chambre', 'auberge',
+  'unterkunft', 'ubernachtung', 'zimmer',
+  'alloggio', 'albergo', 'camera', 'pernottamento',
+  'hospedagem', 'alojamento', 'quarto', 'pousada',
+  'verblijf', 'overnachting', 'kamer',
+  'allotjament', 'habitacio',
+  'cazare', 'camere',
+  'boende', 'overnattning',
+  'nocleg',
+  'majoitus', 'huone',
+  'ubytovani', 'pokoj',
+  'καταλυμα', 'ξενοδοχειο', 'δωματιο',
+  'отель', 'жилье', 'гостиница', 'номер',
+  'otel', 'konaklama', 'oda'
+]
+
 function normalizeText(input: string): string {
   return input
     .toLowerCase()
@@ -91,6 +115,12 @@ export function wantsHotDeals(message: string): boolean {
 export function wantsBaggage(message: string): boolean {
   const norm = normalizeText(message)
   return BAGGAGE_KEYWORDS.some(keyword => norm.includes(keyword))
+}
+
+/** true si el usuario pide alojamiento (hotel/apartamento) en vez de vuelos. */
+export function wantsStays(message: string): boolean {
+  const norm = normalizeText(message)
+  return STAY_KEYWORDS.some(keyword => norm.includes(keyword))
 }
 
 // --- Tool 1: search_flexible_last_minute -----------------------------------
@@ -330,6 +360,22 @@ export const AGENT_TOOLS: AgentToolDefinition[] = [
       type: 'object',
       properties: { offerId: { type: 'string', description: 'offer_id real de Duffel.' } },
       required: ['offerId']
+    }
+  },
+  {
+    name: 'search_stays',
+    description:
+      'Busca alojamiento (hoteles y apartamentos) con Duffel Stays por ciudad y fechas de entrada/salida, ordenado por precio total.',
+    parameters: {
+      type: 'object',
+      properties: {
+        city: { type: 'string', description: 'Ciudad donde alojarse (p. ej. Lisboa).' },
+        checkInDate: { type: 'string', description: 'Fecha de entrada AAAA-MM-DD.' },
+        checkOutDate: { type: 'string', description: 'Fecha de salida AAAA-MM-DD.' },
+        guests: { type: 'number', description: 'Nº de huéspedes (1-9, por defecto 1).' },
+        rooms: { type: 'number', description: 'Nº de habitaciones (1-5, por defecto 1).' }
+      },
+      required: ['city', 'checkInDate', 'checkOutDate']
     }
   }
 ]

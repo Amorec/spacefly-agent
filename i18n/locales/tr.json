@@ -1,6 +1,6 @@
 {
   "app": {
-    "brand": "Seyahat Acentesi",
+    "brand": "Spacefly.io",
     "tagline": "En iyi fiyata uçuşlar, oteller ve paketler"
   },
   "nav": {
@@ -99,6 +99,11 @@
     "dateNextMonth": "Gelecek ay",
     "hotDeals": "Fırsat radarı: {count} son dakika fırsatı (2 saatten kısa süre önce önbelleğe alındı).",
     "hotDealsEmpty": "Radar şu anda boş. Bana rotanı ve tarihlerini söyle, en iyi fiyatları avlayayım.",
+    "askStayCity": "Hangi şehirde konaklamak istiyorsunuz?",
+    "askCheckIn": "Hangi gün giriş yapmak istiyorsunuz (check-in)?",
+    "askCheckOut": "Peki hangi gün çıkış yapmak istiyorsunuz (check-out)?",
+    "stayFound": "{count} konaklama buldum, fiyata göre sıralandı. En ucuz olan vurgulanmıştır.",
+    "stayNoResults": "Bu tarihler için konaklama bulamadım. Başkalarını deneyelim mi?",
     "paymentReady": "{amount} {currency} ödemesini hazırladım. Kartınla veya Apple/Google Pay ile kendin onayla: satın almayı asla ben tamamlamam.",
     "paymentError": "Bu teklif için ödemeyi hazırlayamadım. Süresi dolmuş olabilir."
   },

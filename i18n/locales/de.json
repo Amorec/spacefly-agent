@@ -1,6 +1,6 @@
 {
   "app": {
-    "brand": "Reiseagent",
+    "brand": "Spacefly.io",
     "tagline": "Flüge, Hotels und Pauschalangebote zum besten Preis"
   },
   "nav": {
@@ -99,6 +99,11 @@
     "dateNextMonth": "Nächsten Monat",
     "hotDeals": "Angebots-Radar: {count} Last-Minute-Schnäppchen (vor weniger als 2 Std. zwischengespeichert).",
     "hotDealsEmpty": "Das Radar ist gerade leer. Nennen Sie mir Ihre Route und Daten und ich jage die besten Preise.",
+    "askStayCity": "In welcher Stadt möchten Sie übernachten?",
+    "askCheckIn": "An welchem Datum möchten Sie einchecken?",
+    "askCheckOut": "Und an welchem Datum möchten Sie auschecken?",
+    "stayFound": "Ich habe {count} Unterkünfte nach Preis sortiert gefunden. Die günstigste ist hervorgehoben.",
+    "stayNoResults": "Ich habe keine Unterkunft für diese Daten gefunden. Versuchen wir andere Daten?",
     "paymentReady": "Ich habe die Zahlung von {amount} {currency} vorbereitet. Bestätigen Sie sie selbst mit Ihrer Karte oder Apple/Google Pay: Ich schließe den Kauf nie ab.",
     "paymentError": "Ich konnte die Zahlung für dieses Angebot nicht vorbereiten. Möglicherweise ist es abgelaufen."
   },

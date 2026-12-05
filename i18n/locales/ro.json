@@ -1,6 +1,6 @@
 {
   "app": {
-    "brand": "Agent de călătorie",
+    "brand": "Spacefly.io",
     "tagline": "Zboruri, hoteluri și pachete la cel mai bun preț"
   },
   "nav": {
@@ -99,6 +99,11 @@
     "dateNextMonth": "Luna viitoare",
     "hotDeals": "Radar de oferte: {count} chilipiruri de ultimă oră (în cache de mai puțin de 2 h).",
     "hotDealsEmpty": "Radarul este gol chiar acum. Spune-mi ruta și datele tale și vânez cele mai bune prețuri.",
+    "askStayCity": "În ce oraș vrei să te cazezi?",
+    "askCheckIn": "În ce dată vrei să faci check-in?",
+    "askCheckOut": "Și în ce dată vrei să faci check-out?",
+    "stayFound": "Am găsit {count} cazări sortate după preț. Cea mai ieftină este evidențiată.",
+    "stayNoResults": "Nu am găsit cazare pentru aceste date. Încercăm alte date?",
     "paymentReady": "Am pregătit plata de {amount} {currency}. Confirmă-o tu cu cardul sau Apple/Google Pay: eu nu închid niciodată achiziția.",
     "paymentError": "Nu am putut pregăti plata pentru acea ofertă. S-ar putea să fi expirat."
   },
