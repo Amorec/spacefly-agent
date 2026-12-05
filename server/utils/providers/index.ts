@@ -4,12 +4,18 @@
 import { MockFlightProvider } from './mock'
 import { DuffelFlightProvider } from './duffel'
 import { DuffelStaysProvider } from './duffelStays'
+import { AffiliateFlightProvider } from './affiliate'
 
 export function getFlightProvider(): FlightProvider {
   const config = useRuntimeConfig()
 
   if (config.flightProvider === 'duffel') {
     return new DuffelFlightProvider(config.duffelToken as string)
+  }
+
+  // Respaldo por afiliado: sin ofertas propias, enlace de búsqueda al socio.
+  if (config.flightProvider === 'affiliate') {
+    return new AffiliateFlightProvider(config.travelpayoutsMarker as string)
   }
 
   return new MockFlightProvider()
@@ -39,4 +45,15 @@ export function getDuffelProvider(): DuffelFlightProvider | null {
     return new DuffelFlightProvider(config.duffelToken as string)
   }
   return null
+}
+
+/**
+ * Interruptor único de Duffel, ligado a la env FLIGHT_PROVIDER.
+ * Mientras no sea 'duffel' (p. ej. respaldo 'affiliate'), las capacidades
+ * exclusivas de Duffel —como preparar el pago— quedan desactivadas.
+ * El día que Duffel entre en producción basta con poner FLIGHT_PROVIDER=duffel
+ * y se reactivan solas, sin tocar código.
+ */
+export function isDuffelEnabled(): boolean {
+  return useRuntimeConfig().flightProvider === 'duffel'
 }

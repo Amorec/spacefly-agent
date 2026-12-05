@@ -47,6 +47,7 @@
     "errorReturnBefore": "Das Rückflugdatum darf nicht vor dem Abflugdatum liegen."
   },
   "results": {
+    "fallback": "Wir können hier gerade keine Angebote anzeigen. Suche diese Route bei unserem Partner:",
     "selectPrompt": "Geben Sie einen Abflugort, ein Ziel und ein Datum ein, um Flüge zu sehen.",
     "onlyLastMinute": "Nur Last Minute",
     "sortValue": "Beste Wahl",

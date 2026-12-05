@@ -116,6 +116,21 @@ function onSearch(next: FlightSearchParams) {
         {{ errorMessage }}
       </div>
 
+      <div
+        v-else-if="!offers.length && data?.fallbackUrl"
+        class="mt-10 flex flex-col items-center gap-4 text-center text-slate-400"
+      >
+        <p>{{ $t('results.fallback') }}</p>
+        <a
+          :href="data.fallbackUrl"
+          target="_blank"
+          rel="noopener sponsored"
+          class="rounded-lg bg-sky-500 px-5 py-2.5 text-sm font-semibold text-slate-950 transition hover:bg-sky-400"
+        >
+          {{ $t('form.search') }}
+        </a>
+      </div>
+
       <div v-else-if="!offers.length" class="mt-10 text-center text-slate-400">
         {{ $t('results.none') }}
       </div>

@@ -6,6 +6,7 @@ import type { AgentContext, AgentEngine, AgentInterpretation } from './types'
 import type { AgentField, AgentSlots, AgentSuggestion, AgentToolName } from '#shared/types/agent'
 import type { CabinClass } from '#shared/types/flight'
 import { detectOfferId, wantsHotDeals, wantsStays } from '../agentTools'
+import { isDuffelEnabled } from '../providers'
 
 interface LlmConfig {
   apiKey: string
@@ -37,7 +38,7 @@ export function createLlmEngine(config: LlmConfig): AgentEngine {
     name: 'llm',
 
     async interpret(ctx: AgentContext): Promise<AgentInterpretation> {
-      const system = [
+      const systemLines = [
         'You are a friendly flight-booking assistant inside a travel app.',
         `Always answer in the user's language (locale: ${ctx.locale}).`,
         'Your job: understand the user, collect the flight search fields, and reply briefly.',
@@ -48,14 +49,22 @@ export function createLlmEngine(config: LlmConfig): AgentEngine {
         '"city" is a plain city name (free text), NOT an IATA code.',
         'If a field is not yet known, omit it from "slots".',
         'Choose "tool":',
-        '- "get_hot_deals" when the user asks for cheap last-minute flight deals/offers WITHOUT giving a full route (e.g. "what is cheap to leave right now?").',
-        '- "prepare_duffel_payment" ONLY when the user provides a real offer id starting with "off_" (also copy it into "offerId").',
+        '- "get_hot_deals" when the user asks for cheap last-minute flight deals/offers WITHOUT giving a full route (e.g. "what is cheap to leave right now?").'
+      ]
+      // El pago con Duffel solo se ofrece si Duffel está activo (no en el respaldo afiliado).
+      if (isDuffelEnabled()) {
+        systemLines.push(
+          '- "prepare_duffel_payment" ONLY when the user provides a real offer id starting with "off_" (also copy it into "offerId").'
+        )
+      }
+      systemLines.push(
         '- "search_stays" when the user wants a hotel or accommodation (choose it and fill city, checkInDate, checkOutDate).',
         '- otherwise "search".',
         'Ask a short question for the FIRST missing field: for "search" use origin, then destination, then departureDate; for "search_stays" use city, then checkInDate, then checkOutDate.',
         'When something is missing, add up to 6 quick-reply "suggestions" (label shown as a button; value is the text sent back).',
         'Be concise and warm. Never invent flights, prices, or offer ids.'
-      ].join('\n')
+      )
+      const system = systemLines.join('\n')
 
       const body: Record<string, unknown> = {
         model: config.model,
@@ -147,7 +156,7 @@ export function createLlmEngine(config: LlmConfig): AgentEngine {
       }
 
       let tool: AgentToolName = 'search_flexible_last_minute'
-      if (offerId) {
+      if (offerId && isDuffelEnabled()) {
         tool = 'prepare_duffel_payment'
       } else if (isStay) {
         tool = 'search_stays'

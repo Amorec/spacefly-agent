@@ -50,6 +50,7 @@
     "errorReturnBefore": "La fecha de vuelta no puede ser anterior a la de ida."
   },
   "results": {
+    "fallback": "Ahora mismo no podemos mostrar ofertas aquí. Busca esta ruta en nuestro socio:",
     "selectPrompt": "Introduce un origen, un destino y una fecha para ver los vuelos.",
     "onlyLastMinute": "Solo last minute",
     "sortValue": "Mejor opción",

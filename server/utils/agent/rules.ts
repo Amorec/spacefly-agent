@@ -8,6 +8,7 @@ import type { AgentContext, AgentEngine, AgentInterpretation } from './types'
 import type { AgentField, AgentSlots, AgentSuggestion } from '#shared/types/agent'
 import { translate } from './i18n'
 import { detectOfferId, wantsHotDeals, wantsStays } from '../agentTools'
+import { isDuffelEnabled } from '../providers'
 
 // --- Utilidades de texto ---------------------------------------------------
 
@@ -292,8 +293,9 @@ export const rulesEngine: AgentEngine = {
 
   async interpret(ctx: AgentContext): Promise<AgentInterpretation> {
     // Pago: el usuario pega un offer_id real. La IA nunca confirma la orden.
+    // Solo si Duffel está activo (con el respaldo afiliado no hay offer_id).
     const offerId = detectOfferId(ctx.message)
-    if (offerId) {
+    if (offerId && isDuffelEnabled()) {
       return {
         reply: '',
         slots: { ...ctx.slots },

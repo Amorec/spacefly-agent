@@ -47,6 +47,7 @@
     "errorReturnBefore": "Data powrotu nie może być wcześniejsza niż data wylotu."
   },
   "results": {
+    "fallback": "Nie możemy teraz pokazać ofert tutaj. Wyszukaj tę trasę u naszego partnera:",
     "selectPrompt": "Podaj miejsce wylotu, miejsce przylotu i datę, aby zobaczyć loty.",
     "onlyLastMinute": "Tylko last minute",
     "sortValue": "Najlepszy wybór",

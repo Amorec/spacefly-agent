@@ -11,7 +11,7 @@ export async function runFlightSearch(params: FlightSearchParams): Promise<Fligh
   const { offers, filteredOut } = rankOffers(rawOffers)
   // Alimenta el radar de ofertas calientes (caché 2 h) sin romper la respuesta.
   await rememberHotDeals(params, offers).catch(() => {})
-  return {
+  const result: FlightSearchResult = {
     provider: provider.name,
     currency: 'EUR',
     count: offers.length,
@@ -19,4 +19,10 @@ export async function runFlightSearch(params: FlightSearchParams): Promise<Fligh
     filteredOut,
     offers
   }
+  // Respaldo: si el proveedor no genera ofertas propias (p. ej. afiliado),
+  // añade un enlace de búsqueda en el socio para no dejar al usuario sin salida.
+  if (offers.length === 0 && provider.buildSearchUrl) {
+    result.fallbackUrl = provider.buildSearchUrl(params)
+  }
+  return result
 }

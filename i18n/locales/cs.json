@@ -47,6 +47,7 @@
     "errorReturnBefore": "Datum návratu nemůže být dřívější než datum odletu."
   },
   "results": {
+    "fallback": "Právě teď zde nemůžeme zobrazit nabídky. Vyhledejte tuto trasu u našeho partnera:",
     "selectPrompt": "Zadejte odlet, cíl a datum pro zobrazení letů.",
     "onlyLastMinute": "Pouze last minute",
     "sortValue": "Nejlepší volba",

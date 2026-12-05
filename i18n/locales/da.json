@@ -47,6 +47,7 @@
     "errorReturnBefore": "Returdatoen kan ikke være før afrejsedatoen."
   },
   "results": {
+    "fallback": "Vi kan ikke vise tilbud her lige nu. Søg denne rute hos vores partner:",
     "selectPrompt": "Angiv en afrejse, en ankomst og en dato for at se fly.",
     "onlyLastMinute": "Kun last minute",
     "sortValue": "Bedste valg",

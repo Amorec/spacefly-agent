@@ -47,6 +47,7 @@
     "errorReturnBefore": "La data di ritorno non può essere precedente alla data di partenza."
   },
   "results": {
+    "fallback": "Al momento non possiamo mostrare offerte qui. Cerca questa rotta sul nostro partner:",
     "selectPrompt": "Inserisci una partenza, una destinazione e una data per vedere i voli.",
     "onlyLastMinute": "Solo last minute",
     "sortValue": "Scelta migliore",

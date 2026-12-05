@@ -47,6 +47,7 @@
     "errorReturnBefore": "Data întoarcerii nu poate fi mai devreme decât data plecării."
   },
   "results": {
+    "fallback": "Momentan nu putem afișa oferte aici. Caută această rută la partenerul nostru:",
     "selectPrompt": "Introdu o plecare, o destinație și o dată pentru a vedea zboruri.",
     "onlyLastMinute": "Doar last minute",
     "sortValue": "Cea mai bună alegere",

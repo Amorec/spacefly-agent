@@ -47,6 +47,7 @@
     "errorReturnBefore": "De retourdatum mag niet eerder zijn dan de vertrekdatum."
   },
   "results": {
+    "fallback": "We kunnen hier nu geen aanbiedingen tonen. Zoek deze route bij onze partner:",
     "selectPrompt": "Voer een vertrek, een bestemming en een datum in om vluchten te zien.",
     "onlyLastMinute": "Alleen last minute",
     "sortValue": "Beste keuze",

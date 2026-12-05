@@ -47,6 +47,7 @@
     "errorReturnBefore": "Dönüş tarihi kalkış tarihinden önce olamaz."
   },
   "results": {
+    "fallback": "Şu anda burada teklif gösteremiyoruz. Bu rotayı iş ortağımızda ara:",
     "selectPrompt": "Uçuşları görmek için kalkış, varış ve bir tarih girin.",
     "onlyLastMinute": "Yalnızca son dakika",
     "sortValue": "En iyi seçenek",

@@ -47,6 +47,7 @@
     "errorReturnBefore": "Returdatumet kan inte vara tidigare än avgångsdatumet."
   },
   "results": {
+    "fallback": "Vi kan inte visa erbjudanden här just nu. Sök den här rutten hos vår partner:",
     "selectPrompt": "Ange en avgångsort, en destination och ett datum för att se flyg.",
     "onlyLastMinute": "Endast last minute",
     "sortValue": "Bästa val",

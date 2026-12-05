@@ -47,6 +47,7 @@
     "errorReturnBefore": "A data de regresso não pode ser anterior à data de partida."
   },
   "results": {
+    "fallback": "De momento não podemos mostrar ofertas aqui. Procure este trajeto no nosso parceiro:",
     "selectPrompt": "Introduza uma origem, um destino e uma data para ver voos.",
     "onlyLastMinute": "Só de última hora",
     "sortValue": "Melhor escolha",

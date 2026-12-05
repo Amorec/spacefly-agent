@@ -50,6 +50,7 @@
     "errorReturnBefore": "The return date cannot be earlier than the departure date."
   },
   "results": {
+    "fallback": "We can't show offers here right now. Search this route with our partner:",
     "selectPrompt": "Enter an origin, a destination and a date to see flights.",
     "onlyLastMinute": "Last minute only",
     "sortValue": "Best choice",

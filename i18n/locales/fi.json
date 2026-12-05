@@ -47,6 +47,7 @@
     "errorReturnBefore": "Paluupäivä ei voi olla aiempi kuin lähtöpäivä."
   },
   "results": {
+    "fallback": "Emme voi näyttää tarjouksia täällä juuri nyt. Etsi tämä reitti kumppanimme kautta:",
     "selectPrompt": "Syötä lähtö, määränpää ja päivämäärä nähdäksesi lennot.",
     "onlyLastMinute": "Vain last minute",
     "sortValue": "Paras valinta",

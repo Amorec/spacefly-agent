@@ -87,6 +87,8 @@ export default defineNuxtConfig({
     flightProvider: process.env.FLIGHT_PROVIDER || 'mock',
     // Token de Duffel (se rellenará cuando exista la cuenta). Nunca se expone al cliente.
     duffelToken: process.env.DUFFEL_TOKEN || '',
+    // ID de afiliado de Travelpayouts (respaldo Aviasales cuando FLIGHT_PROVIDER=affiliate).
+    travelpayoutsMarker: process.env.TRAVELPAYOUTS_MARKER || '',
     // Dominio público (URLs canónicas, enlaces absolutos). Override: NUXT_PUBLIC_SITE_URL.
     public: {
       siteUrl

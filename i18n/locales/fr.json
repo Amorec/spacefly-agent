@@ -47,6 +47,7 @@
     "errorReturnBefore": "La date de retour ne peut pas être antérieure à la date de départ."
   },
   "results": {
+    "fallback": "Nous ne pouvons pas afficher d'offres ici pour le moment. Recherchez cet itinéraire chez notre partenaire :",
     "selectPrompt": "Saisissez une origine, une destination et une date pour voir les vols.",
     "onlyLastMinute": "Dernière minute uniquement",
     "sortValue": "Meilleur choix",

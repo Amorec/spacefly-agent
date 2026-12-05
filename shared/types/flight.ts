@@ -57,10 +57,17 @@ export interface FlightSearchResult {
   lastMinuteCount: number
   /** Ofertas descartadas por el filtro del algoritmo (ruido). */
   filteredOut?: number
+  /**
+   * Enlace de respaldo cuando el proveedor no genera ofertas propias (p. ej. un
+   * proveedor de afiliado): envía al usuario a buscar y cerrar la compra en el socio.
+   */
+  fallbackUrl?: string
   offers: FlightOffer[]
 }
 
 export interface FlightProvider {
   readonly name: string
   searchFlights(params: FlightSearchParams): Promise<FlightOffer[]>
+  /** Enlace de búsqueda del socio (solo proveedores de afiliado). */
+  buildSearchUrl?(params: FlightSearchParams): string
 }

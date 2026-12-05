@@ -47,6 +47,7 @@
     "errorReturnBefore": "La data de tornada no pot ser anterior a la data d'anada."
   },
   "results": {
+    "fallback": "Ara mateix no podem mostrar ofertes aquí. Cerca aquesta ruta al nostre soci:",
     "selectPrompt": "Introdueix un origen, una destinació i una data per veure vols.",
     "onlyLastMinute": "Només última hora",
     "sortValue": "Millor opció",
