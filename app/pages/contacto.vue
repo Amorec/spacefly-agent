@@ -19,7 +19,7 @@ useHead({ title: 'Contacto — Spacefly' })
         <li><span class="text-slate-500">Empresa:</span> Solhei Solutions (eenmanszaak)</li>
         <li><span class="text-slate-500">KVK-nummer:</span> 42121863</li>
         <li><span class="text-slate-500">BTW (VAT):</span> NL221019224B03</li>
-        <li><span class="text-slate-500">Dirección:</span> [TU DIRECCIÓN], Países Bajos</li>
+        <li><span class="text-slate-500">Dirección:</span> Limbrichthoek 27, 3077 EM Rotterdam, Países Bajos</li>
         <li>
           <span class="text-slate-500">Email:</span>
           <a class="text-sky-400 hover:underline" href="mailto:contact@solheisolutions.com">contact@solheisolutions.com</a>

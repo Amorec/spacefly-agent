@@ -12,7 +12,8 @@ useHead({ title: 'Política de privacidad — Spacefly' })
       <h2 class="text-lg font-semibold text-slate-100">1. Responsable del tratamiento</h2>
       <p>
         El responsable del tratamiento de tus datos es Solhei Solutions (eenmanszaak, KVK-nummer
-        42121863, Países Bajos), que opera el sitio Spacefly. Puedes contactarnos en
+        42121863, Limbrichthoek 27, 3077 EM Rotterdam, Países Bajos), que opera el sitio Spacefly.
+        Puedes contactarnos en
         <a class="text-sky-400 hover:underline" href="mailto:contact@solheisolutions.com">contact@solheisolutions.com</a>.
       </p>
     </section>
