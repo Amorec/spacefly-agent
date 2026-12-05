@@ -1,0 +1,106 @@
+{
+  "app": {
+    "brand": "Rejseagent",
+    "tagline": "Fly, hoteller og pakker til den bedste pris"
+  },
+  "nav": {
+    "flights": "Fly",
+    "agent": "Agent",
+    "hotels": "Hoteller",
+    "packages": "Pakker",
+    "soon": "Kommer snart",
+    "language": "Sprog"
+  },
+  "footer": {
+    "notice": "Demopriser, så længe der ikke er tilsluttet en rigtig dataleverandør."
+  },
+  "home": {
+    "title": "Find billige fly og",
+    "titleHighlight": "last minute-tilbud",
+    "subtitle": "Vi sammenligner de bedste billetpriser og viser dig først de billigste og de mest presserende afgange.",
+    "dealsTitle": "Last minute-tilbud",
+    "dealsBadge": "Kommende afgange",
+    "noDeals": "Der er ingen tilbud lige nu.",
+    "withStop": "Med mellemlanding",
+    "direct": "Direkte",
+    "view": "Se"
+  },
+  "form": {
+    "origin": "Fra",
+    "originPlaceholder": "Madrid, Amsterdam…",
+    "destination": "Til",
+    "destinationPlaceholder": "Barcelona, Lissabon…",
+    "swap": "Byt afrejsested og destination",
+    "departure": "Afrejse",
+    "return": "Retur",
+    "passengers": "Passagerer",
+    "cabin": "Klasse",
+    "cabinEconomy": "Økonomi",
+    "cabinPremium": "Premium økonomi",
+    "cabinBusiness": "Business",
+    "cabinFirst": "Første klasse",
+    "roundTrip": "Tur/retur",
+    "search": "Søg fly",
+    "errorAirports": "Vælg en afrejse- og en ankomstlufthavn.",
+    "errorSame": "Afrejse og ankomst kan ikke være den samme.",
+    "errorDeparture": "Angiv afrejsedatoen.",
+    "errorReturnBefore": "Returdatoen kan ikke være før afrejsedatoen."
+  },
+  "results": {
+    "selectPrompt": "Angiv en afrejse, en ankomst og en dato for at se fly.",
+    "onlyLastMinute": "Kun last minute",
+    "sortValue": "Bedste valg",
+    "sortPrice": "Billigste",
+    "sortDuration": "Hurtigste",
+    "count": "Resultater: {count}",
+    "provider": "udbyder: {provider}",
+    "filteredOut": "Filtreret fra: {count}",
+    "passengers": "Passagerer: {count}",
+    "returnPrefix": "retur",
+    "none": "Ingen fly matcher disse kriterier. Prøv andre datoer.",
+    "error": "Søgningen kunne ikke gennemføres."
+  },
+  "card": {
+    "recommended": "Anbefalet",
+    "direct": "Direkte",
+    "oneStop": "1 mellemlanding",
+    "stops": "{count} mellemlandinger",
+    "lastMinute": "Last minute",
+    "outbound": "Udrejse",
+    "inbound": "Hjemrejse",
+    "single": "Rejse",
+    "perPassenger": "{price} pr. passager",
+    "seatsAvailable": "Ledige pladser: {count}",
+    "viewOffer": "Se tilbud"
+  },
+  "agent": {
+    "title": "Rejseagent",
+    "intro": "Hej! Fortæl mig om din rejse, så finder jeg de bedste fly. For eksempel: “billige fly fra Madrid til Lissabon i marts”.",
+    "examples": [
+      "Billige fly fra Madrid til Lissabon",
+      "Jeg vil til Rom i april fra Barcelona",
+      "Fly til New York i sommer"
+    ],
+    "inputPlaceholder": "Beskriv din rejse…",
+    "send": "Send",
+    "reset": "Start forfra",
+    "askOrigin": "Godt. Hvilken by flyver du fra?",
+    "askDestination": "Perfekt, du rejser fra {origin}. Hvor vil du hen?",
+    "askDate": "Hvilken dato vil du rejse?",
+    "ready": "Søger fly fra {origin} til {destination} den {date}…",
+    "searching": "Søger fly…",
+    "found": "Jeg fandt {count} fly rangeret efter algoritmen. Den bedste mulighed er fremhævet.",
+    "noResults": "Jeg kunne ikke finde fly for disse kriterier. Skal vi prøve andre datoer?",
+    "viewResults": "Se de {count} fly",
+    "error": "Beklager, noget gik galt. Kan du prøve igen?",
+    "dateTomorrow": "I morgen",
+    "dateWeek": "Om en uge",
+    "dateTwoWeeks": "Om to uger",
+    "dateNextMonth": "Næste måned"
+  },
+  "errors": {
+    "rateLimit": "For mange søgninger i træk. Vent et par sekunder, og prøv igen.",
+    "validation": "Søgeparametrene er ikke gyldige.",
+    "generic": "Søgningen kunne ikke gennemføres."
+  }
+}

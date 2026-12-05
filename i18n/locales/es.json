@@ -1,0 +1,110 @@
+{
+  "app": {
+    "brand": "Agente de Viajes",
+    "tagline": "Vuelos, hoteles y paquetes al mejor precio"
+  },
+  "nav": {
+    "flights": "Vuelos",
+    "agent": "Agente",
+    "hotels": "Hoteles",
+    "packages": "Paquetes",
+    "soon": "Próximamente",
+    "language": "Idioma"
+  },
+  "footer": {
+    "notice": "Precios de demostración mientras no hay proveedor de datos real conectado."
+  },
+  "home": {
+    "title": "Encuentra vuelos baratos y",
+    "titleHighlight": "last minute",
+    "subtitle": "Comparamos las mejores tarifas y te mostramos primero las más baratas y las salidas más urgentes.",
+    "dealsTitle": "Ofertas last minute",
+    "dealsBadge": "Salidas próximas",
+    "noDeals": "No hay ofertas disponibles ahora mismo.",
+    "withStop": "Con escala",
+    "direct": "Directo",
+    "view": "Ver"
+  },
+  "form": {
+    "origin": "Origen",
+    "originPlaceholder": "Madrid, Ámsterdam…",
+    "destination": "Destino",
+    "destinationPlaceholder": "Barcelona, Lisboa…",
+    "swap": "Intercambiar origen y destino",
+    "departure": "Ida",
+    "return": "Vuelta",
+    "passengers": "Pasajeros",
+    "cabin": "Clase",
+    "cabinEconomy": "Turista",
+    "cabinPremium": "Turista premium",
+    "cabinBusiness": "Business",
+    "cabinFirst": "Primera",
+    "roundTrip": "Ida y vuelta",
+    "search": "Buscar vuelos",
+    "errorAirports": "Selecciona un aeropuerto de origen y otro de destino.",
+    "errorSame": "El origen y el destino no pueden ser iguales.",
+    "errorDeparture": "Indica la fecha de ida.",
+    "errorReturnBefore": "La fecha de vuelta no puede ser anterior a la de ida."
+  },
+  "results": {
+    "selectPrompt": "Introduce un origen, un destino y una fecha para ver los vuelos.",
+    "onlyLastMinute": "Solo last minute",
+    "sortValue": "Mejor opción",
+    "sortPrice": "Más baratos",
+    "sortDuration": "Más rápidos",
+    "count": "Resultados: {count}",
+    "provider": "proveedor: {provider}",
+    "filteredOut": "Descartados: {count}",
+    "passengers": "Pasajeros: {count}",
+    "returnPrefix": "vuelta",
+    "none": "No hay vuelos que cumplan estos criterios. Prueba con otras fechas.",
+    "error": "No se pudo completar la búsqueda."
+  },
+  "card": {
+    "recommended": "Recomendado",
+    "direct": "Directo",
+    "oneStop": "1 escala",
+    "stops": "{count} escalas",
+    "lastMinute": "Last minute",
+    "outbound": "Ida",
+    "inbound": "Vuelta",
+    "single": "Trayecto",
+    "perPassenger": "{price} por pasajero",
+    "seatsAvailable": "Plazas disponibles: {count}",
+    "viewOffer": "Ver oferta"
+  },
+  "agent": {
+    "title": "Agente de viajes",
+    "intro": "¡Hola! Cuéntame tu viaje y te busco los mejores vuelos. Por ejemplo: «vuelos baratos de Madrid a Lisboa en marzo».",
+    "examples": [
+      "Vuelos baratos de Madrid a Lisboa",
+      "Quiero ir a Roma en abril desde Barcelona",
+      "Vuelos a Nueva York este verano"
+    ],
+    "inputPlaceholder": "Escribe tu viaje…",
+    "send": "Enviar",
+    "reset": "Empezar de nuevo",
+    "askOrigin": "Genial. ¿Desde qué ciudad sales?",
+    "askDestination": "Perfecto, sales desde {origin}. ¿A dónde quieres ir?",
+    "askDate": "¿Para qué fecha quieres el viaje?",
+    "ready": "Buscando vuelos de {origin} a {destination} el {date}…",
+    "searching": "Buscando vuelos…",
+    "found": "He encontrado {count} vuelos ordenados por el algoritmo. La mejor opción está destacada.",
+    "noResults": "No he encontrado vuelos para esos criterios. ¿Probamos con otras fechas?",
+    "viewResults": "Ver los {count} vuelos",
+    "error": "Lo siento, algo ha fallado. ¿Puedes intentarlo otra vez?",
+    "dateTomorrow": "Mañana",
+    "dateWeek": "En una semana",
+    "dateTwoWeeks": "En dos semanas",
+    "dateNextMonth": "El próximo mes",
+    "hotDeals": "Radar de ofertas: {count} chollos de última hora (cacheados hace menos de 2 h).",
+    "hotDealsEmpty": "El radar está vacío ahora mismo. Dime tu ruta y fechas y cazo los mejores precios.",
+    "paymentReady": "He preparado el pago de {amount} {currency}. Confírmalo tú con tu tarjeta o Apple/Google Pay: yo nunca cierro la compra.",
+    "paymentError": "No he podido preparar el pago de esa oferta. Puede que ya haya caducado."
+  },
+  "errors": {
+    "rateLimit": "Demasiadas búsquedas seguidas. Espera unos segundos e inténtalo de nuevo.",
+    "validation": "Los parámetros de búsqueda no son válidos.",
+    "generic": "No se pudo completar la búsqueda."
+  }
+}

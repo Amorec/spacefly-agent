@@ -1,0 +1,106 @@
+{
+  "app": {
+    "brand": "Agent de călătorie",
+    "tagline": "Zboruri, hoteluri și pachete la cel mai bun preț"
+  },
+  "nav": {
+    "flights": "Zboruri",
+    "agent": "Agent",
+    "hotels": "Hoteluri",
+    "packages": "Pachete",
+    "soon": "În curând",
+    "language": "Limbă"
+  },
+  "footer": {
+    "notice": "Prețuri demonstrative până când este conectat un furnizor real de date."
+  },
+  "home": {
+    "title": "Găsește zboruri ieftine și",
+    "titleHighlight": "oferte last minute",
+    "subtitle": "Comparăm cele mai bune tarife și îți arătăm mai întâi plecările cele mai ieftine și cele mai urgente.",
+    "dealsTitle": "Oferte last minute",
+    "dealsBadge": "Plecări viitoare",
+    "noDeals": "Momentan nu există oferte disponibile.",
+    "withStop": "Cu escală",
+    "direct": "Direct",
+    "view": "Vezi"
+  },
+  "form": {
+    "origin": "De la",
+    "originPlaceholder": "Madrid, Amsterdam…",
+    "destination": "Spre",
+    "destinationPlaceholder": "Barcelona, Lisabona…",
+    "swap": "Inversează plecarea și destinația",
+    "departure": "Plecare",
+    "return": "Întoarcere",
+    "passengers": "Pasageri",
+    "cabin": "Clasă",
+    "cabinEconomy": "Economic",
+    "cabinPremium": "Economic premium",
+    "cabinBusiness": "Business",
+    "cabinFirst": "Clasa întâi",
+    "roundTrip": "Dus-întors",
+    "search": "Caută zboruri",
+    "errorAirports": "Selectează un aeroport de plecare și unul de destinație.",
+    "errorSame": "Plecarea și destinația nu pot fi identice.",
+    "errorDeparture": "Introdu data plecării.",
+    "errorReturnBefore": "Data întoarcerii nu poate fi mai devreme decât data plecării."
+  },
+  "results": {
+    "selectPrompt": "Introdu o plecare, o destinație și o dată pentru a vedea zboruri.",
+    "onlyLastMinute": "Doar last minute",
+    "sortValue": "Cea mai bună alegere",
+    "sortPrice": "Cel mai ieftin",
+    "sortDuration": "Cel mai rapid",
+    "count": "Rezultate: {count}",
+    "provider": "furnizor: {provider}",
+    "filteredOut": "Filtrate: {count}",
+    "passengers": "Pasageri: {count}",
+    "returnPrefix": "întoarcere",
+    "none": "Niciun zbor nu corespunde acestor criterii. Încearcă alte date.",
+    "error": "Căutarea nu a putut fi finalizată."
+  },
+  "card": {
+    "recommended": "Recomandat",
+    "direct": "Direct",
+    "oneStop": "1 escală",
+    "stops": "{count} escale",
+    "lastMinute": "Last minute",
+    "outbound": "Dus",
+    "inbound": "Întors",
+    "single": "Călătorie",
+    "perPassenger": "{price} per pasager",
+    "seatsAvailable": "Locuri disponibile: {count}",
+    "viewOffer": "Vezi oferta"
+  },
+  "agent": {
+    "title": "Agent de călătorie",
+    "intro": "Bună! Povestește-mi despre călătoria ta și îți voi găsi cele mai bune zboruri. De exemplu: „zboruri ieftine de la Madrid la Lisabona în martie”.",
+    "examples": [
+      "Zboruri ieftine de la Madrid la Lisabona",
+      "Vreau să merg la Roma în aprilie din Barcelona",
+      "Zboruri spre New York vara asta"
+    ],
+    "inputPlaceholder": "Descrie călătoria ta…",
+    "send": "Trimite",
+    "reset": "Începe din nou",
+    "askOrigin": "Super. Din ce oraș pleci?",
+    "askDestination": "Perfect, pleci din {origin}. Unde vrei să mergi?",
+    "askDate": "În ce dată vrei să călătorești?",
+    "ready": "Se caută zboruri de la {origin} la {destination} pe {date}…",
+    "searching": "Se caută zboruri…",
+    "found": "Am găsit {count} zboruri clasate de algoritm. Cea mai bună opțiune este evidențiată.",
+    "noResults": "Nu am găsit zboruri pentru aceste criterii. Încercăm alte date?",
+    "viewResults": "Vezi cele {count} zboruri",
+    "error": "Îmi pare rău, ceva nu a mers bine. Poți încerca din nou?",
+    "dateTomorrow": "Mâine",
+    "dateWeek": "Într-o săptămână",
+    "dateTwoWeeks": "În două săptămâni",
+    "dateNextMonth": "Luna viitoare"
+  },
+  "errors": {
+    "rateLimit": "Prea multe căutări la rând. Așteaptă câteva secunde și încearcă din nou.",
+    "validation": "Parametrii căutării nu sunt valizi.",
+    "generic": "Căutarea nu a putut fi finalizată."
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "app": {
+    "brand": "Matka-agentti",
+    "tagline": "Lennot, hotellit ja paketit parhaaseen hintaan"
+  },
+  "nav": {
+    "flights": "Lennot",
+    "agent": "Agentti",
+    "hotels": "Hotellit",
+    "packages": "Paketit",
+    "soon": "Tulossa pian",
+    "language": "Kieli"
+  },
+  "footer": {
+    "notice": "Demohinnat, kunnes todellinen tietolähde on yhdistetty."
+  },
+  "home": {
+    "title": "Löydä edulliset lennot ja",
+    "titleHighlight": "last minute -tarjoukset",
+    "subtitle": "Vertailemme parhaat hinnat ja näytämme sinulle ensin edullisimmat ja kiireellisimmät lähdöt.",
+    "dealsTitle": "Last minute -tarjoukset",
+    "dealsBadge": "Tulevat lähdöt",
+    "noDeals": "Tarjouksia ei ole juuri nyt saatavilla.",
+    "withStop": "Välilaskulla",
+    "direct": "Suora",
+    "view": "Näytä"
+  },
+  "form": {
+    "origin": "Mistä",
+    "originPlaceholder": "Madrid, Amsterdam…",
+    "destination": "Minne",
+    "destinationPlaceholder": "Barcelona, Lissabon…",
+    "swap": "Vaihda lähtöpaikka ja määränpää",
+    "departure": "Lähtö",
+    "return": "Paluu",
+    "passengers": "Matkustajat",
+    "cabin": "Luokka",
+    "cabinEconomy": "Turistiluokka",
+    "cabinPremium": "Premium economy",
+    "cabinBusiness": "Business",
+    "cabinFirst": "Ykkösluokka",
+    "roundTrip": "Meno-paluu",
+    "search": "Etsi lentoja",
+    "errorAirports": "Valitse lähtö- ja määränpää lentokenttä.",
+    "errorSame": "Lähtö ja määränpää eivät voi olla samat.",
+    "errorDeparture": "Anna lähtöpäivä.",
+    "errorReturnBefore": "Paluupäivä ei voi olla aiempi kuin lähtöpäivä."
+  },
+  "results": {
+    "selectPrompt": "Syötä lähtö, määränpää ja päivämäärä nähdäksesi lennot.",
+    "onlyLastMinute": "Vain last minute",
+    "sortValue": "Paras valinta",
+    "sortPrice": "Halvimmat",
+    "sortDuration": "Nopeimmat",
+    "count": "Tulokset: {count}",
+    "provider": "tarjoaja: {provider}",
+    "filteredOut": "Suodatettu pois: {count}",
+    "passengers": "Matkustajat: {count}",
+    "returnPrefix": "paluu",
+    "none": "Yksikään lento ei vastaa näitä kriteerejä. Kokeile muita päivämääriä.",
+    "error": "Hakua ei voitu suorittaa loppuun."
+  },
+  "card": {
+    "recommended": "Suositeltu",
+    "direct": "Suora",
+    "oneStop": "1 välilasku",
+    "stops": "{count} välilaskua",
+    "lastMinute": "Last minute",
+    "outbound": "Meno",
+    "inbound": "Paluu",
+    "single": "Matka",
+    "perPassenger": "{price} per matkustaja",
+    "seatsAvailable": "Vapaita paikkoja: {count}",
+    "viewOffer": "Näytä tarjous"
+  },
+  "agent": {
+    "title": "Matka-agentti",
+    "intro": "Hei! Kerro matkastasi, niin etsin parhaat lennot. Esimerkiksi: “edulliset lennot Madridista Lissaboniin maaliskuussa”.",
+    "examples": [
+      "Edulliset lennot Madridista Lissaboniin",
+      "Haluan mennä Roomaan huhtikuussa Barcelonasta",
+      "Lennot New Yorkiin tänä kesänä"
+    ],
+    "inputPlaceholder": "Kuvaile matkasi…",
+    "send": "Lähetä",
+    "reset": "Aloita alusta",
+    "askOrigin": "Hienoa. Mistä kaupungista lennät?",
+    "askDestination": "Täydellistä, lähdet paikasta {origin}. Minne haluat mennä?",
+    "askDate": "Minä päivänä haluat matkustaa?",
+    "ready": "Etsitään lentoja paikasta {origin} paikkaan {destination} {date}…",
+    "searching": "Etsitään lentoja…",
+    "found": "Löysin {count} lentoa algoritmin mukaan järjestettynä. Paras vaihtoehto on korostettu.",
+    "noResults": "En löytänyt lentoja näillä kriteereillä. Kokeillaanko muita päivämääriä?",
+    "viewResults": "Näytä {count} lentoa",
+    "error": "Valitettavasti jotain meni pieleen. Voitko yrittää uudelleen?",
+    "dateTomorrow": "Huomenna",
+    "dateWeek": "Viikon päästä",
+    "dateTwoWeeks": "Kahden viikon päästä",
+    "dateNextMonth": "Ensi kuussa"
+  },
+  "errors": {
+    "rateLimit": "Liian monta hakua peräkkäin. Odota muutama sekunti ja yritä uudelleen.",
+    "validation": "Haun parametrit eivät ole kelvollisia.",
+    "generic": "Hakua ei voitu suorittaa loppuun."
+  }
+}

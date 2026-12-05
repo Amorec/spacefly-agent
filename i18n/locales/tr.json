@@ -1,0 +1,106 @@
+{
+  "app": {
+    "brand": "Seyahat Acentesi",
+    "tagline": "En iyi fiyata uçuşlar, oteller ve paketler"
+  },
+  "nav": {
+    "flights": "Uçuşlar",
+    "agent": "Acenta",
+    "hotels": "Oteller",
+    "packages": "Paketler",
+    "soon": "Yakında",
+    "language": "Dil"
+  },
+  "footer": {
+    "notice": "Gerçek bir veri sağlayıcı bağlanana kadar gösterilen demo fiyatlar."
+  },
+  "home": {
+    "title": "Ucuz uçuşlar bulun ve",
+    "titleHighlight": "son dakika fırsatları",
+    "subtitle": "En iyi fiyatları karşılaştırır, size önce en ucuz ve en acil kalkışları gösteririz.",
+    "dealsTitle": "Son dakika fırsatları",
+    "dealsBadge": "Yaklaşan kalkışlar",
+    "noDeals": "Şu anda mevcut teklif yok.",
+    "withStop": "Aktarmalı",
+    "direct": "Direkt",
+    "view": "Görüntüle"
+  },
+  "form": {
+    "origin": "Nereden",
+    "originPlaceholder": "Madrid, Amsterdam…",
+    "destination": "Nereye",
+    "destinationPlaceholder": "Barselona, Lizbon…",
+    "swap": "Kalkış ve varış yerlerini değiştir",
+    "departure": "Kalkış",
+    "return": "Dönüş",
+    "passengers": "Yolcular",
+    "cabin": "Sınıf",
+    "cabinEconomy": "Ekonomi",
+    "cabinPremium": "Premium ekonomi",
+    "cabinBusiness": "Business",
+    "cabinFirst": "Birinci",
+    "roundTrip": "Gidiş-dönüş",
+    "search": "Uçuş ara",
+    "errorAirports": "Bir kalkış ve bir varış havalimanı seçin.",
+    "errorSame": "Kalkış ve varış yeri aynı olamaz.",
+    "errorDeparture": "Kalkış tarihini girin.",
+    "errorReturnBefore": "Dönüş tarihi kalkış tarihinden önce olamaz."
+  },
+  "results": {
+    "selectPrompt": "Uçuşları görmek için kalkış, varış ve bir tarih girin.",
+    "onlyLastMinute": "Yalnızca son dakika",
+    "sortValue": "En iyi seçenek",
+    "sortPrice": "En ucuz",
+    "sortDuration": "En hızlı",
+    "count": "Sonuçlar: {count}",
+    "provider": "sağlayıcı: {provider}",
+    "filteredOut": "Filtrelenen: {count}",
+    "passengers": "Yolcular: {count}",
+    "returnPrefix": "dönüş",
+    "none": "Bu kriterlere uyan uçuş yok. Başka tarihler deneyin.",
+    "error": "Arama tamamlanamadı."
+  },
+  "card": {
+    "recommended": "Önerilen",
+    "direct": "Direkt",
+    "oneStop": "1 aktarma",
+    "stops": "{count} aktarma",
+    "lastMinute": "Son dakika",
+    "outbound": "Gidiş",
+    "inbound": "Dönüş",
+    "single": "Yolculuk",
+    "perPassenger": "{price} yolcu başına",
+    "seatsAvailable": "Mevcut koltuklar: {count}",
+    "viewOffer": "Teklifi görüntüle"
+  },
+  "agent": {
+    "title": "Seyahat acentesi",
+    "intro": "Merhaba! Bana seyahatinizden bahsedin, size en iyi uçuşları bulayım. Örneğin: \"Mart ayında Madrid'den Lizbon'a ucuz uçuşlar\".",
+    "examples": [
+      "Madrid'den Lizbon'a ucuz uçuşlar",
+      "Nisan ayında Barselona'dan Roma'ya gitmek istiyorum",
+      "Bu yaz New York'a uçuşlar"
+    ],
+    "inputPlaceholder": "Seyahatinizi tanımlayın…",
+    "send": "Gönder",
+    "reset": "Baştan başla",
+    "askOrigin": "Harika. Hangi şehirden uçuyorsunuz?",
+    "askDestination": "Mükemmel, {origin} kalkışlısınız. Nereye gitmek istiyorsunuz?",
+    "askDate": "Hangi tarihte seyahat etmek istiyorsunuz?",
+    "ready": "{origin} → {destination} için {date} tarihinde uçuşlar aranıyor…",
+    "searching": "Uçuşlar aranıyor…",
+    "found": "Algoritmaya göre sıralanmış {count} uçuş buldum. En iyi seçenek vurgulanmıştır.",
+    "noResults": "Bu kriterlere uygun uçuş bulamadım. Başka tarihler deneyelim mi?",
+    "viewResults": "{count} uçuşu görüntüle",
+    "error": "Üzgünüm, bir şeyler ters gitti. Tekrar deneyebilir misiniz?",
+    "dateTomorrow": "Yarın",
+    "dateWeek": "Bir hafta içinde",
+    "dateTwoWeeks": "İki hafta içinde",
+    "dateNextMonth": "Gelecek ay"
+  },
+  "errors": {
+    "rateLimit": "Arka arkaya çok fazla arama yaptınız. Birkaç saniye bekleyip tekrar deneyin.",
+    "validation": "Arama parametreleri geçerli değil.",
+    "generic": "Arama tamamlanamadı."
+  }
+}

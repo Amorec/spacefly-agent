@@ -1,0 +1,106 @@
+{
+  "app": {
+    "brand": "Travel Agent",
+    "tagline": "Vluchten, hotels en pakketten tegen de beste prijs"
+  },
+  "nav": {
+    "flights": "Vluchten",
+    "agent": "Agent",
+    "hotels": "Hotels",
+    "packages": "Pakketten",
+    "soon": "Binnenkort beschikbaar",
+    "language": "Taal"
+  },
+  "footer": {
+    "notice": "Demoprijzen zolang er geen echte dataprovider is aangesloten."
+  },
+  "home": {
+    "title": "Vind goedkope vluchten en",
+    "titleHighlight": "last minute aanbiedingen",
+    "subtitle": "We vergelijken de beste tarieven en tonen je eerst de goedkoopste en de meest dringende vertrekken.",
+    "dealsTitle": "Last minute aanbiedingen",
+    "dealsBadge": "Aankomende vertrekken",
+    "noDeals": "Momenteel zijn er geen aanbiedingen beschikbaar.",
+    "withStop": "Met tussenstop",
+    "direct": "Direct",
+    "view": "Bekijken"
+  },
+  "form": {
+    "origin": "Van",
+    "originPlaceholder": "Madrid, Amsterdam…",
+    "destination": "Naar",
+    "destinationPlaceholder": "Barcelona, Lissabon…",
+    "swap": "Vertrek en bestemming omwisselen",
+    "departure": "Vertrek",
+    "return": "Retour",
+    "passengers": "Passagiers",
+    "cabin": "Klasse",
+    "cabinEconomy": "Economy",
+    "cabinPremium": "Premium economy",
+    "cabinBusiness": "Business",
+    "cabinFirst": "First",
+    "roundTrip": "Retourvlucht",
+    "search": "Vluchten zoeken",
+    "errorAirports": "Selecteer een vertrekluchthaven en een bestemmingsluchthaven.",
+    "errorSame": "Vertrek en bestemming mogen niet hetzelfde zijn.",
+    "errorDeparture": "Voer de vertrekdatum in.",
+    "errorReturnBefore": "De retourdatum mag niet eerder zijn dan de vertrekdatum."
+  },
+  "results": {
+    "selectPrompt": "Voer een vertrek, een bestemming en een datum in om vluchten te zien.",
+    "onlyLastMinute": "Alleen last minute",
+    "sortValue": "Beste keuze",
+    "sortPrice": "Goedkoopste",
+    "sortDuration": "Snelste",
+    "count": "Resultaten: {count}",
+    "provider": "aanbieder: {provider}",
+    "filteredOut": "Uitgefilterd: {count}",
+    "passengers": "Passagiers: {count}",
+    "returnPrefix": "retour",
+    "none": "Geen vluchten voldoen aan deze criteria. Probeer andere datums.",
+    "error": "De zoekopdracht kon niet worden voltooid."
+  },
+  "card": {
+    "recommended": "Aanbevolen",
+    "direct": "Direct",
+    "oneStop": "1 tussenstop",
+    "stops": "{count} tussenstops",
+    "lastMinute": "Last minute",
+    "outbound": "Heenreis",
+    "inbound": "Retour",
+    "single": "Reis",
+    "perPassenger": "{price} per passagier",
+    "seatsAvailable": "Beschikbare stoelen: {count}",
+    "viewOffer": "Bekijk aanbod"
+  },
+  "agent": {
+    "title": "Reisagent",
+    "intro": "Hallo! Vertel me over je reis en ik vind de beste vluchten. Bijvoorbeeld: „goedkope vluchten van Madrid naar Lissabon in maart”.",
+    "examples": [
+      "Goedkope vluchten van Madrid naar Lissabon",
+      "Ik wil in april van Barcelona naar Rome",
+      "Vluchten naar New York deze zomer"
+    ],
+    "inputPlaceholder": "Beschrijf je reis…",
+    "send": "Verzenden",
+    "reset": "Opnieuw beginnen",
+    "askOrigin": "Mooi. Vanuit welke stad vertrek je?",
+    "askDestination": "Perfect, je vertrekt vanuit {origin}. Waar wil je naartoe?",
+    "askDate": "Op welke datum wil je reizen?",
+    "ready": "Vluchten zoeken van {origin} naar {destination} op {date}…",
+    "searching": "Vluchten zoeken…",
+    "found": "Ik heb {count} vluchten gevonden, gerangschikt volgens het algoritme. De beste optie is gemarkeerd.",
+    "noResults": "Ik kon geen vluchten vinden voor die criteria. Zullen we andere datums proberen?",
+    "viewResults": "Bekijk de {count} vluchten",
+    "error": "Sorry, er is iets misgegaan. Kun je het opnieuw proberen?",
+    "dateTomorrow": "Morgen",
+    "dateWeek": "Over een week",
+    "dateTwoWeeks": "Over twee weken",
+    "dateNextMonth": "Volgende maand"
+  },
+  "errors": {
+    "rateLimit": "Te veel zoekopdrachten achter elkaar. Wacht een paar seconden en probeer het opnieuw.",
+    "validation": "De zoekparameters zijn niet geldig.",
+    "generic": "De zoekopdracht kon niet worden voltooid."
+  }
+}

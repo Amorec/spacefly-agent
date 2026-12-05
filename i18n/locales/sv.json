@@ -1,0 +1,106 @@
+{
+  "app": {
+    "brand": "Travel Agent",
+    "tagline": "Flyg, hotell och paket till bästa pris"
+  },
+  "nav": {
+    "flights": "Flyg",
+    "agent": "Agent",
+    "hotels": "Hotell",
+    "packages": "Paket",
+    "soon": "Kommer snart",
+    "language": "Språk"
+  },
+  "footer": {
+    "notice": "Demopriser så länge ingen riktig dataleverantör är ansluten."
+  },
+  "home": {
+    "title": "Hitta billiga flyg och",
+    "titleHighlight": "last minute-erbjudanden",
+    "subtitle": "Vi jämför de bästa priserna och visar de billigaste och mest brådskande avgångarna först.",
+    "dealsTitle": "Last minute-erbjudanden",
+    "dealsBadge": "Kommande avgångar",
+    "noDeals": "Inga erbjudanden tillgängliga just nu.",
+    "withStop": "Med mellanlandning",
+    "direct": "Direkt",
+    "view": "Visa"
+  },
+  "form": {
+    "origin": "Från",
+    "originPlaceholder": "Madrid, Amsterdam…",
+    "destination": "Till",
+    "destinationPlaceholder": "Barcelona, Lissabon…",
+    "swap": "Byt avgångs- och destinationsort",
+    "departure": "Avgång",
+    "return": "Retur",
+    "passengers": "Passagerare",
+    "cabin": "Klass",
+    "cabinEconomy": "Ekonomi",
+    "cabinPremium": "Premium ekonomi",
+    "cabinBusiness": "Business",
+    "cabinFirst": "Första",
+    "roundTrip": "Tur och retur",
+    "search": "Sök flyg",
+    "errorAirports": "Välj en avgångsflygplats och en destinationsflygplats.",
+    "errorSame": "Avgångsort och destination kan inte vara samma.",
+    "errorDeparture": "Ange avgångsdatum.",
+    "errorReturnBefore": "Returdatumet kan inte vara tidigare än avgångsdatumet."
+  },
+  "results": {
+    "selectPrompt": "Ange en avgångsort, en destination och ett datum för att se flyg.",
+    "onlyLastMinute": "Endast last minute",
+    "sortValue": "Bästa val",
+    "sortPrice": "Billigast",
+    "sortDuration": "Snabbast",
+    "count": "Resultat: {count}",
+    "provider": "leverantör: {provider}",
+    "filteredOut": "Bortfiltrerade: {count}",
+    "passengers": "Passagerare: {count}",
+    "returnPrefix": "retur",
+    "none": "Inga flyg matchar dessa kriterier. Prova andra datum.",
+    "error": "Sökningen kunde inte slutföras."
+  },
+  "card": {
+    "recommended": "Rekommenderas",
+    "direct": "Direkt",
+    "oneStop": "1 mellanlandning",
+    "stops": "{count} mellanlandningar",
+    "lastMinute": "Last minute",
+    "outbound": "Utresa",
+    "inbound": "Retur",
+    "single": "Resa",
+    "perPassenger": "{price} per passagerare",
+    "seatsAvailable": "Lediga platser: {count}",
+    "viewOffer": "Visa erbjudande"
+  },
+  "agent": {
+    "title": "Reseagent",
+    "intro": "Hej! Berätta om din resa så hittar jag de bästa flygen. Till exempel: ”billiga flyg från Madrid till Lissabon i mars”.",
+    "examples": [
+      "Billiga flyg från Madrid till Lissabon",
+      "Jag vill åka till Rom i april från Barcelona",
+      "Flyg till New York i sommar"
+    ],
+    "inputPlaceholder": "Beskriv din resa…",
+    "send": "Skicka",
+    "reset": "Börja om",
+    "askOrigin": "Bra. Vilken stad flyger du från?",
+    "askDestination": "Perfekt, du åker från {origin}. Vart vill du åka?",
+    "askDate": "Vilket datum vill du resa?",
+    "ready": "Söker flyg från {origin} till {destination} den {date}…",
+    "searching": "Söker flyg…",
+    "found": "Jag hittade {count} flyg rankade av algoritmen. Det bästa alternativet är markerat.",
+    "noResults": "Jag kunde inte hitta några flyg för dessa kriterier. Ska vi prova andra datum?",
+    "viewResults": "Visa de {count} flygen",
+    "error": "Tyvärr, något gick fel. Kan du försöka igen?",
+    "dateTomorrow": "I morgon",
+    "dateWeek": "Om en vecka",
+    "dateTwoWeeks": "Om två veckor",
+    "dateNextMonth": "Nästa månad"
+  },
+  "errors": {
+    "rateLimit": "För många sökningar i rad. Vänta några sekunder och försök igen.",
+    "validation": "Sökparametrarna är inte giltiga.",
+    "generic": "Sökningen kunde inte slutföras."
+  }
+}

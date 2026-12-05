@@ -1,0 +1,106 @@
+{
+  "app": {
+    "brand": "Cestovní agent",
+    "tagline": "Letenky, hotely a balíčky za nejlepší cenu"
+  },
+  "nav": {
+    "flights": "Letenky",
+    "agent": "Agent",
+    "hotels": "Hotely",
+    "packages": "Balíčky",
+    "soon": "Již brzy",
+    "language": "Jazyk"
+  },
+  "footer": {
+    "notice": "Demo ceny, dokud není připojen skutečný poskytovatel dat."
+  },
+  "home": {
+    "title": "Najděte levné letenky a",
+    "titleHighlight": "last minute nabídky",
+    "subtitle": "Porovnáváme nejlepší ceny a jako první vám ukážeme ty nejlevnější a nejnaléhavější odlety.",
+    "dealsTitle": "Last minute nabídky",
+    "dealsBadge": "Nadcházející odlety",
+    "noDeals": "Momentálně nejsou k dispozici žádné nabídky.",
+    "withStop": "S přestupem",
+    "direct": "Přímý",
+    "view": "Zobrazit"
+  },
+  "form": {
+    "origin": "Odkud",
+    "originPlaceholder": "Madrid, Amsterdam…",
+    "destination": "Kam",
+    "destinationPlaceholder": "Barcelona, Lisabon…",
+    "swap": "Prohodit odlet a cíl",
+    "departure": "Odlet",
+    "return": "Návrat",
+    "passengers": "Cestující",
+    "cabin": "Třída",
+    "cabinEconomy": "Ekonomická",
+    "cabinPremium": "Premium ekonomická",
+    "cabinBusiness": "Business",
+    "cabinFirst": "První třída",
+    "roundTrip": "Zpáteční",
+    "search": "Hledat letenky",
+    "errorAirports": "Vyberte letiště odletu a letiště cíle.",
+    "errorSame": "Odlet a cíl nemohou být stejné.",
+    "errorDeparture": "Zadejte datum odletu.",
+    "errorReturnBefore": "Datum návratu nemůže být dřívější než datum odletu."
+  },
+  "results": {
+    "selectPrompt": "Zadejte odlet, cíl a datum pro zobrazení letů.",
+    "onlyLastMinute": "Pouze last minute",
+    "sortValue": "Nejlepší volba",
+    "sortPrice": "Nejlevnější",
+    "sortDuration": "Nejrychlejší",
+    "count": "Výsledky: {count}",
+    "provider": "poskytovatel: {provider}",
+    "filteredOut": "Odfiltrováno: {count}",
+    "passengers": "Cestující: {count}",
+    "returnPrefix": "návrat",
+    "none": "Tomuto kritériu neodpovídají žádné lety. Zkuste jiná data.",
+    "error": "Vyhledávání se nepodařilo dokončit."
+  },
+  "card": {
+    "recommended": "Doporučeno",
+    "direct": "Přímý",
+    "oneStop": "1 přestup",
+    "stops": "{count} přestupů",
+    "lastMinute": "Last minute",
+    "outbound": "Cesta tam",
+    "inbound": "Cesta zpět",
+    "single": "Cesta",
+    "perPassenger": "{price} na cestujícího",
+    "seatsAvailable": "Volná místa: {count}",
+    "viewOffer": "Zobrazit nabídku"
+  },
+  "agent": {
+    "title": "Cestovní agent",
+    "intro": "Ahoj! Řekněte mi o své cestě a najdu vám nejlepší letenky. Například: „levné letenky z Madridu do Lisabonu v březnu“.",
+    "examples": [
+      "Levné letenky z Madridu do Lisabonu",
+      "V dubnu chci jet z Barcelony do Říma",
+      "Letenky do New Yorku toto léto"
+    ],
+    "inputPlaceholder": "Popište svou cestu…",
+    "send": "Odeslat",
+    "reset": "Začít znovu",
+    "askOrigin": "Skvělé. Z kterého města letíte?",
+    "askDestination": "Perfektní, odlétáte z {origin}. Kam chcete jet?",
+    "askDate": "Kdy chcete cestovat?",
+    "ready": "Hledám letenky z {origin} do {destination} na {date}…",
+    "searching": "Hledám letenky…",
+    "found": "Našel jsem {count} letů seřazených podle algoritmu. Nejlepší možnost je zvýrazněna.",
+    "noResults": "Pro tato kritéria jsem nenašel žádné lety. Zkusíme jiná data?",
+    "viewResults": "Zobrazit {count} letů",
+    "error": "Promiňte, něco se pokazilo. Můžete to zkusit znovu?",
+    "dateTomorrow": "Zítra",
+    "dateWeek": "Za týden",
+    "dateTwoWeeks": "Za dva týdny",
+    "dateNextMonth": "Příští měsíc"
+  },
+  "errors": {
+    "rateLimit": "Příliš mnoho vyhledávání za sebou. Počkejte několik sekund a zkuste to znovu.",
+    "validation": "Parametry vyhledávání nejsou platné.",
+    "generic": "Vyhledávání se nepodařilo dokončit."
+  }
+}

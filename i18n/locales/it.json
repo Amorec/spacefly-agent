@@ -1,0 +1,106 @@
+{
+  "app": {
+    "brand": "Agente di viaggi",
+    "tagline": "Voli, hotel e pacchetti al miglior prezzo"
+  },
+  "nav": {
+    "flights": "Voli",
+    "agent": "Agente",
+    "hotels": "Hotel",
+    "packages": "Pacchetti",
+    "soon": "Prossimamente",
+    "language": "Lingua"
+  },
+  "footer": {
+    "notice": "Prezzi dimostrativi finché non è collegato un vero fornitore di dati."
+  },
+  "home": {
+    "title": "Trova voli economici e",
+    "titleHighlight": "offerte last minute",
+    "subtitle": "Confrontiamo le migliori tariffe e ti mostriamo prima le partenze più economiche e più urgenti.",
+    "dealsTitle": "Offerte last minute",
+    "dealsBadge": "Partenze imminenti",
+    "noDeals": "Nessuna offerta disponibile al momento.",
+    "withStop": "Con scalo",
+    "direct": "Diretto",
+    "view": "Vedi"
+  },
+  "form": {
+    "origin": "Da",
+    "originPlaceholder": "Madrid, Amsterdam…",
+    "destination": "A",
+    "destinationPlaceholder": "Barcellona, Lisbona…",
+    "swap": "Inverti partenza e destinazione",
+    "departure": "Partenza",
+    "return": "Ritorno",
+    "passengers": "Passeggeri",
+    "cabin": "Classe",
+    "cabinEconomy": "Economy",
+    "cabinPremium": "Premium economy",
+    "cabinBusiness": "Business",
+    "cabinFirst": "Prima classe",
+    "roundTrip": "Andata e ritorno",
+    "search": "Cerca voli",
+    "errorAirports": "Seleziona un aeroporto di partenza e uno di destinazione.",
+    "errorSame": "La partenza e la destinazione non possono coincidere.",
+    "errorDeparture": "Inserisci la data di partenza.",
+    "errorReturnBefore": "La data di ritorno non può essere precedente alla data di partenza."
+  },
+  "results": {
+    "selectPrompt": "Inserisci una partenza, una destinazione e una data per vedere i voli.",
+    "onlyLastMinute": "Solo last minute",
+    "sortValue": "Scelta migliore",
+    "sortPrice": "Più economico",
+    "sortDuration": "Più veloce",
+    "count": "Risultati: {count}",
+    "provider": "fornitore: {provider}",
+    "filteredOut": "Filtrati: {count}",
+    "passengers": "Passeggeri: {count}",
+    "returnPrefix": "ritorno",
+    "none": "Nessun volo corrisponde a questi criteri. Prova altre date.",
+    "error": "Impossibile completare la ricerca."
+  },
+  "card": {
+    "recommended": "Consigliato",
+    "direct": "Diretto",
+    "oneStop": "1 scalo",
+    "stops": "{count} scali",
+    "lastMinute": "Last minute",
+    "outbound": "Andata",
+    "inbound": "Ritorno",
+    "single": "Viaggio",
+    "perPassenger": "{price} per passeggero",
+    "seatsAvailable": "Posti disponibili: {count}",
+    "viewOffer": "Vedi offerta"
+  },
+  "agent": {
+    "title": "Agente di viaggi",
+    "intro": "Ciao! Raccontami del tuo viaggio e troverò i migliori voli. Per esempio: «voli economici da Madrid a Lisbona a marzo».",
+    "examples": [
+      "Voli economici da Madrid a Lisbona",
+      "Voglio andare a Roma ad aprile da Barcellona",
+      "Voli per New York quest'estate"
+    ],
+    "inputPlaceholder": "Descrivi il tuo viaggio…",
+    "send": "Invia",
+    "reset": "Ricomincia",
+    "askOrigin": "Ottimo. Da quale città parti?",
+    "askDestination": "Perfetto, parti da {origin}. Dove vuoi andare?",
+    "askDate": "In quale data vuoi viaggiare?",
+    "ready": "Ricerca voli da {origin} a {destination} il {date}…",
+    "searching": "Ricerca voli…",
+    "found": "Ho trovato {count} voli ordinati dall'algoritmo. La migliore opzione è evidenziata.",
+    "noResults": "Non ho trovato voli per questi criteri. Proviamo altre date?",
+    "viewResults": "Vedi i {count} voli",
+    "error": "Mi dispiace, qualcosa è andato storto. Puoi riprovare?",
+    "dateTomorrow": "Domani",
+    "dateWeek": "Tra una settimana",
+    "dateTwoWeeks": "Tra due settimane",
+    "dateNextMonth": "Il mese prossimo"
+  },
+  "errors": {
+    "rateLimit": "Troppe ricerche di fila. Attendi qualche secondo e riprova.",
+    "validation": "I parametri di ricerca non sono validi.",
+    "generic": "Impossibile completare la ricerca."
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "app": {
+    "brand": "Agent de viatges",
+    "tagline": "Vols, hotels i paquets al millor preu"
+  },
+  "nav": {
+    "flights": "Vols",
+    "agent": "Agent",
+    "hotels": "Hotels",
+    "packages": "Paquets",
+    "soon": "Properament",
+    "language": "Idioma"
+  },
+  "footer": {
+    "notice": "Preus de demostració mentre no es connecti cap proveïdor de dades real."
+  },
+  "home": {
+    "title": "Troba vols barats i",
+    "titleHighlight": "ofertes d'última hora",
+    "subtitle": "Comparem les millors tarifes i et mostrem primer les sortides més barates i les més urgents.",
+    "dealsTitle": "Ofertes d'última hora",
+    "dealsBadge": "Properes sortides",
+    "noDeals": "Ara mateix no hi ha ofertes disponibles.",
+    "withStop": "Amb escala",
+    "direct": "Directe",
+    "view": "Veure"
+  },
+  "form": {
+    "origin": "Des de",
+    "originPlaceholder": "Madrid, Amsterdam…",
+    "destination": "Fins a",
+    "destinationPlaceholder": "Barcelona, Lisboa…",
+    "swap": "Intercanvia l'origen i la destinació",
+    "departure": "Anada",
+    "return": "Tornada",
+    "passengers": "Passatgers",
+    "cabin": "Classe",
+    "cabinEconomy": "Turista",
+    "cabinPremium": "Turista premium",
+    "cabinBusiness": "Business",
+    "cabinFirst": "Primera",
+    "roundTrip": "Anada i tornada",
+    "search": "Cerca vols",
+    "errorAirports": "Selecciona un aeroport d'origen i un de destinació.",
+    "errorSame": "L'origen i la destinació no poden ser iguals.",
+    "errorDeparture": "Introdueix la data d'anada.",
+    "errorReturnBefore": "La data de tornada no pot ser anterior a la data d'anada."
+  },
+  "results": {
+    "selectPrompt": "Introdueix un origen, una destinació i una data per veure vols.",
+    "onlyLastMinute": "Només última hora",
+    "sortValue": "Millor opció",
+    "sortPrice": "Més barat",
+    "sortDuration": "Més ràpid",
+    "count": "Resultats: {count}",
+    "provider": "proveïdor: {provider}",
+    "filteredOut": "Filtrats: {count}",
+    "passengers": "Passatgers: {count}",
+    "returnPrefix": "tornada",
+    "none": "Cap vol no compleix aquests criteris. Prova altres dates.",
+    "error": "No s'ha pogut completar la cerca."
+  },
+  "card": {
+    "recommended": "Recomanat",
+    "direct": "Directe",
+    "oneStop": "1 escala",
+    "stops": "{count} escales",
+    "lastMinute": "Última hora",
+    "outbound": "Anada",
+    "inbound": "Tornada",
+    "single": "Viatge",
+    "perPassenger": "{price} per passatger",
+    "seatsAvailable": "Seients disponibles: {count}",
+    "viewOffer": "Veure oferta"
+  },
+  "agent": {
+    "title": "Agent de viatges",
+    "intro": "Hola! Explica'm el teu viatge i trobaré els millors vols. Per exemple: «vols barats de Madrid a Lisboa al març».",
+    "examples": [
+      "Vols barats de Madrid a Lisboa",
+      "Vull anar a Roma a l'abril des de Barcelona",
+      "Vols a Nova York aquest estiu"
+    ],
+    "inputPlaceholder": "Descriu el teu viatge…",
+    "send": "Envia",
+    "reset": "Torna a començar",
+    "askOrigin": "Genial. Des de quina ciutat vols?",
+    "askDestination": "Perfecte, surts de {origin}. On vols anar?",
+    "askDate": "Quina data vols viatjar?",
+    "ready": "Cercant vols de {origin} a {destination} el {date}…",
+    "searching": "Cercant vols…",
+    "found": "He trobat {count} vols ordenats per l'algorisme. L'opció millor està destacada.",
+    "noResults": "No he trobat vols per a aquests criteris. Provem altres dates?",
+    "viewResults": "Veure els {count} vols",
+    "error": "Ho sento, alguna cosa ha anat malament. Ho pots tornar a provar?",
+    "dateTomorrow": "Demà",
+    "dateWeek": "D'aquí a una setmana",
+    "dateTwoWeeks": "D'aquí a dues setmanes",
+    "dateNextMonth": "El mes que ve"
+  },
+  "errors": {
+    "rateLimit": "Massa cerques seguides. Espera uns segons i torna-ho a provar.",
+    "validation": "Els paràmetres de cerca no són vàlids.",
+    "generic": "No s'ha pogut completar la cerca."
+  }
+}

@@ -1,0 +1,37 @@
+# Claudia 2025-12-05: despliegue de Spacefly en Render.
+#
+# Web Service Node persistente: el caché en memoria del radar (get_hot_deals)
+# funciona sin cambios, a diferencia de un entorno serverless.
+# Al desplegar, Render crea el servicio a partir de este "Blueprint".
+
+services:
+  - type: web
+    name: spacefly
+    runtime: node
+    plan: free
+    region: frankfurt
+    autoDeploy: true
+    buildCommand: npm ci && npm run build
+    startCommand: node .output/server/index.mjs
+    healthCheckPath: /
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      # Dominio público: URLs canónicas y enlaces absolutos.
+      - key: NUXT_PUBLIC_SITE_URL
+        value: https://spacefly.io
+      # Proveedor de vuelos real.
+      - key: FLIGHT_PROVIDER
+        value: duffel
+      # Secreto: se rellena en el panel de Render, nunca en el repositorio.
+      - key: DUFFEL_TOKEN
+        sync: false
+      # Motor del agente: 'auto' usa LLM si hay LLM_API_KEY; si no, reglas.
+      - key: AGENT_ENGINE
+        value: auto
+      - key: LLM_API_KEY
+        sync: false
+      - key: LLM_MODEL
+        value: gpt-4o-mini
+      - key: LLM_BASE_URL
+        value: https://api.openai.com/v1

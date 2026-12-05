@@ -1,0 +1,106 @@
+{
+  "app": {
+    "brand": "Reiseagent",
+    "tagline": "Flüge, Hotels und Pauschalangebote zum besten Preis"
+  },
+  "nav": {
+    "flights": "Flüge",
+    "agent": "Agent",
+    "hotels": "Hotels",
+    "packages": "Pauschalangebote",
+    "soon": "Demnächst verfügbar",
+    "language": "Sprache"
+  },
+  "footer": {
+    "notice": "Demopreise, solange kein echter Datenanbieter verbunden ist."
+  },
+  "home": {
+    "title": "Finden Sie günstige Flüge und",
+    "titleHighlight": "Last-Minute-Angebote",
+    "subtitle": "Wir vergleichen die besten Tarife und zeigen Ihnen zuerst die günstigsten und dringendsten Abflüge.",
+    "dealsTitle": "Last-Minute-Angebote",
+    "dealsBadge": "Kommende Abflüge",
+    "noDeals": "Derzeit sind keine Angebote verfügbar.",
+    "withStop": "Mit Zwischenstopp",
+    "direct": "Direkt",
+    "view": "Ansehen"
+  },
+  "form": {
+    "origin": "Von",
+    "originPlaceholder": "Madrid, Amsterdam…",
+    "destination": "Nach",
+    "destinationPlaceholder": "Barcelona, Lissabon…",
+    "swap": "Abflug- und Zielort vertauschen",
+    "departure": "Hinflug",
+    "return": "Rückflug",
+    "passengers": "Passagiere",
+    "cabin": "Klasse",
+    "cabinEconomy": "Economy",
+    "cabinPremium": "Premium Economy",
+    "cabinBusiness": "Business",
+    "cabinFirst": "First Class",
+    "roundTrip": "Hin- und Rückflug",
+    "search": "Flüge suchen",
+    "errorAirports": "Wählen Sie einen Abflug- und einen Zielflughafen.",
+    "errorSame": "Abflug- und Zielort dürfen nicht identisch sein.",
+    "errorDeparture": "Geben Sie das Abflugdatum ein.",
+    "errorReturnBefore": "Das Rückflugdatum darf nicht vor dem Abflugdatum liegen."
+  },
+  "results": {
+    "selectPrompt": "Geben Sie einen Abflugort, ein Ziel und ein Datum ein, um Flüge zu sehen.",
+    "onlyLastMinute": "Nur Last Minute",
+    "sortValue": "Beste Wahl",
+    "sortPrice": "Günstigste",
+    "sortDuration": "Schnellste",
+    "count": "Ergebnisse: {count}",
+    "provider": "Anbieter: {provider}",
+    "filteredOut": "Herausgefiltert: {count}",
+    "passengers": "Passagiere: {count}",
+    "returnPrefix": "Rückflug",
+    "none": "Keine Flüge entsprechen diesen Kriterien. Versuchen Sie andere Daten.",
+    "error": "Die Suche konnte nicht abgeschlossen werden."
+  },
+  "card": {
+    "recommended": "Empfohlen",
+    "direct": "Direkt",
+    "oneStop": "1 Stopp",
+    "stops": "{count} Stopps",
+    "lastMinute": "Last Minute",
+    "outbound": "Hinflug",
+    "inbound": "Rückflug",
+    "single": "Reise",
+    "perPassenger": "{price} pro Passagier",
+    "seatsAvailable": "Verfügbare Plätze: {count}",
+    "viewOffer": "Angebot ansehen"
+  },
+  "agent": {
+    "title": "Reiseagent",
+    "intro": "Hallo! Erzählen Sie mir von Ihrer Reise und ich finde die besten Flüge. Zum Beispiel: „günstige Flüge von Madrid nach Lissabon im März“.",
+    "examples": [
+      "Günstige Flüge von Madrid nach Lissabon",
+      "Ich möchte im April von Barcelona nach Rom",
+      "Flüge nach New York diesen Sommer"
+    ],
+    "inputPlaceholder": "Beschreiben Sie Ihre Reise…",
+    "send": "Senden",
+    "reset": "Neu starten",
+    "askOrigin": "Super. Von welcher Stadt fliegen Sie ab?",
+    "askDestination": "Perfekt, Sie fliegen von {origin} ab. Wohin möchten Sie?",
+    "askDate": "An welchem Datum möchten Sie reisen?",
+    "ready": "Suche Flüge von {origin} nach {destination} am {date}…",
+    "searching": "Suche Flüge…",
+    "found": "Ich habe {count} Flüge gefunden, sortiert nach dem Algorithmus. Die beste Option ist hervorgehoben.",
+    "noResults": "Ich konnte keine Flüge für diese Kriterien finden. Versuchen wir andere Daten?",
+    "viewResults": "Die {count} Flüge ansehen",
+    "error": "Entschuldigung, etwas ist schiefgelaufen. Können Sie es erneut versuchen?",
+    "dateTomorrow": "Morgen",
+    "dateWeek": "In einer Woche",
+    "dateTwoWeeks": "In zwei Wochen",
+    "dateNextMonth": "Nächsten Monat"
+  },
+  "errors": {
+    "rateLimit": "Zu viele Suchen hintereinander. Warten Sie einige Sekunden und versuchen Sie es erneut.",
+    "validation": "Die Suchparameter sind ungültig.",
+    "generic": "Die Suche konnte nicht abgeschlossen werden."
+  }
+}

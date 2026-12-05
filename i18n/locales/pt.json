@@ -1,0 +1,106 @@
+{
+  "app": {
+    "brand": "Agente de Viagens",
+    "tagline": "Voos, hotéis e pacotes ao melhor preço"
+  },
+  "nav": {
+    "flights": "Voos",
+    "agent": "Agente",
+    "hotels": "Hotéis",
+    "packages": "Pacotes",
+    "soon": "Brevemente",
+    "language": "Idioma"
+  },
+  "footer": {
+    "notice": "Preços de demonstração enquanto não estiver ligado um fornecedor de dados real."
+  },
+  "home": {
+    "title": "Encontre voos baratos e",
+    "titleHighlight": "promoções de última hora",
+    "subtitle": "Comparamos as melhores tarifas e mostramos-lhe primeiro as partidas mais baratas e mais urgentes.",
+    "dealsTitle": "Promoções de última hora",
+    "dealsBadge": "Próximas partidas",
+    "noDeals": "Não há ofertas disponíveis neste momento.",
+    "withStop": "Com escala",
+    "direct": "Direto",
+    "view": "Ver"
+  },
+  "form": {
+    "origin": "De",
+    "originPlaceholder": "Madrid, Amesterdão…",
+    "destination": "Para",
+    "destinationPlaceholder": "Barcelona, Lisboa…",
+    "swap": "Trocar origem e destino",
+    "departure": "Partida",
+    "return": "Regresso",
+    "passengers": "Passageiros",
+    "cabin": "Classe",
+    "cabinEconomy": "Económica",
+    "cabinPremium": "Económica premium",
+    "cabinBusiness": "Business",
+    "cabinFirst": "Primeira classe",
+    "roundTrip": "Ida e volta",
+    "search": "Procurar voos",
+    "errorAirports": "Selecione um aeroporto de origem e um de destino.",
+    "errorSame": "A origem e o destino não podem ser iguais.",
+    "errorDeparture": "Introduza a data de partida.",
+    "errorReturnBefore": "A data de regresso não pode ser anterior à data de partida."
+  },
+  "results": {
+    "selectPrompt": "Introduza uma origem, um destino e uma data para ver voos.",
+    "onlyLastMinute": "Só de última hora",
+    "sortValue": "Melhor escolha",
+    "sortPrice": "Mais barato",
+    "sortDuration": "Mais rápido",
+    "count": "Resultados: {count}",
+    "provider": "fornecedor: {provider}",
+    "filteredOut": "Filtrados: {count}",
+    "passengers": "Passageiros: {count}",
+    "returnPrefix": "volta",
+    "none": "Nenhum voo corresponde a estes critérios. Experimente outras datas.",
+    "error": "Não foi possível concluir a pesquisa."
+  },
+  "card": {
+    "recommended": "Recomendado",
+    "direct": "Direto",
+    "oneStop": "1 escala",
+    "stops": "{count} escalas",
+    "lastMinute": "Última hora",
+    "outbound": "Ida",
+    "inbound": "Volta",
+    "single": "Viagem",
+    "perPassenger": "{price} por passageiro",
+    "seatsAvailable": "Lugares disponíveis: {count}",
+    "viewOffer": "Ver oferta"
+  },
+  "agent": {
+    "title": "Agente de viagens",
+    "intro": "Olá! Fale-me da sua viagem e encontrarei os melhores voos. Por exemplo: «voos baratos de Madrid para Lisboa em março».",
+    "examples": [
+      "Voos baratos de Madrid para Lisboa",
+      "Quero ir a Roma em abril desde Barcelona",
+      "Voos para Nova Iorque neste verão"
+    ],
+    "inputPlaceholder": "Descreva a sua viagem…",
+    "send": "Enviar",
+    "reset": "Recomeçar",
+    "askOrigin": "Ótimo. De que cidade parte?",
+    "askDestination": "Perfeito, parte de {origin}. Para onde quer ir?",
+    "askDate": "Que data quer viajar?",
+    "ready": "A procurar voos de {origin} para {destination} em {date}…",
+    "searching": "A procurar voos…",
+    "found": "Encontrei {count} voos ordenados pelo algoritmo. A melhor opção está destacada.",
+    "noResults": "Não encontrei voos para esses critérios. Tentamos outras datas?",
+    "viewResults": "Ver os {count} voos",
+    "error": "Desculpe, algo correu mal. Pode tentar novamente?",
+    "dateTomorrow": "Amanhã",
+    "dateWeek": "Daqui a uma semana",
+    "dateTwoWeeks": "Daqui a duas semanas",
+    "dateNextMonth": "No próximo mês"
+  },
+  "errors": {
+    "rateLimit": "Demasiadas pesquisas seguidas. Aguarde alguns segundos e tente novamente.",
+    "validation": "Os parâmetros de pesquisa não são válidos.",
+    "generic": "Não foi possível concluir a pesquisa."
+  }
+}

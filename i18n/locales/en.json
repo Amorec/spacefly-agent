@@ -1,0 +1,110 @@
+{
+  "app": {
+    "brand": "Travel Agent",
+    "tagline": "Flights, hotels and packages at the best price"
+  },
+  "nav": {
+    "flights": "Flights",
+    "agent": "Agent",
+    "hotels": "Hotels",
+    "packages": "Packages",
+    "soon": "Coming soon",
+    "language": "Language"
+  },
+  "footer": {
+    "notice": "Demo prices while no real data provider is connected."
+  },
+  "home": {
+    "title": "Find cheap flights and",
+    "titleHighlight": "last minute deals",
+    "subtitle": "We compare the best fares and show you the cheapest and the most urgent departures first.",
+    "dealsTitle": "Last minute deals",
+    "dealsBadge": "Upcoming departures",
+    "noDeals": "No offers available right now.",
+    "withStop": "With stopover",
+    "direct": "Direct",
+    "view": "View"
+  },
+  "form": {
+    "origin": "From",
+    "originPlaceholder": "Madrid, Amsterdam…",
+    "destination": "To",
+    "destinationPlaceholder": "Barcelona, Lisbon…",
+    "swap": "Swap origin and destination",
+    "departure": "Departure",
+    "return": "Return",
+    "passengers": "Passengers",
+    "cabin": "Class",
+    "cabinEconomy": "Economy",
+    "cabinPremium": "Premium economy",
+    "cabinBusiness": "Business",
+    "cabinFirst": "First",
+    "roundTrip": "Round trip",
+    "search": "Search flights",
+    "errorAirports": "Select an origin and a destination airport.",
+    "errorSame": "Origin and destination cannot be the same.",
+    "errorDeparture": "Enter the departure date.",
+    "errorReturnBefore": "The return date cannot be earlier than the departure date."
+  },
+  "results": {
+    "selectPrompt": "Enter an origin, a destination and a date to see flights.",
+    "onlyLastMinute": "Last minute only",
+    "sortValue": "Best choice",
+    "sortPrice": "Cheapest",
+    "sortDuration": "Fastest",
+    "count": "Results: {count}",
+    "provider": "provider: {provider}",
+    "filteredOut": "Filtered out: {count}",
+    "passengers": "Passengers: {count}",
+    "returnPrefix": "return",
+    "none": "No flights match these criteria. Try other dates.",
+    "error": "The search could not be completed."
+  },
+  "card": {
+    "recommended": "Recommended",
+    "direct": "Direct",
+    "oneStop": "1 stop",
+    "stops": "{count} stops",
+    "lastMinute": "Last minute",
+    "outbound": "Outbound",
+    "inbound": "Return",
+    "single": "Trip",
+    "perPassenger": "{price} per passenger",
+    "seatsAvailable": "Seats available: {count}",
+    "viewOffer": "View offer"
+  },
+  "agent": {
+    "title": "Travel agent",
+    "intro": "Hi! Tell me about your trip and I'll find the best flights. For example: “cheap flights from Madrid to Lisbon in March”.",
+    "examples": [
+      "Cheap flights from Madrid to Lisbon",
+      "I want to go to Rome in April from Barcelona",
+      "Flights to New York this summer"
+    ],
+    "inputPlaceholder": "Describe your trip…",
+    "send": "Send",
+    "reset": "Start over",
+    "askOrigin": "Great. Which city are you flying from?",
+    "askDestination": "Perfect, you're leaving from {origin}. Where do you want to go?",
+    "askDate": "What date do you want to travel?",
+    "ready": "Searching flights from {origin} to {destination} on {date}…",
+    "searching": "Searching flights…",
+    "found": "I found {count} flights ranked by the algorithm. The best option is highlighted.",
+    "noResults": "I couldn't find flights for those criteria. Shall we try other dates?",
+    "viewResults": "View the {count} flights",
+    "error": "Sorry, something went wrong. Can you try again?",
+    "dateTomorrow": "Tomorrow",
+    "dateWeek": "In a week",
+    "dateTwoWeeks": "In two weeks",
+    "dateNextMonth": "Next month",
+    "hotDeals": "Deals radar: found {count} last-minute bargains (cached under 2 h ago).",
+    "hotDealsEmpty": "The radar is empty right now. Tell me your route and dates and I'll hunt the best prices.",
+    "paymentReady": "I've prepared the payment of {amount} {currency}. Confirm it yourself with your card or Apple/Google Pay: I never close the purchase.",
+    "paymentError": "I couldn't prepare the payment for that offer. It may have expired."
+  },
+  "errors": {
+    "rateLimit": "Too many searches in a row. Wait a few seconds and try again.",
+    "validation": "The search parameters are not valid.",
+    "generic": "The search could not be completed."
+  }
+}

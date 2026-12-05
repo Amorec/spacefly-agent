@@ -1,0 +1,106 @@
+{
+  "app": {
+    "brand": "Agent de voyages",
+    "tagline": "Vols, hôtels et forfaits au meilleur prix"
+  },
+  "nav": {
+    "flights": "Vols",
+    "agent": "Agent",
+    "hotels": "Hôtels",
+    "packages": "Forfaits",
+    "soon": "Bientôt disponible",
+    "language": "Langue"
+  },
+  "footer": {
+    "notice": "Prix de démonstration tant qu'aucun fournisseur de données réel n'est connecté."
+  },
+  "home": {
+    "title": "Trouvez des vols pas chers et",
+    "titleHighlight": "des offres de dernière minute",
+    "subtitle": "Nous comparons les meilleurs tarifs et vous montrons d'abord les départs les moins chers et les plus urgents.",
+    "dealsTitle": "Offres de dernière minute",
+    "dealsBadge": "Départs à venir",
+    "noDeals": "Aucune offre disponible pour le moment.",
+    "withStop": "Avec escale",
+    "direct": "Direct",
+    "view": "Voir"
+  },
+  "form": {
+    "origin": "De",
+    "originPlaceholder": "Madrid, Amsterdam…",
+    "destination": "À",
+    "destinationPlaceholder": "Barcelone, Lisbonne…",
+    "swap": "Intervertir l'origine et la destination",
+    "departure": "Départ",
+    "return": "Retour",
+    "passengers": "Passagers",
+    "cabin": "Classe",
+    "cabinEconomy": "Économique",
+    "cabinPremium": "Économique premium",
+    "cabinBusiness": "Business",
+    "cabinFirst": "Première",
+    "roundTrip": "Aller-retour",
+    "search": "Rechercher des vols",
+    "errorAirports": "Sélectionnez un aéroport d'origine et de destination.",
+    "errorSame": "L'origine et la destination ne peuvent pas être identiques.",
+    "errorDeparture": "Saisissez la date de départ.",
+    "errorReturnBefore": "La date de retour ne peut pas être antérieure à la date de départ."
+  },
+  "results": {
+    "selectPrompt": "Saisissez une origine, une destination et une date pour voir les vols.",
+    "onlyLastMinute": "Dernière minute uniquement",
+    "sortValue": "Meilleur choix",
+    "sortPrice": "Le moins cher",
+    "sortDuration": "Le plus rapide",
+    "count": "Résultats : {count}",
+    "provider": "fournisseur : {provider}",
+    "filteredOut": "Filtrés : {count}",
+    "passengers": "Passagers : {count}",
+    "returnPrefix": "retour",
+    "none": "Aucun vol ne correspond à ces critères. Essayez d'autres dates.",
+    "error": "La recherche n'a pas pu être effectuée."
+  },
+  "card": {
+    "recommended": "Recommandé",
+    "direct": "Direct",
+    "oneStop": "1 escale",
+    "stops": "{count} escales",
+    "lastMinute": "Dernière minute",
+    "outbound": "Aller",
+    "inbound": "Retour",
+    "single": "Trajet",
+    "perPassenger": "{price} par passager",
+    "seatsAvailable": "Places disponibles : {count}",
+    "viewOffer": "Voir l'offre"
+  },
+  "agent": {
+    "title": "Agent de voyages",
+    "intro": "Bonjour ! Parlez-moi de votre voyage et je trouverai les meilleurs vols. Par exemple : « vols pas chers de Madrid à Lisbonne en mars ».",
+    "examples": [
+      "Vols pas chers de Madrid à Lisbonne",
+      "Je veux aller à Rome en avril depuis Barcelone",
+      "Vols pour New York cet été"
+    ],
+    "inputPlaceholder": "Décrivez votre voyage…",
+    "send": "Envoyer",
+    "reset": "Recommencer",
+    "askOrigin": "Parfait. De quelle ville partez-vous ?",
+    "askDestination": "Très bien, vous partez de {origin}. Où voulez-vous aller ?",
+    "askDate": "À quelle date voulez-vous voyager ?",
+    "ready": "Recherche de vols de {origin} à {destination} le {date}…",
+    "searching": "Recherche de vols…",
+    "found": "J'ai trouvé {count} vols classés par l'algorithme. La meilleure option est mise en évidence.",
+    "noResults": "Je n'ai pas trouvé de vols pour ces critères. On essaie d'autres dates ?",
+    "viewResults": "Voir les {count} vols",
+    "error": "Désolé, quelque chose s'est mal passé. Pouvez-vous réessayer ?",
+    "dateTomorrow": "Demain",
+    "dateWeek": "Dans une semaine",
+    "dateTwoWeeks": "Dans deux semaines",
+    "dateNextMonth": "Le mois prochain"
+  },
+  "errors": {
+    "rateLimit": "Trop de recherches d'affilée. Attendez quelques secondes et réessayez.",
+    "validation": "Les paramètres de recherche ne sont pas valides.",
+    "generic": "La recherche n'a pas pu être effectuée."
+  }
+}

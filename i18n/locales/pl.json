@@ -1,0 +1,106 @@
+{
+  "app": {
+    "brand": "Travel Agent",
+    "tagline": "Loty, hotele i pakiety w najlepszej cenie"
+  },
+  "nav": {
+    "flights": "Loty",
+    "agent": "Agent",
+    "hotels": "Hotele",
+    "packages": "Pakiety",
+    "soon": "Wkrótce",
+    "language": "Język"
+  },
+  "footer": {
+    "notice": "Ceny demonstracyjne, dopóki nie jest podłączony prawdziwy dostawca danych."
+  },
+  "home": {
+    "title": "Znajdź tanie loty i",
+    "titleHighlight": "oferty last minute",
+    "subtitle": "Porównujemy najlepsze taryfy i pokazujemy najpierw najtańsze oraz najbardziej pilne odloty.",
+    "dealsTitle": "Oferty last minute",
+    "dealsBadge": "Najbliższe odloty",
+    "noDeals": "Obecnie brak dostępnych ofert.",
+    "withStop": "Z przesiadką",
+    "direct": "Bezpośredni",
+    "view": "Zobacz"
+  },
+  "form": {
+    "origin": "Skąd",
+    "originPlaceholder": "Madryt, Amsterdam…",
+    "destination": "Dokąd",
+    "destinationPlaceholder": "Barcelona, Lizbona…",
+    "swap": "Zamień miejsce wylotu i przylotu",
+    "departure": "Wylot",
+    "return": "Powrót",
+    "passengers": "Pasażerowie",
+    "cabin": "Klasa",
+    "cabinEconomy": "Ekonomiczna",
+    "cabinPremium": "Premium economy",
+    "cabinBusiness": "Business",
+    "cabinFirst": "Pierwsza",
+    "roundTrip": "W obie strony",
+    "search": "Szukaj lotów",
+    "errorAirports": "Wybierz lotnisko wylotu i lotnisko przylotu.",
+    "errorSame": "Miejsce wylotu i przylotu nie mogą być takie same.",
+    "errorDeparture": "Podaj datę wylotu.",
+    "errorReturnBefore": "Data powrotu nie może być wcześniejsza niż data wylotu."
+  },
+  "results": {
+    "selectPrompt": "Podaj miejsce wylotu, miejsce przylotu i datę, aby zobaczyć loty.",
+    "onlyLastMinute": "Tylko last minute",
+    "sortValue": "Najlepszy wybór",
+    "sortPrice": "Najtańsze",
+    "sortDuration": "Najszybsze",
+    "count": "Wyniki: {count}",
+    "provider": "dostawca: {provider}",
+    "filteredOut": "Odfiltrowano: {count}",
+    "passengers": "Pasażerowie: {count}",
+    "returnPrefix": "powrót",
+    "none": "Żaden lot nie spełnia tych kryteriów. Spróbuj innych dat.",
+    "error": "Nie udało się ukończyć wyszukiwania."
+  },
+  "card": {
+    "recommended": "Polecane",
+    "direct": "Bezpośredni",
+    "oneStop": "1 przesiadka",
+    "stops": "{count} przesiadek",
+    "lastMinute": "Last minute",
+    "outbound": "Wylot",
+    "inbound": "Powrót",
+    "single": "Podróż",
+    "perPassenger": "{price} za pasażera",
+    "seatsAvailable": "Dostępne miejsca: {count}",
+    "viewOffer": "Zobacz ofertę"
+  },
+  "agent": {
+    "title": "Agent podróży",
+    "intro": "Cześć! Opowiedz mi o swojej podróży, a znajdę najlepsze loty. Na przykład: “tanie loty z Madrytu do Lizbony w marcu”.",
+    "examples": [
+      "Tanie loty z Madrytu do Lizbony",
+      "Chcę pojechać do Rzymu w kwietniu z Barcelony",
+      "Loty do Nowego Jorku tego lata"
+    ],
+    "inputPlaceholder": "Opisz swoją podróż…",
+    "send": "Wyślij",
+    "reset": "Zacznij od nowa",
+    "askOrigin": "Świetnie. Z jakiego miasta lecisz?",
+    "askDestination": "Doskonale, wylatujesz z {origin}. Dokąd chcesz pojechać?",
+    "askDate": "Jakiego dnia chcesz podróżować?",
+    "ready": "Szukam lotów z {origin} do {destination} w dniu {date}…",
+    "searching": "Szukam lotów…",
+    "found": "Znalazłem {count} lotów uszeregowanych według algorytmu. Najlepsza opcja jest wyróżniona.",
+    "noResults": "Nie udało się znaleźć lotów dla tych kryteriów. Spróbujemy innych dat?",
+    "viewResults": "Zobacz {count} lotów",
+    "error": "Przepraszam, coś poszło nie tak. Możesz spróbować ponownie?",
+    "dateTomorrow": "Jutro",
+    "dateWeek": "Za tydzień",
+    "dateTwoWeeks": "Za dwa tygodnie",
+    "dateNextMonth": "W przyszłym miesiącu"
+  },
+  "errors": {
+    "rateLimit": "Zbyt wiele wyszukiwań pod rząd. Poczekaj kilka sekund i spróbuj ponownie.",
+    "validation": "Parametry wyszukiwania są nieprawidłowe.",
+    "generic": "Nie udało się ukończyć wyszukiwania."
+  }
+}
