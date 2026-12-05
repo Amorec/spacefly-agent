@@ -146,8 +146,14 @@ export default defineEventHandler(async event => {
           filteredOut: 0,
           offers: flex.bestOptions
         }
-        reply =
-          flex.count > 0
+        // Respaldo: si el proveedor no da ofertas propias (afiliado), enlazamos al socio.
+        const provider = getFlightProvider()
+        if (result.offers.length === 0 && provider.buildSearchUrl) {
+          result.fallbackUrl = provider.buildSearchUrl(validated.data)
+        }
+        reply = result.fallbackUrl
+          ? translate(locale, 'results.fallback')
+          : flex.count > 0
             ? translate(locale, 'agent.found', { count: flex.count })
             : translate(locale, 'agent.noResults')
       }

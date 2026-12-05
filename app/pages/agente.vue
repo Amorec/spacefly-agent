@@ -171,6 +171,22 @@ function goToResults(params: FlightSearchParams) {
           </button>
         </template>
 
+        <!-- Respaldo: sin ofertas propias, enlace de búsqueda al socio -->
+        <div
+          v-if="message.result && !message.result.offers.length && message.result.fallbackUrl"
+          class="w-full rounded-xl border border-slate-700 bg-slate-900/70 px-4 py-3 text-sm"
+        >
+          <p class="text-slate-300">{{ $t('results.fallback') }}</p>
+          <a
+            :href="message.result.fallbackUrl"
+            target="_blank"
+            rel="noopener sponsored"
+            class="mt-3 inline-block rounded-xl bg-sky-500 px-4 py-2 text-sm font-semibold text-slate-950 transition hover:bg-sky-400"
+          >
+            {{ $t('form.search') }}
+          </a>
+        </div>
+
         <!-- Ofertas del radar instantáneo (get_hot_deals) -->
         <template v-if="message.hotDeals && message.hotDeals.length">
           <div class="flex flex-wrap items-center gap-2 text-xs font-medium">
