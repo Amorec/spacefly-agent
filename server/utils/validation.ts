@@ -34,3 +34,18 @@ export const flightSearchSchema = z
   })
 
 export type FlightSearchInput = z.infer<typeof flightSearchSchema>
+
+export const staySearchSchema = z
+  .object({
+    city: z.string().trim().min(2, 'Indica una ciudad.').max(80),
+    checkInDate: isoDate,
+    checkOutDate: isoDate,
+    guests: z.coerce.number().int().min(1, 'Mínimo 1 huésped.').max(9, 'Máximo 9 huéspedes.'),
+    rooms: z.coerce.number().int().min(1, 'Mínimo 1 habitación.').max(5, 'Máximo 5 habitaciones.')
+  })
+  .refine(data => data.checkOutDate > data.checkInDate, {
+    message: 'La fecha de salida debe ser posterior a la de entrada.',
+    path: ['checkOutDate']
+  })
+
+export type StaySearchInput = z.infer<typeof staySearchSchema>

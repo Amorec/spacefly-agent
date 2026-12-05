@@ -3,6 +3,7 @@
 
 import { MockFlightProvider } from './mock'
 import { DuffelFlightProvider } from './duffel'
+import { DuffelStaysProvider } from './duffelStays'
 
 export function getFlightProvider(): FlightProvider {
   const config = useRuntimeConfig()
@@ -12,6 +13,19 @@ export function getFlightProvider(): FlightProvider {
   }
 
   return new MockFlightProvider()
+}
+
+/**
+ * Proveedor de alojamiento (Duffel Stays). Usa el mismo token que los vuelos, pero
+ * solo funciona si Duffel ha concedido acceso a la API de Stays a la organización.
+ * Si aún no hay acceso, las llamadas devolverán un error claro desde Duffel.
+ */
+export function getStaysProvider(): StayProvider | null {
+  const config = useRuntimeConfig()
+  if (config.duffelToken) {
+    return new DuffelStaysProvider(config.duffelToken as string)
+  }
+  return null
 }
 
 /**
