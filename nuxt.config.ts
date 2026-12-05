@@ -36,7 +36,16 @@ export default defineNuxtConfig({
         { property: 'og:url', content: siteUrl },
         { name: 'twitter:card', content: 'summary' }
       ],
-      link: [{ rel: 'canonical', href: siteUrl }]
+      link: [{ rel: 'canonical', href: siteUrl }],
+      // Claudia 2025-12-06: script de afiliado de Travelpayouts "Drive".
+      // Va en el <head> de todas las páginas (aquí aplica a todo el sitio).
+      script: [
+        {
+          src: 'https://emrldtp.com/NjEyMTkz.js?t=612193',
+          async: true,
+          'data-cmp-ab': '2'
+        }
+      ]
     }
   },
 
