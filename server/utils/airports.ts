@@ -74,14 +74,22 @@ export function findAirport(code: string): Airport | undefined {
   return AIRPORTS.find(a => a.code === code.toUpperCase())
 }
 
+/** Minúsculas y sin acentos, para que "milan" encuentre "Milán". */
+export function normalizeText(text: string): string {
+  return text
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+}
+
 export function searchAirports(query: string, limit = 8): Airport[] {
-  const q = query.trim().toLowerCase()
+  const q = normalizeText(query.trim())
   if (!q) return AIRPORTS.slice(0, limit)
   return AIRPORTS.filter(
     a =>
-      a.code.toLowerCase().includes(q) ||
-      a.city.toLowerCase().includes(q) ||
-      a.name.toLowerCase().includes(q) ||
-      a.country.toLowerCase().includes(q)
+      normalizeText(a.code).includes(q) ||
+      normalizeText(a.city).includes(q) ||
+      normalizeText(a.name).includes(q) ||
+      normalizeText(a.country).includes(q)
   ).slice(0, limit)
 }

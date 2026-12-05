@@ -59,6 +59,9 @@ interface DuffelResponse {
 interface DuffelPlaceSuggestion {
   type: 'airport' | 'city'
   iata_code: string | null
+  iata_country_code: string | null
+  name: string | null
+  city_name: string | null
   latitude: number | null
   longitude: number | null
 }
@@ -207,6 +210,42 @@ export class DuffelFlightProvider implements FlightProvider {
       // Si el endpoint falla, seguimos solo con el aeropuerto original.
       return [iata]
     }
+  }
+
+  /**
+   * Ciudades y aeropuertos que coinciden con el texto buscado (autocompletado).
+   * Duffel indexa por nombres en inglés/romanizados, así que "italy" o "naples"
+   * funcionan bien; los nombres locales los cubre la lista curada como respaldo.
+   */
+  async suggestPlaces(query: string, limit = 8): Promise<Airport[]> {
+    const q = query.trim()
+    if (!this.token || q.length < 2) return []
+
+    let response: { data?: DuffelPlaceSuggestion[] }
+    try {
+      response = await $fetch<{ data?: DuffelPlaceSuggestion[] }>(
+        `${DUFFEL_API}/places/suggestions?query=${encodeURIComponent(q)}`,
+        { headers: this.headers() }
+      )
+    } catch {
+      return []
+    }
+
+    const seen = new Set<string>()
+    const places: Airport[] = []
+    for (const suggestion of response.data ?? []) {
+      const code = suggestion.iata_code
+      if (!code || seen.has(code)) continue
+      seen.add(code)
+      places.push({
+        code,
+        city: suggestion.city_name || suggestion.name || code,
+        name: suggestion.name || suggestion.city_name || code,
+        country: suggestion.iata_country_code || ''
+      })
+      if (places.length >= limit) break
+    }
+    return places
   }
 
   /**

@@ -40,6 +40,9 @@ let debounce: ReturnType<typeof setTimeout> | null = null
 
 function onInput() {
   open.value = true
+  // Si escriben directamente un código IATA de 3 letras, vale para el formulario.
+  const text = term.value.trim()
+  emit('update:modelValue', /^[A-Za-z]{3}$/.test(text) ? text.toUpperCase() : '')
   if (debounce) clearTimeout(debounce)
   debounce = setTimeout(() => load(term.value), 150)
 }
@@ -83,7 +86,7 @@ function onBlur() {
       >
         <span class="font-semibold text-slate-100">{{ airport.code }}</span>
         <span class="ml-2 text-slate-300">{{ airport.city }}</span>
-        <span class="ml-1 text-xs text-slate-500">· {{ airport.country }}</span>
+        <span v-if="airport.country" class="ml-1 text-xs text-slate-500">· {{ airport.country }}</span>
       </li>
     </ul>
   </div>
