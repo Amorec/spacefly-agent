@@ -6,7 +6,7 @@ import type { AgentContext, AgentEngine, AgentInterpretation } from './types'
 import type { AgentField, AgentSlots, AgentSuggestion, AgentToolName } from '#shared/types/agent'
 import type { CabinClass } from '#shared/types/flight'
 import { detectOfferId, wantsHotDeals, wantsStays } from '../agentTools'
-import { isDuffelEnabled } from '../providers'
+import { getPlacesProvider, isDuffelEnabled } from '../providers'
 
 interface LlmConfig {
   apiKey: string
@@ -23,10 +23,34 @@ function buildCatalog(): string {
   return AIRPORTS.map(a => `${a.code}=${a.city} (${a.country})`).join('; ')
 }
 
-function toCode(value: unknown): string | undefined {
+/** Fecha de hoy en AAAA-MM-DD: se la damos al modelo para que no invente el año. */
+function isoToday(): string {
+  return new Date().toISOString().slice(0, 10)
+}
+
+/**
+ * Convierte lo que devuelve el LLM en un código IATA.
+ * - Si ya es un código del catálogo local, se usa tal cual.
+ * - Si es un nombre de ciudad conocida en local, se traduce a su código.
+ * - Si es una ciudad fuera del catálogo (p. ej. Palermo), se resuelve con Duffel,
+ *   igual que hace el autocompletado. Así el agente reconoce destinos de todo el
+ *   mundo en vez de perderlos o confundirlos (Palermo ya no acaba en Palma).
+ */
+async function resolveCode(value: unknown): Promise<string | undefined> {
   if (typeof value !== 'string') return undefined
-  const code = value.trim().toUpperCase()
-  return AIRPORTS.some(a => a.code === code) ? code : undefined
+  const raw = value.trim()
+  if (!raw) return undefined
+
+  const upper = raw.toUpperCase()
+  if (AIRPORTS.some(a => a.code === upper)) return upper
+
+  const local = searchAirports(raw, 1)[0]
+  if (local && normalizeText(local.city) === normalizeText(raw)) return local.code
+
+  const provider = getPlacesProvider()
+  if (!provider) return undefined
+  const places = await provider.suggestPlaces(raw, 5).catch(() => [])
+  return places[0]?.code
 }
 
 function toDate(value: unknown): string | undefined {
@@ -44,7 +68,11 @@ export function createLlmEngine(config: LlmConfig): AgentEngine {
         'Your job: understand the user, collect the flight search fields, and reply briefly.',
         'Return ONLY a JSON object with exactly this shape:',
         '{"reply": string, "tool": "search|get_hot_deals|prepare_duffel_payment|search_stays", "offerId": string, "slots": {"origin": string, "destination": string, "departureDate": "YYYY-MM-DD", "passengers": number, "cabin": "economy|premium_economy|business|first", "city": string, "checkInDate": "YYYY-MM-DD", "checkOutDate": "YYYY-MM-DD", "guests": number, "rooms": number}, "suggestions": [{"label": string, "value": string}]}',
-        'origin and destination MUST be 3-letter IATA codes chosen from this list:',
+        `Today is ${isoToday()}. Always pick the current year or a future one for dates.`,
+        'origin and destination: if the city is in this list, use its 3-letter IATA code;',
+        'if the city is NOT in the list, put the city name exactly as the user wrote it (plain text, e.g. "Palermo").',
+        'NEVER replace a city with a similar-sounding one (do not turn Palermo into Palma).',
+        'Known IATA codes:',
         buildCatalog(),
         '"city" is a plain city name (free text), NOT an IATA code.',
         'If a field is not yet known, omit it from "slots".',
@@ -104,9 +132,9 @@ export function createLlmEngine(config: LlmConfig): AgentEngine {
       const slots: AgentSlots = { ...ctx.slots }
       const incoming = parsed.slots ?? {}
 
-      const origin = toCode(incoming.origin)
+      const origin = await resolveCode(incoming.origin)
       if (origin) slots.origin = origin
-      const destination = toCode(incoming.destination)
+      const destination = await resolveCode(incoming.destination)
       if (destination) slots.destination = destination
       const departureDate = toDate(incoming.departureDate)
       if (departureDate) slots.departureDate = departureDate
