@@ -7,17 +7,40 @@ function formatAmount(amount: number, currency: string): string {
   return `${amount} ${currency}`
 }
 
-/** Envía el correo de confirmación. Devuelve true si se llegó a enviar. */
-export async function sendBookingConfirmation(reservation: StoredReservation): Promise<boolean> {
+/** Resultado del intento de envío (motivo incluido si falló). */
+export interface EmailSendResult {
+  ok: boolean
+  error?: string
+  /** Remitente usado, para diagnosticar problemas de dominio. */
+  from?: string
+}
+
+/** Mensaje legible del error que devuelve Resend. */
+function describeError(error: unknown): string {
+  const err = error as {
+    data?: { message?: string }
+    statusMessage?: string
+    message?: string
+  }
+  return err?.data?.message || err?.statusMessage || err?.message || 'Error desconocido al enviar el correo.'
+}
+
+/** Envía el correo de confirmación. Indica si se llegó a enviar (y por qué no). */
+export async function sendBookingConfirmation(
+  reservation: StoredReservation
+): Promise<EmailSendResult> {
   const config = useRuntimeConfig()
   const apiKey = config.resendApiKey as string
-  if (!apiKey) {
-    console.info('[email] RESEND_API_KEY no configurada: no se envía el correo de confirmación.')
-    return false
-  }
 
   const fromName = (config.emailFromName as string) || 'Spacefly'
   const fromAddress = (config.emailFrom as string) || 'no-responder@spacefly.io'
+  const from = `${fromName} <${fromAddress}>`
+
+  if (!apiKey) {
+    console.info('[email] RESEND_API_KEY no configurada: no se envía el correo de confirmación.')
+    return { ok: false, error: 'RESEND_API_KEY no configurada en el servidor.', from }
+  }
+
   const siteUrl = (config.public?.siteUrl as string) || 'https://spacefly.io'
 
   const lines = [
@@ -43,15 +66,16 @@ export async function sendBookingConfirmation(reservation: StoredReservation): P
         'Content-Type': 'application/json'
       },
       body: {
-        from: `${fromName} <${fromAddress}>`,
+        from,
         to: reservation.email,
         subject: `Tu reserva ${reservation.bookingReference} está confirmada — Spacefly`,
         text: lines.join('\n')
       }
     })
-    return true
+    return { ok: true, from }
   } catch (error) {
-    console.error('[email] No se pudo enviar el correo de confirmación:', error)
-    return false
+    const detail = describeError(error)
+    console.error('[email] No se pudo enviar el correo de confirmación:', detail)
+    return { ok: false, error: detail, from }
   }
 }

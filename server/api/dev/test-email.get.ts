@@ -21,7 +21,7 @@ export default defineEventHandler(async event => {
     })
   }
 
-  const sent = await sendBookingConfirmation({
+  const result = await sendBookingConfirmation({
     id: 'test-email',
     bookingReference: 'TEST123',
     email,
@@ -35,5 +35,6 @@ export default defineEventHandler(async event => {
     createdAt: new Date().toISOString()
   })
 
-  return { sent }
+  // Devuelve el detalle para poder diagnosticar sin mirar los logs.
+  return { sent: result.ok, error: result.error, from: result.from, to: email }
 })
