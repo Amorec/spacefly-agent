@@ -18,14 +18,21 @@ const emit = defineEmits<{
   'update:modelValue': [value: string]
 }>()
 
-const term = ref(props.modelValue)
+const term = ref(props.modelValue ?? '')
 const open = ref(false)
 const options = ref<Airport[]>([])
+// Claudia 2025-12-07: mientras el campo está enfocado el usuario está tecleando;
+// no sincronizamos ni borramos su texto para no cortarle al escribir palabras
+// largas (p. ej. "Palermo", que antes se quedaba en "rmo").
+const focused = ref(false)
 
+// Sincroniza el texto solo cuando el valor llega desde fuera (carga inicial,
+// botón ⇄). Nunca pisa lo que el usuario está escribiendo.
 watch(
   () => props.modelValue,
   value => {
-    if (!value) term.value = ''
+    if (focused.value) return
+    term.value = value || ''
   }
 )
 
@@ -38,13 +45,24 @@ async function load(q: string) {
 
 let debounce: ReturnType<typeof setTimeout> | null = null
 
+function scheduleLoad(q: string) {
+  if (debounce) clearTimeout(debounce)
+  debounce = setTimeout(() => load(q), 150)
+}
+
 function onInput() {
   open.value = true
-  // Si escriben directamente un código IATA de 3 letras, vale para el formulario.
+  // Un código IATA de 3 letras vale tal cual; cualquier otro texto se marca como
+  // "sin elegir" (cadena vacía) para el formulario, pero sin tocar el texto visible.
   const text = term.value.trim()
   emit('update:modelValue', /^[A-Za-z]{3}$/.test(text) ? text.toUpperCase() : '')
-  if (debounce) clearTimeout(debounce)
-  debounce = setTimeout(() => load(term.value), 150)
+  scheduleLoad(text)
+}
+
+function onFocus() {
+  focused.value = true
+  open.value = true
+  scheduleLoad(term.value)
 }
 
 function choose(airport: Airport) {
@@ -54,8 +72,14 @@ function choose(airport: Airport) {
 }
 
 function onBlur() {
-  // Cierra el desplegable tras permitir el clic en la opción.
-  setTimeout(() => (open.value = false), 150)
+  // Cierra el desplegable tras permitir el clic en la opción y deja de editar.
+  setTimeout(() => {
+    focused.value = false
+    open.value = false
+    // Si dejaron un código IATA válido, lo mostramos normalizado.
+    const text = term.value.trim()
+    if (/^[A-Za-z]{3}$/.test(text)) term.value = text.toUpperCase()
+  }, 150)
 }
 </script>
 
@@ -70,7 +94,7 @@ function onBlur() {
       :placeholder="placeholder"
       class="w-full rounded-lg border border-slate-700 bg-slate-900 px-3 py-2.5 text-sm text-slate-100 outline-none transition focus:border-sky-500 focus:ring-1 focus:ring-sky-500"
       @input="onInput"
-      @focus="onInput"
+      @focus="onFocus"
       @blur="onBlur"
     >
 
