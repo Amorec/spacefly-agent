@@ -102,6 +102,8 @@ export default defineNuxtConfig({
     resendApiKey: process.env.RESEND_API_KEY || '',
     emailFrom: process.env.EMAIL_FROM || '',
     emailFromName: process.env.EMAIL_FROM_NAME || '',
+    // Claudia 2025-12-07: token de la ruta temporal de prueba de email. Vacío = desactivada.
+    devTestToken: process.env.DEV_TEST_TOKEN || '',
     // Dominio público (URLs canónicas, enlaces absolutos). Override: NUXT_PUBLIC_SITE_URL.
     public: {
       siteUrl
