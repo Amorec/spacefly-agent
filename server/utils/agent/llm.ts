@@ -7,6 +7,7 @@ import type { AgentField, AgentSlots, AgentSuggestion, AgentToolName } from '#sh
 import type { CabinClass } from '#shared/types/flight'
 import { detectOfferId, wantsHotDeals, wantsStays } from '../agentTools'
 import { getPlacesProvider, isDuffelEnabled } from '../providers'
+import { detectRouteFromMessage } from './rules'
 
 interface LlmConfig {
   apiKey: string
@@ -135,6 +136,15 @@ export function createLlmEngine(config: LlmConfig): AgentEngine {
       if (origin) slots.origin = origin
       const destination = await resolveCode(incoming.destination)
       if (destination) slots.destination = destination
+
+      // Reconciliación determinista: la ciudad que el usuario escribió con
+      // preposición ("de X", "a Y") manda sobre la que devuelva el modelo.
+      // Evita que un LLM pequeño confunda ciudades parecidas (Palermo -> PMI)
+      // aunque ambas estén en el catálogo.
+      const route = detectRouteFromMessage(ctx.message)
+      if (route.origin) slots.origin = route.origin
+      if (route.destination) slots.destination = route.destination
+
       const departureDate = toDate(incoming.departureDate)
       if (departureDate) slots.departureDate = departureDate
 

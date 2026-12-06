@@ -160,6 +160,22 @@ function findCityHits(message: string): CityHit[] {
   return ordered
 }
 
+/**
+ * Detección determinista de la ruta (origen/destino) a partir del texto.
+ * Solo devuelve una ciudad cuando el usuario marca su papel con preposición
+ * ("de X", "a Y"), para no adjudicar a ciegas una ciudad suelta.
+ * La usa también el motor LLM como red de seguridad: si el modelo confunde
+ * una ciudad parecida (p. ej. Palermo -> Palma/PMI), aquí se corrige con lo
+ * que escribió realmente el usuario.
+ */
+export function detectRouteFromMessage(message: string): { origin?: string; destination?: string } {
+  const hits = findCityHits(message).filter(hit => hit.role)
+  return {
+    origin: hits.find(hit => hit.role === 'origin')?.code,
+    destination: hits.find(hit => hit.role === 'destination')?.code
+  }
+}
+
 // --- Detección de fecha ----------------------------------------------------
 
 const MONTHS: Record<string, number> = {
