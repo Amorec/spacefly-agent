@@ -20,6 +20,7 @@
     "subtitle": "Porovnáváme nejlepší ceny a jako první vám ukážeme ty nejlevnější a nejnaléhavější odlety.",
     "dealsTitle": "Last minute nabídky",
     "dealsBadge": "Nadcházející odlety",
+    "popularTitle": "Oblíbené destinace",
     "noDeals": "Momentálně nejsou k dispozici žádné nabídky.",
     "withStop": "S přestupem",
     "direct": "Přímý",
@@ -47,7 +48,8 @@
     "errorReturnBefore": "Datum návratu nemůže být dřívější než datum odletu."
   },
   "results": {
-    "fallback": "Právě teď zde nemůžeme zobrazit nabídky. Vyhledejte tuto trasu u našeho partnera:",
+    "fallback": "Pro tuto trasu zatím nemáme živé ceny. Můžete upravit vyhledávání výše nebo se podívat na ceny u našeho partnera:",
+    "fallbackCta": "Zobrazit ceny u našeho partnera",
     "selectPrompt": "Zadejte odlet, cíl a datum pro zobrazení letů.",
     "onlyLastMinute": "Pouze last minute",
     "sortValue": "Nejlepší volba",

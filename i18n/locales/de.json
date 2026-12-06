@@ -20,6 +20,7 @@
     "subtitle": "Wir vergleichen die besten Tarife und zeigen Ihnen zuerst die günstigsten und dringendsten Abflüge.",
     "dealsTitle": "Last-Minute-Angebote",
     "dealsBadge": "Kommende Abflüge",
+    "popularTitle": "Beliebte Reiseziele",
     "noDeals": "Derzeit sind keine Angebote verfügbar.",
     "withStop": "Mit Zwischenstopp",
     "direct": "Direkt",
@@ -47,7 +48,8 @@
     "errorReturnBefore": "Das Rückflugdatum darf nicht vor dem Abflugdatum liegen."
   },
   "results": {
-    "fallback": "Wir können hier gerade keine Angebote anzeigen. Suche diese Route bei unserem Partner:",
+    "fallback": "Wir haben noch keine Live-Preise für diese Route. Sie können Ihre Suche oben anpassen oder die Preise bei unserem Partner ansehen:",
+    "fallbackCta": "Preise bei unserem Partner ansehen",
     "selectPrompt": "Geben Sie einen Abflugort, ein Ziel und ein Datum ein, um Flüge zu sehen.",
     "onlyLastMinute": "Nur Last Minute",
     "sortValue": "Beste Wahl",

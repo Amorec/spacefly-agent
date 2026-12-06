@@ -20,6 +20,7 @@
     "subtitle": "En iyi fiyatları karşılaştırır, size önce en ucuz ve en acil kalkışları gösteririz.",
     "dealsTitle": "Son dakika fırsatları",
     "dealsBadge": "Yaklaşan kalkışlar",
+    "popularTitle": "Popüler destinasyonlar",
     "noDeals": "Şu anda mevcut teklif yok.",
     "withStop": "Aktarmalı",
     "direct": "Direkt",
@@ -47,7 +48,8 @@
     "errorReturnBefore": "Dönüş tarihi kalkış tarihinden önce olamaz."
   },
   "results": {
-    "fallback": "Şu anda burada teklif gösteremiyoruz. Bu rotayı iş ortağımızda ara:",
+    "fallback": "Bu rota için henüz canlı fiyatlarımız yok. Yukarıdan aramanızı düzenleyebilir veya fiyatları iş ortağımızda görebilirsiniz:",
+    "fallbackCta": "Fiyatları iş ortağımızda gör",
     "selectPrompt": "Uçuşları görmek için kalkış, varış ve bir tarih girin.",
     "onlyLastMinute": "Yalnızca son dakika",
     "sortValue": "En iyi seçenek",

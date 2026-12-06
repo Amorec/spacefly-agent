@@ -184,7 +184,7 @@ function goToResults(params: FlightSearchParams) {
             rel="noopener sponsored"
             class="mt-3 inline-block rounded-xl bg-sky-500 px-4 py-2 text-sm font-semibold text-slate-950 transition hover:bg-sky-400"
           >
-            {{ $t('form.search') }}
+            {{ $t('results.fallbackCta') }}
           </a>
         </div>
 

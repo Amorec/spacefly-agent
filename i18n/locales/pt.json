@@ -20,6 +20,7 @@
     "subtitle": "Comparamos as melhores tarifas e mostramos-lhe primeiro as partidas mais baratas e mais urgentes.",
     "dealsTitle": "Promoções de última hora",
     "dealsBadge": "Próximas partidas",
+    "popularTitle": "Destinos populares",
     "noDeals": "Não há ofertas disponíveis neste momento.",
     "withStop": "Com escala",
     "direct": "Direto",
@@ -47,7 +48,8 @@
     "errorReturnBefore": "A data de regresso não pode ser anterior à data de partida."
   },
   "results": {
-    "fallback": "De momento não podemos mostrar ofertas aqui. Procure este trajeto no nosso parceiro:",
+    "fallback": "Ainda não temos preços em direto para esta rota. Pode ajustar a sua pesquisa acima ou ver os preços no nosso parceiro:",
+    "fallbackCta": "Ver preços no nosso parceiro",
     "selectPrompt": "Introduza uma origem, um destino e uma data para ver voos.",
     "onlyLastMinute": "Só de última hora",
     "sortValue": "Melhor escolha",

@@ -20,6 +20,7 @@
     "subtitle": "We vergelijken de beste tarieven en tonen je eerst de goedkoopste en de meest dringende vertrekken.",
     "dealsTitle": "Last minute aanbiedingen",
     "dealsBadge": "Aankomende vertrekken",
+    "popularTitle": "Populaire bestemmingen",
     "noDeals": "Momenteel zijn er geen aanbiedingen beschikbaar.",
     "withStop": "Met tussenstop",
     "direct": "Direct",
@@ -47,7 +48,8 @@
     "errorReturnBefore": "De retourdatum mag niet eerder zijn dan de vertrekdatum."
   },
   "results": {
-    "fallback": "We kunnen hier nu geen aanbiedingen tonen. Zoek deze route bij onze partner:",
+    "fallback": "We hebben nog geen live prijzen voor deze route. Je kunt je zoekopdracht hierboven aanpassen of de prijzen bij onze partner bekijken:",
+    "fallbackCta": "Bekijk prijzen bij onze partner",
     "selectPrompt": "Voer een vertrek, een bestemming en een datum in om vluchten te zien.",
     "onlyLastMinute": "Alleen last minute",
     "sortValue": "Beste keuze",

@@ -4,12 +4,15 @@
 const router = useRouter()
 const { locale } = useI18n()
 
+// Claudia 2025-12-06: cada destino puede o no tener precio en directo.
+// En modo afiliado no hay ofertas propias, así que mostramos el destino igual
+// (y el precio solo cuando el proveedor lo aporte).
 interface Deal {
   origin: string
   originCity: string
   destination: string
   destinationCity: string
-  offer: FlightOffer
+  offer?: FlightOffer
 }
 
 const routes = [
@@ -33,14 +36,13 @@ onMounted(async () => {
           method: 'POST',
           body: { ...route, departureDate, passengers: 1, cabin: 'economy' }
         })
-        const cheapest = response.offers[0]
-        return cheapest ? { ...route, offer: cheapest } : null
+        return { ...route, offer: response.offers[0] as FlightOffer | undefined }
       } catch {
-        return null
+        return { ...route }
       }
     })
   )
-  deals.value = results.filter((deal): deal is Deal => deal !== null)
+  deals.value = results
   loadingDeals.value = false
 })
 
@@ -58,13 +60,15 @@ function onSearch(params: FlightSearchParams) {
   })
 }
 
+// Claudia 2025-12-06: al pinchar un destino prellenamos origen y destino pero
+// SIN fecha, para que la persona complete la búsqueda en nuestro buscador
+// antes de que la llevemos al socio (no redirigimos de golpe).
 function openDeal(deal: Deal) {
   router.push({
     path: '/resultados',
     query: {
       origin: deal.origin,
       destination: deal.destination,
-      departureDate: isoDaysFromNow(5),
       passengers: '1',
       cabin: 'economy'
     }
@@ -88,18 +92,13 @@ function openDeal(deal: Deal) {
     </section>
 
     <section class="mt-12">
-      <div class="mb-4 flex items-center gap-2">
-        <h2 class="text-xl font-semibold text-slate-100">{{ $t('home.dealsTitle') }}</h2>
-        <span class="rounded-full bg-amber-500/15 px-2 py-0.5 text-xs font-semibold text-amber-400">
-          {{ $t('home.dealsBadge') }}
-        </span>
-      </div>
+      <h2 class="mb-4 text-xl font-semibold text-slate-100">{{ $t('home.popularTitle') }}</h2>
 
       <div v-if="loadingDeals" class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
         <div v-for="n in 6" :key="n" class="h-28 animate-pulse rounded-2xl border border-slate-800 bg-slate-900/60" />
       </div>
 
-      <div v-else-if="deals.length" class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      <div v-else class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
         <button
           v-for="deal in deals"
           :key="`${deal.origin}-${deal.destination}`"
@@ -110,8 +109,8 @@ function openDeal(deal: Deal) {
             <span>{{ deal.originCity }} → {{ deal.destinationCity }}</span>
             <span class="text-xs text-slate-500">{{ deal.origin }}-{{ deal.destination }}</span>
           </div>
-          <div class="mt-3 flex items-end justify-between">
-            <div>
+          <div class="mt-3 flex items-center justify-between">
+            <div v-if="deal.offer">
               <div class="text-2xl font-bold text-sky-400">
                 {{ formatPrice(deal.offer.totalAmount, deal.offer.currency, locale as string) }}
               </div>
@@ -119,12 +118,12 @@ function openDeal(deal: Deal) {
                 {{ deal.offer.outbound.length > 1 ? $t('home.withStop') : $t('home.direct') }}
               </div>
             </div>
-            <span class="rounded-full bg-slate-800 px-2 py-1 text-xs text-slate-300">{{ $t('home.view') }}</span>
+            <span class="ml-auto rounded-full bg-sky-500/15 px-3 py-1 text-xs font-semibold text-sky-300">
+              {{ $t('home.view') }}
+            </span>
           </div>
         </button>
       </div>
-
-      <p v-else class="text-sm text-slate-500">{{ $t('home.noDeals') }}</p>
     </section>
   </div>
 </template>

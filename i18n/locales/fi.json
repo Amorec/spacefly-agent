@@ -20,6 +20,7 @@
     "subtitle": "Vertailemme parhaat hinnat ja näytämme sinulle ensin edullisimmat ja kiireellisimmät lähdöt.",
     "dealsTitle": "Last minute -tarjoukset",
     "dealsBadge": "Tulevat lähdöt",
+    "popularTitle": "Suositut kohteet",
     "noDeals": "Tarjouksia ei ole juuri nyt saatavilla.",
     "withStop": "Välilaskulla",
     "direct": "Suora",
@@ -47,7 +48,8 @@
     "errorReturnBefore": "Paluupäivä ei voi olla aiempi kuin lähtöpäivä."
   },
   "results": {
-    "fallback": "Emme voi näyttää tarjouksia täällä juuri nyt. Etsi tämä reitti kumppanimme kautta:",
+    "fallback": "Meillä ei ole vielä reaaliaikaisia hintoja tälle reitille. Voit muokata hakua yllä tai katsoa hinnat kumppanimme kautta:",
+    "fallbackCta": "Katso hinnat kumppanimme kautta",
     "selectPrompt": "Syötä lähtö, määränpää ja päivämäärä nähdäksesi lennot.",
     "onlyLastMinute": "Vain last minute",
     "sortValue": "Paras valinta",

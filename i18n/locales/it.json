@@ -20,6 +20,7 @@
     "subtitle": "Confrontiamo le migliori tariffe e ti mostriamo prima le partenze più economiche e più urgenti.",
     "dealsTitle": "Offerte last minute",
     "dealsBadge": "Partenze imminenti",
+    "popularTitle": "Destinazioni popolari",
     "noDeals": "Nessuna offerta disponibile al momento.",
     "withStop": "Con scalo",
     "direct": "Diretto",
@@ -47,7 +48,8 @@
     "errorReturnBefore": "La data di ritorno non può essere precedente alla data di partenza."
   },
   "results": {
-    "fallback": "Al momento non possiamo mostrare offerte qui. Cerca questa rotta sul nostro partner:",
+    "fallback": "Non abbiamo ancora prezzi in tempo reale per questa rotta. Puoi modificare la ricerca qui sopra o vedere i prezzi sul nostro partner:",
+    "fallbackCta": "Vedi i prezzi sul nostro partner",
     "selectPrompt": "Inserisci una partenza, una destinazione e una data per vedere i voli.",
     "onlyLastMinute": "Solo last minute",
     "sortValue": "Scelta migliore",

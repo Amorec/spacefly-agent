@@ -20,6 +20,7 @@
     "subtitle": "Vi sammenligner de beste prisene og viser deg de billigste og de mest presserende avgangene først.",
     "dealsTitle": "Last minute-tilbud",
     "dealsBadge": "Kommende avganger",
+    "popularTitle": "Populære reisemål",
     "noDeals": "Ingen tilbud tilgjengelig akkurat nå.",
     "withStop": "Med mellomlanding",
     "direct": "Direkte",
@@ -47,7 +48,8 @@
     "errorReturnBefore": "Returdatoen kan ikke være tidligere enn avreisedatoen."
   },
   "results": {
-    "fallback": "Vi kan ikke vise tilbud her akkurat nå. Søk denne ruten hos partneren vår:",
+    "fallback": "Vi har ikke live-priser for denne ruten ennå. Du kan justere søket ditt ovenfor eller se prisene hos partneren vår:",
+    "fallbackCta": "Se priser hos partneren vår",
     "selectPrompt": "Oppgi avreise, ankomst og en dato for å se fly.",
     "onlyLastMinute": "Kun last minute",
     "sortValue": "Beste valg",

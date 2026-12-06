@@ -127,7 +127,7 @@ function onSearch(next: FlightSearchParams) {
           rel="noopener sponsored"
           class="rounded-lg bg-sky-500 px-5 py-2.5 text-sm font-semibold text-slate-950 transition hover:bg-sky-400"
         >
-          {{ $t('form.search') }}
+          {{ $t('results.fallbackCta') }}
         </a>
       </div>
 

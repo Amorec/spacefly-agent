@@ -20,6 +20,7 @@
     "subtitle": "Comparem les millors tarifes i et mostrem primer les sortides més barates i les més urgents.",
     "dealsTitle": "Ofertes d'última hora",
     "dealsBadge": "Properes sortides",
+    "popularTitle": "Destinacions populars",
     "noDeals": "Ara mateix no hi ha ofertes disponibles.",
     "withStop": "Amb escala",
     "direct": "Directe",
@@ -47,7 +48,8 @@
     "errorReturnBefore": "La data de tornada no pot ser anterior a la data d'anada."
   },
   "results": {
-    "fallback": "Ara mateix no podem mostrar ofertes aquí. Cerca aquesta ruta al nostre soci:",
+    "fallback": "Encara no tenim preus en directe per a aquesta ruta. Pots ajustar la cerca aquí dalt o veure els preus al nostre soci:",
+    "fallbackCta": "Veure preus al nostre soci",
     "selectPrompt": "Introdueix un origen, una destinació i una data per veure vols.",
     "onlyLastMinute": "Només última hora",
     "sortValue": "Millor opció",

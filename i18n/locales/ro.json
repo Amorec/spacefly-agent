@@ -20,6 +20,7 @@
     "subtitle": "Comparăm cele mai bune tarife și îți arătăm mai întâi plecările cele mai ieftine și cele mai urgente.",
     "dealsTitle": "Oferte last minute",
     "dealsBadge": "Plecări viitoare",
+    "popularTitle": "Destinații populare",
     "noDeals": "Momentan nu există oferte disponibile.",
     "withStop": "Cu escală",
     "direct": "Direct",
@@ -47,7 +48,8 @@
     "errorReturnBefore": "Data întoarcerii nu poate fi mai devreme decât data plecării."
   },
   "results": {
-    "fallback": "Momentan nu putem afișa oferte aici. Caută această rută la partenerul nostru:",
+    "fallback": "Momentan nu avem prețuri în timp real pentru această rută. Poți ajusta căutarea de mai sus sau vezi prețurile la partenerul nostru:",
+    "fallbackCta": "Vezi prețurile la partenerul nostru",
     "selectPrompt": "Introdu o plecare, o destinație și o dată pentru a vedea zboruri.",
     "onlyLastMinute": "Doar last minute",
     "sortValue": "Cea mai bună alegere",

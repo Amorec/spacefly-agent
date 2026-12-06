@@ -20,6 +20,7 @@
     "subtitle": "Porównujemy najlepsze taryfy i pokazujemy najpierw najtańsze oraz najbardziej pilne odloty.",
     "dealsTitle": "Oferty last minute",
     "dealsBadge": "Najbliższe odloty",
+    "popularTitle": "Popularne kierunki",
     "noDeals": "Obecnie brak dostępnych ofert.",
     "withStop": "Z przesiadką",
     "direct": "Bezpośredni",
@@ -47,7 +48,8 @@
     "errorReturnBefore": "Data powrotu nie może być wcześniejsza niż data wylotu."
   },
   "results": {
-    "fallback": "Nie możemy teraz pokazać ofert tutaj. Wyszukaj tę trasę u naszego partnera:",
+    "fallback": "Nie mamy jeszcze cen na żywo dla tej trasy. Możesz dostosować wyszukiwanie powyżej lub zobaczyć ceny u naszego partnera:",
+    "fallbackCta": "Zobacz ceny u naszego partnera",
     "selectPrompt": "Podaj miejsce wylotu, miejsce przylotu i datę, aby zobaczyć loty.",
     "onlyLastMinute": "Tylko last minute",
     "sortValue": "Najlepszy wybór",

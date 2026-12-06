@@ -23,6 +23,7 @@
     "subtitle": "We compare the best fares and show you the cheapest and the most urgent departures first.",
     "dealsTitle": "Last minute deals",
     "dealsBadge": "Upcoming departures",
+    "popularTitle": "Popular destinations",
     "noDeals": "No offers available right now.",
     "withStop": "With stopover",
     "direct": "Direct",
@@ -50,7 +51,8 @@
     "errorReturnBefore": "The return date cannot be earlier than the departure date."
   },
   "results": {
-    "fallback": "We can't show offers here right now. Search this route with our partner:",
+    "fallback": "We don't have live prices for this route yet. You can adjust your search above or see prices on our partner:",
+    "fallbackCta": "See prices on our partner",
     "selectPrompt": "Enter an origin, a destination and a date to see flights.",
     "onlyLastMinute": "Last minute only",
     "sortValue": "Best choice",

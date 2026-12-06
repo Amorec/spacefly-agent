@@ -20,6 +20,7 @@
     "subtitle": "Vi jämför de bästa priserna och visar de billigaste och mest brådskande avgångarna först.",
     "dealsTitle": "Last minute-erbjudanden",
     "dealsBadge": "Kommande avgångar",
+    "popularTitle": "Populära destinationer",
     "noDeals": "Inga erbjudanden tillgängliga just nu.",
     "withStop": "Med mellanlandning",
     "direct": "Direkt",
@@ -47,7 +48,8 @@
     "errorReturnBefore": "Returdatumet kan inte vara tidigare än avgångsdatumet."
   },
   "results": {
-    "fallback": "Vi kan inte visa erbjudanden här just nu. Sök den här rutten hos vår partner:",
+    "fallback": "Vi har inga live-priser för den här rutten än. Du kan justera din sökning ovan eller se priserna hos vår partner:",
+    "fallbackCta": "Se priser hos vår partner",
     "selectPrompt": "Ange en avgångsort, en destination och ett datum för att se flyg.",
     "onlyLastMinute": "Endast last minute",
     "sortValue": "Bästa val",
