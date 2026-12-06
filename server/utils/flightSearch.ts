@@ -19,8 +19,9 @@ export async function runFlightSearch(params: FlightSearchParams): Promise<Fligh
     filteredOut,
     offers
   }
-  // Respaldo: si el proveedor no genera ofertas propias (p. ej. afiliado),
-  // añade un enlace de búsqueda en el socio para no dejar al usuario sin salida.
+  // Respaldo: si no hay ofertas propias (p. ej. el afiliado, o Duffel sin
+  // resultados), añade un enlace de búsqueda en el socio para no dejar al
+  // usuario sin salida.
   if (offers.length === 0 && provider.buildSearchUrl) {
     result.fallbackUrl = provider.buildSearchUrl(params)
   }

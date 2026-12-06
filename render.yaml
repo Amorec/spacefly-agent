@@ -20,9 +20,13 @@ services:
       # Dominio público: URLs canónicas y enlaces absolutos.
       - key: NUXT_PUBLIC_SITE_URL
         value: https://spacefly.io
-      # Proveedor de vuelos real.
+      # Proveedor de vuelos activo (duffel | affiliate | mock). Se gestiona
+      # desde el panel de Render para poder alternarlo sin tocar el repositorio.
       - key: FLIGHT_PROVIDER
-        value: duffel
+        sync: false
+      # ID de afiliado de Travelpayouts (marker de los enlaces de Aviasales).
+      - key: TRAVELPAYOUTS_MARKER
+        sync: false
       # Secreto: se rellena en el panel de Render, nunca en el repositorio.
       - key: DUFFEL_TOKEN
         sync: false

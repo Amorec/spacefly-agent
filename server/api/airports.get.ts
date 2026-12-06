@@ -10,7 +10,9 @@ export default defineEventHandler(async (event): Promise<{ airports: Airport[] }
 
   const local = searchAirports(query)
 
-  const provider = getDuffelProvider()
+  // Proveedor de lugares: independiente del modo de vuelos, para no degradar
+  // el autocompletado cuando FLIGHT_PROVIDER=affiliate.
+  const provider = getPlacesProvider()
   if (!provider || query.trim().length < 2) {
     return { airports: local.slice(0, 8) }
   }

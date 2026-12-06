@@ -9,6 +9,22 @@ function ddmm(isoDate: string): string {
   return `${day}${month}`
 }
 
+/**
+ * Enlace de búsqueda en Aviasales con la ruta y fechas precargadas.
+ * Formato: /search/{ORIGEN}{DDMM}{DESTINO}[{DDMM}{ORIGEN}], con tu marker de afiliado.
+ * Compartido por el proveedor de afiliado y el respaldo de Duffel.
+ */
+export function buildAviasalesSearchUrl(params: FlightSearchParams, marker: string): string {
+  const origin = params.origin.toUpperCase()
+  const destination = params.destination.toUpperCase()
+  let path = `${origin}${ddmm(params.departureDate)}${destination}`
+  if (params.returnDate) path += `${ddmm(params.returnDate)}${origin}`
+
+  const url = new URL(`https://www.aviasales.com/search/${path}`)
+  if (marker) url.searchParams.set('marker', marker)
+  return url.toString()
+}
+
 export class AffiliateFlightProvider implements FlightProvider {
   readonly name = 'affiliate'
 
@@ -19,18 +35,7 @@ export class AffiliateFlightProvider implements FlightProvider {
     return []
   }
 
-  /**
-   * Enlace de búsqueda en Aviasales con la ruta y fechas precargadas.
-   * Formato: /search/{ORIGEN}{DDMM}{DESTINO}[{DDMM}{ORIGEN}], con tu marker de afiliado.
-   */
   buildSearchUrl(params: FlightSearchParams): string {
-    const origin = params.origin.toUpperCase()
-    const destination = params.destination.toUpperCase()
-    let path = `${origin}${ddmm(params.departureDate)}${destination}`
-    if (params.returnDate) path += `${ddmm(params.returnDate)}${origin}`
-
-    const url = new URL(`https://www.aviasales.com/search/${path}`)
-    if (this.marker) url.searchParams.set('marker', this.marker)
-    return url.toString()
+    return buildAviasalesSearchUrl(params, this.marker)
   }
 }

@@ -10,7 +10,7 @@ export function getFlightProvider(): FlightProvider {
   const config = useRuntimeConfig()
 
   if (config.flightProvider === 'duffel') {
-    return new DuffelFlightProvider(config.duffelToken as string)
+    return new DuffelFlightProvider(config.duffelToken as string, config.travelpayoutsMarker as string)
   }
 
   // Respaldo por afiliado: sin ofertas propias, enlace de búsqueda al socio.
@@ -42,6 +42,20 @@ export function getStaysProvider(): StayProvider | null {
 export function getDuffelProvider(): DuffelFlightProvider | null {
   const config = useRuntimeConfig()
   if (config.flightProvider === 'duffel') {
+    return new DuffelFlightProvider(config.duffelToken as string)
+  }
+  return null
+}
+
+/**
+ * Proveedor de lugares (autocompletado de aeropuertos). A diferencia de
+ * getDuffelProvider(), NO depende del modo: solo necesita que exista un token
+ * de Duffel. Así el buscador conserva el autocompletado global (ciudades de
+ * todo el mundo) también cuando FLIGHT_PROVIDER=affiliate.
+ */
+export function getPlacesProvider(): DuffelFlightProvider | null {
+  const config = useRuntimeConfig()
+  if (config.duffelToken) {
     return new DuffelFlightProvider(config.duffelToken as string)
   }
   return null

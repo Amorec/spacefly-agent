@@ -146,7 +146,7 @@ export default defineEventHandler(async event => {
           filteredOut: 0,
           offers: flex.bestOptions
         }
-        // Respaldo: si el proveedor no da ofertas propias (afiliado), enlazamos al socio.
+        // Respaldo: si no hay ofertas propias (afiliado, o Duffel sin resultados), enlazamos al socio.
         const provider = getFlightProvider()
         if (result.offers.length === 0 && provider.buildSearchUrl) {
           result.fallbackUrl = provider.buildSearchUrl(validated.data)

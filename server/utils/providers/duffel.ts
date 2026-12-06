@@ -6,6 +6,7 @@
 // Docs: https://duffel.com/docs/api/offer-requests
 
 import type { BaggageOption } from '../pricingRules'
+import { buildAviasalesSearchUrl } from './affiliate'
 
 const DUFFEL_API = 'https://api.duffel.com'
 const API_VERSION = 'v2'
@@ -116,7 +117,11 @@ function parseIsoDurationToMinutes(duration: string | null): number {
 export class DuffelFlightProvider implements FlightProvider {
   readonly name = 'duffel'
 
-  constructor(private readonly token: string) {}
+  constructor(
+    private readonly token: string,
+    // Marker de Travelpayouts para el respaldo por afiliado (opcional).
+    private readonly travelpayoutsMarker = ''
+  ) {}
 
   async searchFlights(params: FlightSearchParams): Promise<FlightOffer[]> {
     if (!this.token) {
@@ -171,6 +176,15 @@ export class DuffelFlightProvider implements FlightProvider {
 
     // Orden por mejor precio (lo que el usuario espera ver primero).
     return offers.sort((a, b) => a.totalAmount - b.totalAmount)
+  }
+
+  /**
+   * Respaldo por afiliado: si Duffel no devuelve ninguna oferta, construimos el
+   * mismo enlace de búsqueda en Aviasales (con nuestro marker) para no dejar al
+   * usuario sin salida. Se usa desde flightSearch y el agente cuando count = 0.
+   */
+  buildSearchUrl(params: FlightSearchParams): string {
+    return buildAviasalesSearchUrl(params, this.travelpayoutsMarker)
   }
 
   private headers(): Record<string, string> {
