@@ -6,13 +6,15 @@
   "nav": {
     "flights": "Flyg",
     "agent": "Agent",
+    "myBookings": "Mina bokningar",
     "hotels": "Hotell",
     "packages": "Paket",
     "soon": "Kommer snart",
     "language": "Språk"
   },
   "footer": {
-    "notice": "Demopriser så länge ingen riktig dataleverantör är ansluten."
+    "notice": "Demopriser så länge ingen riktig dataleverantör är ansluten.",
+    "help": "Hjälp"
   },
   "home": {
     "title": "Hitta billiga flyg och",
@@ -50,6 +52,7 @@
   "results": {
     "fallback": "Vi har inga live-priser för den här rutten än. Du kan justera din sökning ovan eller se priserna hos vår partner:",
     "fallbackCta": "Se priser hos vår partner",
+    "partnerNote": "Din biljett och ditt bekräftelsemail utfärdas av vår partner (Aviasales). Om du inte ser det, kontrollera skräpposten.",
     "selectPrompt": "Ange en avgångsort, en destination och ett datum för att se flyg.",
     "onlyLastMinute": "Endast last minute",
     "sortValue": "Bästa val",
@@ -137,5 +140,34 @@
     "backToSearch": "Sök flyg",
     "titleMr": "Herr",
     "titleMs": "Fru"
+  },
+  "bookings": {
+    "title": "Mina bokningar",
+    "subtitle": "Sök upp en bokning gjord på Spacefly med din e-post och bokningsreferens.",
+    "email": "E-post",
+    "reference": "Bokningsreferens",
+    "search": "Sök bokning",
+    "searching": "Söker…",
+    "error": "Bokningen kunde inte hämtas.",
+    "resultTitle": "Bokning hittad",
+    "route": "Rutt",
+    "departure": "Utresa",
+    "return": "Retur",
+    "passengers": "Passagerare",
+    "amount": "Belopp",
+    "createdAt": "Skapad den"
+  },
+  "help": {
+    "title": "Hjälp med din bokning",
+    "intro": "De flesta bokningar slutförs på vår partners webbplats. Här är det viktigaste.",
+    "q1": "Var är min biljett?",
+    "a1": "Din biljett och ditt bekräftelsemail utfärdas av vår partner (Aviasales), inte av Spacefly. Kontrollera din inkorg och även din skräppostmapp.",
+    "q2": "Jag har inte fått e-postmeddelandet än, är det normalt?",
+    "a2": "Ja. Bekräftelsen kan ta upp till 24 timmar. Under tiden är debiteringen på ditt kort ditt köpbevis.",
+    "q3": "Varför visas inte min bokning i ”Mina bokningar”?",
+    "a3": "”Mina bokningar” visar bara bokningar gjorda i Spacefly. Bokningar som du slutför på partnerns webbplats visas inte här.",
+    "q4": "Jag har fortfarande inget efter 24 timmar, vad ska jag göra?",
+    "a4": "Kontakta partnerns support med en skärmbild av kortdebiteringen, rutten, datumen och passageraruppgifterna. Om biljetten inte utfärdas återkallar partnern eller din bank debiteringen.",
+    "backHome": "Tillbaka till startsidan"
   }
 }

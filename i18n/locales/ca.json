@@ -6,13 +6,15 @@
   "nav": {
     "flights": "Vols",
     "agent": "Agent",
+    "myBookings": "Les meves reserves",
     "hotels": "Hotels",
     "packages": "Paquets",
     "soon": "Properament",
     "language": "Idioma"
   },
   "footer": {
-    "notice": "Preus de demostració mentre no es connecti cap proveïdor de dades real."
+    "notice": "Preus de demostració mentre no es connecti cap proveïdor de dades real.",
+    "help": "Ajuda"
   },
   "home": {
     "title": "Troba vols barats i",
@@ -50,6 +52,7 @@
   "results": {
     "fallback": "Encara no tenim preus en directe per a aquesta ruta. Pots ajustar la cerca aquí dalt o veure els preus al nostre soci:",
     "fallbackCta": "Veure preus al nostre soci",
+    "partnerNote": "El bitllet i el correu de confirmació els emet el nostre soci (Aviasales). Si no el veus, revisa la carpeta de correu brossa.",
     "selectPrompt": "Introdueix un origen, una destinació i una data per veure vols.",
     "onlyLastMinute": "Només última hora",
     "sortValue": "Millor opció",
@@ -137,5 +140,34 @@
     "backToSearch": "Cercar vols",
     "titleMr": "Sr.",
     "titleMs": "Sra."
+  },
+  "bookings": {
+    "title": "Les meves reserves",
+    "subtitle": "Consulta una reserva feta a Spacefly amb el teu correu i la referència de reserva.",
+    "email": "Correu electrònic",
+    "reference": "Referència de reserva",
+    "search": "Cercar reserva",
+    "searching": "Cercant…",
+    "error": "No s'ha pogut consultar la reserva.",
+    "resultTitle": "Reserva trobada",
+    "route": "Ruta",
+    "departure": "Anada",
+    "return": "Tornada",
+    "passengers": "Passatgers",
+    "amount": "Import",
+    "createdAt": "Creada el"
+  },
+  "help": {
+    "title": "Ajuda amb la teva reserva",
+    "intro": "La majoria de reserves es tanquen al web del nostre soci. Aquí tens l'essencial.",
+    "q1": "On és el meu bitllet?",
+    "a1": "El bitllet i el correu de confirmació els emet el nostre soci (Aviasales), no Spacefly. Revisa el teu correu i també la carpeta de correu brossa.",
+    "q2": "Encara no rebo el correu, és normal?",
+    "a2": "Sí. La confirmació pot trigar fins a 24 hores. Mentrestant, el càrrec a la teva targeta és el teu justificant de compra.",
+    "q3": "Per què la meva reserva no apareix a «Les meves reserves»?",
+    "a3": "«Les meves reserves» només mostra les reserves fetes dins de Spacefly. Les que tanques al web del soci no apareixen aquí.",
+    "q4": "No rebo res després de 24 hores, què faig?",
+    "a4": "Contacta amb el suport del soci amb la captura del càrrec de la teva targeta, la ruta, les dates i les dades dels passatgers. Si el bitllet no s'emet, el soci o el teu banc reverteix el càrrec.",
+    "backHome": "Tornar a l'inici"
   }
 }

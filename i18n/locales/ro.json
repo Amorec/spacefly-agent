@@ -6,13 +6,15 @@
   "nav": {
     "flights": "Zboruri",
     "agent": "Agent",
+    "myBookings": "Rezervările mele",
     "hotels": "Hoteluri",
     "packages": "Pachete",
     "soon": "În curând",
     "language": "Limbă"
   },
   "footer": {
-    "notice": "Prețuri demonstrative până când este conectat un furnizor real de date."
+    "notice": "Prețuri demonstrative până când este conectat un furnizor real de date.",
+    "help": "Ajutor"
   },
   "home": {
     "title": "Găsește zboruri ieftine și",
@@ -50,6 +52,7 @@
   "results": {
     "fallback": "Momentan nu avem prețuri în timp real pentru această rută. Poți ajusta căutarea de mai sus sau vezi prețurile la partenerul nostru:",
     "fallbackCta": "Vezi prețurile la partenerul nostru",
+    "partnerNote": "Biletul și e-mailul de confirmare sunt emise de partenerul nostru (Aviasales). Dacă nu îl vezi, verifică folderul de spam.",
     "selectPrompt": "Introdu o plecare, o destinație și o dată pentru a vedea zboruri.",
     "onlyLastMinute": "Doar last minute",
     "sortValue": "Cea mai bună alegere",
@@ -137,5 +140,34 @@
     "backToSearch": "Caută zboruri",
     "titleMr": "D-l",
     "titleMs": "D-na"
+  },
+  "bookings": {
+    "title": "Rezervările mele",
+    "subtitle": "Consultă o rezervare făcută pe Spacefly cu adresa ta de e-mail și referința rezervării.",
+    "email": "E-mail",
+    "reference": "Referință rezervare",
+    "search": "Caută rezervarea",
+    "searching": "Se caută…",
+    "error": "Rezervarea nu a putut fi consultată.",
+    "resultTitle": "Rezervare găsită",
+    "route": "Rută",
+    "departure": "Dus",
+    "return": "Întors",
+    "passengers": "Pasageri",
+    "amount": "Sumă",
+    "createdAt": "Creată la"
+  },
+  "help": {
+    "title": "Ajutor pentru rezervarea ta",
+    "intro": "Majoritatea rezervărilor sunt finalizate pe site-ul partenerului nostru. Iată esențialul.",
+    "q1": "Unde este biletul meu?",
+    "a1": "Biletul și e-mailul de confirmare sunt emise de partenerul nostru (Aviasales), nu de Spacefly. Verifică-ți căsuța de e-mail, dar și folderul de spam.",
+    "q2": "Încă nu am primit e-mailul, este normal?",
+    "a2": "Da. Confirmarea poate dura până la 24 de ore. Între timp, debitarea cardului tău este dovada ta de achiziție.",
+    "q3": "De ce rezervarea mea nu apare în „Rezervările mele”?",
+    "a3": "„Rezervările mele” afișează doar rezervările făcute în Spacefly. Cele finalizate pe site-ul partenerului nu apar aici.",
+    "q4": "Nu primesc nimic după 24 de ore, ce să fac?",
+    "a4": "Contactează suportul partenerului cu o captură de ecran a debitării cardului tău, ruta, datele și detaliile pasagerilor. Dacă biletul nu este emis, partenerul sau banca ta va anula debitarea.",
+    "backHome": "Înapoi la început"
   }
 }

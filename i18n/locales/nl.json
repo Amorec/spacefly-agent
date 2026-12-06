@@ -6,13 +6,15 @@
   "nav": {
     "flights": "Vluchten",
     "agent": "Agent",
+    "myBookings": "Mijn boekingen",
     "hotels": "Hotels",
     "packages": "Pakketten",
     "soon": "Binnenkort beschikbaar",
     "language": "Taal"
   },
   "footer": {
-    "notice": "Demoprijzen zolang er geen echte dataprovider is aangesloten."
+    "notice": "Demoprijzen zolang er geen echte dataprovider is aangesloten.",
+    "help": "Help"
   },
   "home": {
     "title": "Vind goedkope vluchten en",
@@ -50,6 +52,7 @@
   "results": {
     "fallback": "We hebben nog geen live prijzen voor deze route. Je kunt je zoekopdracht hierboven aanpassen of de prijzen bij onze partner bekijken:",
     "fallbackCta": "Bekijk prijzen bij onze partner",
+    "partnerNote": "Je ticket en bevestigingsmail worden uitgegeven door onze partner (Aviasales). Zie je ze niet? Controleer dan je spammap.",
     "selectPrompt": "Voer een vertrek, een bestemming en een datum in om vluchten te zien.",
     "onlyLastMinute": "Alleen last minute",
     "sortValue": "Beste keuze",
@@ -137,5 +140,34 @@
     "backToSearch": "Vluchten zoeken",
     "titleMr": "Dhr.",
     "titleMs": "Mevr."
+  },
+  "bookings": {
+    "title": "Mijn boekingen",
+    "subtitle": "Bekijk een boeking die je op Spacefly hebt gemaakt met je e-mailadres en boekingsreferentie.",
+    "email": "E-mail",
+    "reference": "Boekingsreferentie",
+    "search": "Boeking zoeken",
+    "searching": "Zoeken…",
+    "error": "De boeking kon niet worden opgehaald.",
+    "resultTitle": "Boeking gevonden",
+    "route": "Route",
+    "departure": "Heenreis",
+    "return": "Retour",
+    "passengers": "Passagiers",
+    "amount": "Bedrag",
+    "createdAt": "Aangemaakt op"
+  },
+  "help": {
+    "title": "Hulp bij je boeking",
+    "intro": "De meeste boekingen worden afgerond op de website van onze partner. Hier vind je het belangrijkste.",
+    "q1": "Waar is mijn ticket?",
+    "a1": "Je ticket en bevestigingsmail worden uitgegeven door onze partner (Aviasales), niet door Spacefly. Controleer je inbox en ook je spammap.",
+    "q2": "Ik heb de e-mail nog niet ontvangen, is dat normaal?",
+    "a2": "Ja. De bevestiging kan tot 24 uur duren. In de tussentijd is de afschrijving op je kaart je aankoopbewijs.",
+    "q3": "Waarom verschijnt mijn boeking niet in “Mijn boekingen”?",
+    "a3": "“Mijn boekingen” toont alleen boekingen die binnen Spacefly zijn gedaan. Boekingen die je op de website van de partner afrondt, verschijnen hier niet.",
+    "q4": "Ik heb na 24 uur nog niets ontvangen, wat moet ik doen?",
+    "a4": "Neem contact op met de support van de partner met een schermafbeelding van de afschrijving op je kaart, de route, de datums en de passagiersgegevens. Als het ticket niet wordt uitgegeven, draait de partner of je bank de afschrijving terug.",
+    "backHome": "Terug naar home"
   }
 }

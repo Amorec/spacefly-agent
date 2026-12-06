@@ -6,13 +6,15 @@
   "nav": {
     "flights": "Voli",
     "agent": "Agente",
+    "myBookings": "Le mie prenotazioni",
     "hotels": "Hotel",
     "packages": "Pacchetti",
     "soon": "Prossimamente",
     "language": "Lingua"
   },
   "footer": {
-    "notice": "Prezzi dimostrativi finché non è collegato un vero fornitore di dati."
+    "notice": "Prezzi dimostrativi finché non è collegato un vero fornitore di dati.",
+    "help": "Aiuto"
   },
   "home": {
     "title": "Trova voli economici e",
@@ -50,6 +52,7 @@
   "results": {
     "fallback": "Non abbiamo ancora prezzi in tempo reale per questa rotta. Puoi modificare la ricerca qui sopra o vedere i prezzi sul nostro partner:",
     "fallbackCta": "Vedi i prezzi sul nostro partner",
+    "partnerNote": "Il biglietto e l'e-mail di conferma sono emessi dal nostro partner (Aviasales). Se non li vedi, controlla la cartella spam.",
     "selectPrompt": "Inserisci una partenza, una destinazione e una data per vedere i voli.",
     "onlyLastMinute": "Solo last minute",
     "sortValue": "Scelta migliore",
@@ -137,5 +140,34 @@
     "backToSearch": "Cerca voli",
     "titleMr": "Sig.",
     "titleMs": "Sig.ra"
+  },
+  "bookings": {
+    "title": "Le mie prenotazioni",
+    "subtitle": "Consulta una prenotazione effettuata su Spacefly con la tua email e il riferimento della prenotazione.",
+    "email": "Email",
+    "reference": "Riferimento prenotazione",
+    "search": "Cerca prenotazione",
+    "searching": "Ricerca…",
+    "error": "Impossibile consultare la prenotazione.",
+    "resultTitle": "Prenotazione trovata",
+    "route": "Rotta",
+    "departure": "Andata",
+    "return": "Ritorno",
+    "passengers": "Passeggeri",
+    "amount": "Importo",
+    "createdAt": "Creata il"
+  },
+  "help": {
+    "title": "Aiuto con la tua prenotazione",
+    "intro": "La maggior parte delle prenotazioni si conclude sul sito del nostro partner. Ecco l'essenziale.",
+    "q1": "Dov'è il mio biglietto?",
+    "a1": "Il biglietto e l'e-mail di conferma sono emessi dal nostro partner (Aviasales), non da Spacefly. Controlla la tua casella di posta e anche la cartella spam.",
+    "q2": "Non ho ancora ricevuto l'e-mail, è normale?",
+    "a2": "Sì. La conferma può richiedere fino a 24 ore. Nel frattempo, l'addebito sulla tua carta è la tua prova d'acquisto.",
+    "q3": "Perché la mia prenotazione non appare in «Le mie prenotazioni»?",
+    "a3": "«Le mie prenotazioni» mostra solo le prenotazioni effettuate all'interno di Spacefly. Quelle concluse sul sito del partner non appaiono qui.",
+    "q4": "Dopo 24 ore non ricevo ancora nulla, cosa devo fare?",
+    "a4": "Contatta il supporto del partner con lo screenshot dell'addebito sulla tua carta, la rotta, le date e i dati dei passeggeri. Se il biglietto non viene emesso, il partner o la tua banca annullerà l'addebito.",
+    "backHome": "Torna alla home"
   }
 }

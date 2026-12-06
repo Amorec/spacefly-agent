@@ -11,6 +11,7 @@
         <nav class="flex items-center gap-4 text-sm text-slate-400">
           <NuxtLink to="/" class="transition hover:text-slate-100">{{ $t('nav.flights') }}</NuxtLink>
           <NuxtLink to="/agente" class="transition hover:text-slate-100">{{ $t('nav.agent') }}</NuxtLink>
+          <NuxtLink to="/mis-reservas" class="transition hover:text-slate-100">{{ $t('nav.myBookings') }}</NuxtLink>
           <span class="cursor-not-allowed opacity-40" :title="$t('nav.soon')">{{ $t('nav.hotels') }}</span>
           <span class="cursor-not-allowed opacity-40" :title="$t('nav.soon')">{{ $t('nav.packages') }}</span>
           <LanguageSwitcher />
@@ -28,6 +29,9 @@
       >
         <span>{{ $t('footer.notice') }}</span>
         <nav class="flex items-center gap-4">
+          <NuxtLink to="/ayuda" class="transition hover:text-slate-300">
+            {{ $t('footer.help') }}
+          </NuxtLink>
           <NuxtLink to="/contacto" class="transition hover:text-slate-300">
             {{ $t('footer.contact') }}
           </NuxtLink>

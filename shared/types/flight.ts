@@ -98,3 +98,19 @@ export interface OrderConfirmation {
   currency: string
   passengerCount: number
 }
+
+/**
+ * Reserva guardada en el servidor para poder recuperarla después ("Mis reservas").
+ * Se busca por correo + referencia. La ruta y las fechas son solo informativas
+ * (no intervienen en el precio, que lo fija el proveedor).
+ */
+export interface StoredReservation extends OrderConfirmation {
+  /** Correo de contacto con el que se hizo la reserva (clave de búsqueda). */
+  email: string
+  origin?: string
+  destination?: string
+  departureDate?: string
+  returnDate?: string
+  /** Fecha de creación en formato ISO. */
+  createdAt: string
+}

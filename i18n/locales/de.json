@@ -6,13 +6,15 @@
   "nav": {
     "flights": "Flüge",
     "agent": "Agent",
+    "myBookings": "Meine Buchungen",
     "hotels": "Hotels",
     "packages": "Pauschalangebote",
     "soon": "Demnächst verfügbar",
     "language": "Sprache"
   },
   "footer": {
-    "notice": "Demopreise, solange kein echter Datenanbieter verbunden ist."
+    "notice": "Demopreise, solange kein echter Datenanbieter verbunden ist.",
+    "help": "Hilfe"
   },
   "home": {
     "title": "Finden Sie günstige Flüge und",
@@ -50,6 +52,7 @@
   "results": {
     "fallback": "Wir haben noch keine Live-Preise für diese Route. Sie können Ihre Suche oben anpassen oder die Preise bei unserem Partner ansehen:",
     "fallbackCta": "Preise bei unserem Partner ansehen",
+    "partnerNote": "Ihr Ticket und die Bestätigungs-E-Mail werden von unserem Partner (Aviasales) ausgestellt. Wenn Sie sie nicht sehen, prüfen Sie Ihren Spam-Ordner.",
     "selectPrompt": "Geben Sie einen Abflugort, ein Ziel und ein Datum ein, um Flüge zu sehen.",
     "onlyLastMinute": "Nur Last Minute",
     "sortValue": "Beste Wahl",
@@ -137,5 +140,34 @@
     "backToSearch": "Flüge suchen",
     "titleMr": "Herr",
     "titleMs": "Frau"
+  },
+  "bookings": {
+    "title": "Meine Buchungen",
+    "subtitle": "Rufen Sie eine auf Spacefly getätigte Buchung mit Ihrer E-Mail und der Buchungsreferenz ab.",
+    "email": "E-Mail",
+    "reference": "Buchungsreferenz",
+    "search": "Buchung suchen",
+    "searching": "Suche…",
+    "error": "Die Buchung konnte nicht abgerufen werden.",
+    "resultTitle": "Buchung gefunden",
+    "route": "Route",
+    "departure": "Hinflug",
+    "return": "Rückflug",
+    "passengers": "Passagiere",
+    "amount": "Betrag",
+    "createdAt": "Erstellt am"
+  },
+  "help": {
+    "title": "Hilfe zu Ihrer Buchung",
+    "intro": "Die meisten Buchungen werden auf der Website unseres Partners abgeschlossen. Hier finden Sie das Wichtigste.",
+    "q1": "Wo ist mein Ticket?",
+    "a1": "Ihr Ticket und die Bestätigungs-E-Mail werden von unserem Partner (Aviasales) ausgestellt, nicht von Spacefly. Prüfen Sie Ihren Posteingang und auch Ihren Spam-Ordner.",
+    "q2": "Ich habe die E-Mail noch nicht erhalten, ist das normal?",
+    "a2": "Ja. Die Bestätigung kann bis zu 24 Stunden dauern. In der Zwischenzeit ist die Belastung Ihrer Karte Ihr Kaufbeleg.",
+    "q3": "Warum erscheint meine Buchung nicht unter „Meine Buchungen“?",
+    "a3": "„Meine Buchungen“ zeigt nur Buchungen, die innerhalb von Spacefly vorgenommen wurden. Buchungen, die Sie auf der Website des Partners abschließen, erscheinen hier nicht.",
+    "q4": "Ich habe auch nach 24 Stunden nichts erhalten, was soll ich tun?",
+    "a4": "Kontaktieren Sie den Support des Partners mit einem Screenshot der Belastung Ihrer Karte, der Route, den Daten und den Passagierdaten. Wird das Ticket nicht ausgestellt, erstattet der Partner oder Ihre Bank die Belastung zurück.",
+    "backHome": "Zurück zur Startseite"
   }
 }

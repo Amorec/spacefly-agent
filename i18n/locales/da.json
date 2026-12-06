@@ -6,13 +6,15 @@
   "nav": {
     "flights": "Fly",
     "agent": "Agent",
+    "myBookings": "Mine bookinger",
     "hotels": "Hoteller",
     "packages": "Pakker",
     "soon": "Kommer snart",
     "language": "Sprog"
   },
   "footer": {
-    "notice": "Demopriser, så længe der ikke er tilsluttet en rigtig dataleverandør."
+    "notice": "Demopriser, så længe der ikke er tilsluttet en rigtig dataleverandør.",
+    "help": "Hjælp"
   },
   "home": {
     "title": "Find billige fly og",
@@ -50,6 +52,7 @@
   "results": {
     "fallback": "Vi har endnu ikke live-priser for denne rute. Du kan justere din søgning ovenfor eller se priserne hos vores partner:",
     "fallbackCta": "Se priser hos vores partner",
+    "partnerNote": "Din billet og bekræftelsesmail udstedes af vores partner (Aviasales). Hvis du ikke ser den, så tjek din spam-mappe.",
     "selectPrompt": "Angiv en afrejse, en ankomst og en dato for at se fly.",
     "onlyLastMinute": "Kun last minute",
     "sortValue": "Bedste valg",
@@ -137,5 +140,34 @@
     "backToSearch": "Søg fly",
     "titleMr": "Hr.",
     "titleMs": "Fru"
+  },
+  "bookings": {
+    "title": "Mine bookinger",
+    "subtitle": "Slå en booking foretaget på Spacefly op med din e-mail og bookingreference.",
+    "email": "E-mail",
+    "reference": "Bookingreference",
+    "search": "Søg booking",
+    "searching": "Søger…",
+    "error": "Bookingen kunne ikke hentes.",
+    "resultTitle": "Booking fundet",
+    "route": "Rute",
+    "departure": "Udrejse",
+    "return": "Hjemrejse",
+    "passengers": "Passagerer",
+    "amount": "Beløb",
+    "createdAt": "Oprettet den"
+  },
+  "help": {
+    "title": "Hjælp til din booking",
+    "intro": "De fleste bookinger gennemføres på vores partners hjemmeside. Her er det vigtigste.",
+    "q1": "Hvor er min billet?",
+    "a1": "Din billet og bekræftelsesmail udstedes af vores partner (Aviasales), ikke af Spacefly. Tjek din indbakke og også din spam-mappe.",
+    "q2": "Jeg har ikke modtaget e-mailen endnu, er det normalt?",
+    "a2": "Ja. Bekræftelsen kan tage op til 24 timer. I mellemtiden er opkrævningen på dit kort dit købsbevis.",
+    "q3": "Hvorfor vises min booking ikke under “Mine bookinger”?",
+    "a3": "“Mine bookinger” viser kun bookinger foretaget i Spacefly. Bookinger, du gennemfører på partnerens hjemmeside, vises ikke her.",
+    "q4": "Jeg har stadig intet efter 24 timer, hvad skal jeg gøre?",
+    "a4": "Kontakt partnerens support med et skærmbillede af kortopkrævningen, ruten, datoerne og passageroplysningerne. Hvis billetten ikke udstedes, tilbagefører partneren eller din bank opkrævningen.",
+    "backHome": "Tilbage til forsiden"
   }
 }

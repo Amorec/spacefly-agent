@@ -6,13 +6,15 @@
   "nav": {
     "flights": "Loty",
     "agent": "Agent",
+    "myBookings": "Moje rezerwacje",
     "hotels": "Hotele",
     "packages": "Pakiety",
     "soon": "Wkrótce",
     "language": "Język"
   },
   "footer": {
-    "notice": "Ceny demonstracyjne, dopóki nie jest podłączony prawdziwy dostawca danych."
+    "notice": "Ceny demonstracyjne, dopóki nie jest podłączony prawdziwy dostawca danych.",
+    "help": "Pomoc"
   },
   "home": {
     "title": "Znajdź tanie loty i",
@@ -50,6 +52,7 @@
   "results": {
     "fallback": "Nie mamy jeszcze cen na żywo dla tej trasy. Możesz dostosować wyszukiwanie powyżej lub zobaczyć ceny u naszego partnera:",
     "fallbackCta": "Zobacz ceny u naszego partnera",
+    "partnerNote": "Bilet i e-mail z potwierdzeniem są wystawiane przez naszego partnera (Aviasales). Jeśli go nie widzisz, sprawdź folder spam.",
     "selectPrompt": "Podaj miejsce wylotu, miejsce przylotu i datę, aby zobaczyć loty.",
     "onlyLastMinute": "Tylko last minute",
     "sortValue": "Najlepszy wybór",
@@ -137,5 +140,34 @@
     "backToSearch": "Szukaj lotów",
     "titleMr": "Pan",
     "titleMs": "Pani"
+  },
+  "bookings": {
+    "title": "Moje rezerwacje",
+    "subtitle": "Sprawdź rezerwację dokonaną w Spacefly za pomocą adresu e-mail i numeru rezerwacji.",
+    "email": "E-mail",
+    "reference": "Numer rezerwacji",
+    "search": "Szukaj rezerwacji",
+    "searching": "Szukam…",
+    "error": "Nie udało się wyszukać rezerwacji.",
+    "resultTitle": "Znaleziono rezerwację",
+    "route": "Trasa",
+    "departure": "Wylot",
+    "return": "Powrót",
+    "passengers": "Pasażerowie",
+    "amount": "Kwota",
+    "createdAt": "Utworzono"
+  },
+  "help": {
+    "title": "Pomoc dotycząca rezerwacji",
+    "intro": "Większość rezerwacji jest finalizowana na stronie naszego partnera. Oto najważniejsze informacje.",
+    "q1": "Gdzie jest mój bilet?",
+    "a1": "Bilet i e-mail z potwierdzeniem są wystawiane przez naszego partnera (Aviasales), a nie przez Spacefly. Sprawdź skrzynkę odbiorczą, a także folder spam.",
+    "q2": "Nie otrzymałem jeszcze e-maila, czy to normalne?",
+    "a2": "Tak. Potwierdzenie może zająć do 24 godzin. W międzyczasie obciążenie Twojej karty jest dowodem zakupu.",
+    "q3": "Dlaczego moja rezerwacja nie pojawia się w „Moje rezerwacje”?",
+    "a3": "„Moje rezerwacje” pokazuje tylko rezerwacje dokonane w Spacefly. Rezerwacje finalizowane na stronie partnera nie pojawiają się tutaj.",
+    "q4": "Po 24 godzinach nadal nic nie otrzymuję, co mam zrobić?",
+    "a4": "Skontaktuj się z pomocą partnera, przesyłając zrzut ekranu obciążenia karty, trasę, daty i dane pasażerów. Jeśli bilet nie zostanie wystawiony, partner lub Twój bank zwróci obciążenie.",
+    "backHome": "Powrót do strony głównej"
   }
 }

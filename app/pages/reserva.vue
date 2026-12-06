@@ -48,7 +48,15 @@ async function confirm() {
           ...passenger,
           email: contactEmail.value,
           phoneNumber: contactPhone.value
-        }))
+        })),
+        // Ruta y fechas para mostrar luego en "Mis reservas".
+        origin: selection.value.offer.outbound[0]?.origin,
+        destination:
+          selection.value.offer.outbound[selection.value.offer.outbound.length - 1]?.destination,
+        departureDate: selection.value.offer.outbound[0]?.departureAt.slice(0, 10),
+        ...(selection.value.offer.inbound
+          ? { returnDate: selection.value.offer.inbound[0]?.departureAt.slice(0, 10) }
+          : {})
       }
     })
   } catch (error) {

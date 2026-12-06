@@ -129,6 +129,7 @@ function onSearch(next: FlightSearchParams) {
         >
           {{ $t('results.fallbackCta') }}
         </a>
+        <p class="max-w-xl text-xs text-slate-500">{{ $t('results.partnerNote') }}</p>
       </div>
 
       <div v-else-if="!offers.length" class="mt-10 text-center text-slate-400">

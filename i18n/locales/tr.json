@@ -6,13 +6,15 @@
   "nav": {
     "flights": "Uçuşlar",
     "agent": "Acenta",
+    "myBookings": "Rezervasyonlarım",
     "hotels": "Oteller",
     "packages": "Paketler",
     "soon": "Yakında",
     "language": "Dil"
   },
   "footer": {
-    "notice": "Gerçek bir veri sağlayıcı bağlanana kadar gösterilen demo fiyatlar."
+    "notice": "Gerçek bir veri sağlayıcı bağlanana kadar gösterilen demo fiyatlar.",
+    "help": "Yardım"
   },
   "home": {
     "title": "Ucuz uçuşlar bulun ve",
@@ -50,6 +52,7 @@
   "results": {
     "fallback": "Bu rota için henüz canlı fiyatlarımız yok. Yukarıdan aramanızı düzenleyebilir veya fiyatları iş ortağımızda görebilirsiniz:",
     "fallbackCta": "Fiyatları iş ortağımızda gör",
+    "partnerNote": "Biletiniz ve onay e-postanız iş ortağımız (Aviasales) tarafından düzenlenir. Görmüyorsanız spam klasörünüzü kontrol edin.",
     "selectPrompt": "Uçuşları görmek için kalkış, varış ve bir tarih girin.",
     "onlyLastMinute": "Yalnızca son dakika",
     "sortValue": "En iyi seçenek",
@@ -137,5 +140,34 @@
     "backToSearch": "Uçuş ara",
     "titleMr": "Bay",
     "titleMs": "Bayan"
+  },
+  "bookings": {
+    "title": "Rezervasyonlarım",
+    "subtitle": "Spacefly'da yapılan bir rezervasyonu e-postanız ve rezervasyon referansınızla görüntüleyin.",
+    "email": "E-posta",
+    "reference": "Rezervasyon referansı",
+    "search": "Rezervasyon ara",
+    "searching": "Aranıyor…",
+    "error": "Rezervasyon getirilemedi.",
+    "resultTitle": "Rezervasyon bulundu",
+    "route": "Güzergah",
+    "departure": "Gidiş",
+    "return": "Dönüş",
+    "passengers": "Yolcular",
+    "amount": "Tutar",
+    "createdAt": "Oluşturulma"
+  },
+  "help": {
+    "title": "Rezervasyonunuzla ilgili yardım",
+    "intro": "Rezervasyonların çoğu iş ortağımızın web sitesinde tamamlanır. İşte bilmeniz gerekenler.",
+    "q1": "Biletim nerede?",
+    "a1": "Biletiniz ve onay e-postanız Spacefly tarafından değil, iş ortağımız (Aviasales) tarafından düzenlenir. Gelen kutunuzu ve spam klasörünüzü kontrol edin.",
+    "q2": "E-postayı henüz almadım, bu normal mi?",
+    "a2": "Evet. Onay 24 saate kadar sürebilir. Bu arada kartınızdaki tahsilat, satın alma kanıtınızdır.",
+    "q3": "Rezervasyonum neden “Rezervasyonlarım” bölümünde görünmüyor?",
+    "a3": "“Rezervasyonlarım” yalnızca Spacefly içinde yapılan rezervasyonları gösterir. İş ortağının web sitesinde tamamladığınız rezervasyonlar burada görünmez.",
+    "q4": "24 saat sonra hâlâ hiçbir şey alamıyorum, ne yapmalıyım?",
+    "a4": "Kart tahsilatınızın ekran görüntüsü, güzergah, tarihler ve yolcu bilgileriyle birlikte iş ortağının desteğiyle iletişime geçin. Bilet düzenlenmezse, iş ortağı veya bankanız tahsilatı iade eder.",
+    "backHome": "Ana sayfaya dön"
   }
 }

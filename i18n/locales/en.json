@@ -6,6 +6,7 @@
   "nav": {
     "flights": "Flights",
     "agent": "Agent",
+    "myBookings": "My bookings",
     "hotels": "Hotels",
     "packages": "Packages",
     "soon": "Coming soon",
@@ -13,6 +14,7 @@
   },
   "footer": {
     "notice": "Real-time prices subject to airline availability.",
+    "help": "Help",
     "contact": "Contact",
     "terms": "Terms & Conditions",
     "privacy": "Privacy"
@@ -53,6 +55,7 @@
   "results": {
     "fallback": "We don't have live prices for this route yet. You can adjust your search above or see prices on our partner:",
     "fallbackCta": "See prices on our partner",
+    "partnerNote": "Your ticket and confirmation email are issued by our partner (Aviasales). If you don't see it, check your spam folder.",
     "selectPrompt": "Enter an origin, a destination and a date to see flights.",
     "onlyLastMinute": "Last minute only",
     "sortValue": "Best choice",
@@ -140,5 +143,34 @@
     "backToSearch": "Search flights",
     "titleMr": "Mr.",
     "titleMs": "Ms."
+  },
+  "bookings": {
+    "title": "My bookings",
+    "subtitle": "Look up a booking made on Spacefly with your email and booking reference.",
+    "email": "Email",
+    "reference": "Booking reference",
+    "search": "Find booking",
+    "searching": "Searching…",
+    "error": "The booking could not be retrieved.",
+    "resultTitle": "Booking found",
+    "route": "Route",
+    "departure": "Departure",
+    "return": "Return",
+    "passengers": "Passengers",
+    "amount": "Amount",
+    "createdAt": "Created on"
+  },
+  "help": {
+    "title": "Help with your booking",
+    "intro": "Most bookings are completed on our partner's website. Here are the essentials.",
+    "q1": "Where is my ticket?",
+    "a1": "Your ticket and confirmation email are issued by our partner (Aviasales), not Spacefly. Check your inbox and also your spam folder.",
+    "q2": "I haven't received the email yet, is that normal?",
+    "a2": "Yes. Confirmation can take up to 24 hours. In the meantime, the charge on your card is your proof of purchase.",
+    "q3": "Why doesn't my booking appear in \u201cMy bookings\u201d?",
+    "a3": "\u201cMy bookings\u201d only shows bookings made inside Spacefly. Bookings completed on the partner's website do not appear here.",
+    "q4": "I still have nothing after 24 hours, what should I do?",
+    "a4": "Contact the partner's support with a screenshot of your card charge, the route, the dates and the passenger details. If the ticket is not issued, the partner or your bank will reverse the charge.",
+    "backHome": "Back to home"
   }
 }

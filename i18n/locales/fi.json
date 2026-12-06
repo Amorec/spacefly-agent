@@ -6,13 +6,15 @@
   "nav": {
     "flights": "Lennot",
     "agent": "Agentti",
+    "myBookings": "Omat varaukset",
     "hotels": "Hotellit",
     "packages": "Paketit",
     "soon": "Tulossa pian",
     "language": "Kieli"
   },
   "footer": {
-    "notice": "Demohinnat, kunnes todellinen tietolähde on yhdistetty."
+    "notice": "Demohinnat, kunnes todellinen tietolähde on yhdistetty.",
+    "help": "Ohje"
   },
   "home": {
     "title": "Löydä edulliset lennot ja",
@@ -50,6 +52,7 @@
   "results": {
     "fallback": "Meillä ei ole vielä reaaliaikaisia hintoja tälle reitille. Voit muokata hakua yllä tai katsoa hinnat kumppanimme kautta:",
     "fallbackCta": "Katso hinnat kumppanimme kautta",
+    "partnerNote": "Lippusi ja vahvistussähköposti ovat kumppanimme (Aviasales) myöntämiä. Jos et näe niitä, tarkista roskapostikansio.",
     "selectPrompt": "Syötä lähtö, määränpää ja päivämäärä nähdäksesi lennot.",
     "onlyLastMinute": "Vain last minute",
     "sortValue": "Paras valinta",
@@ -137,5 +140,34 @@
     "backToSearch": "Etsi lentoja",
     "titleMr": "Herra",
     "titleMs": "Rouva"
+  },
+  "bookings": {
+    "title": "Omat varaukset",
+    "subtitle": "Hae Spaceflyssa tehty varaus sähköpostillasi ja varausviitteellä.",
+    "email": "Sähköposti",
+    "reference": "Varausviite",
+    "search": "Etsi varaus",
+    "searching": "Etsitään…",
+    "error": "Varausta ei voitu hakea.",
+    "resultTitle": "Varaus löytyi",
+    "route": "Reitti",
+    "departure": "Meno",
+    "return": "Paluu",
+    "passengers": "Matkustajat",
+    "amount": "Summa",
+    "createdAt": "Luotu"
+  },
+  "help": {
+    "title": "Apua varaukseesi",
+    "intro": "Useimmat varaukset viimeistellään kumppanimme verkkosivustolla. Tässä olennaiset tiedot.",
+    "q1": "Missä lippuni on?",
+    "a1": "Lippusi ja vahvistussähköposti ovat kumppanimme (Aviasales) myöntämiä, eivät Spaceflyn. Tarkista postilaatikkosi ja myös roskapostikansio.",
+    "q2": "En ole vielä saanut sähköpostia, onko se normaalia?",
+    "a2": "Kyllä. Vahvistus voi kestää jopa 24 tuntia. Sillä välin korttisi veloitus on ostotodistuksesi.",
+    "q3": "Miksi varaukseni ei näy kohdassa “Omat varaukset”?",
+    "a3": "“Omat varaukset” näyttää vain Spaceflyssa tehdyt varaukset. Kumppanin verkkosivustolla viimeistelemäsi varaukset eivät näy tässä.",
+    "q4": "En saa vieläkään mitään 24 tunnin jälkeen, mitä minun pitäisi tehdä?",
+    "a4": "Ota yhteyttä kumppanin tukeen ja toimita kuvakaappaus korttiveloituksesta, reitti, päivämäärät ja matkustajatiedot. Jos lippua ei myönnetä, kumppani tai pankkisi peruuttaa veloituksen.",
+    "backHome": "Takaisin etusivulle"
   }
 }

@@ -98,6 +98,10 @@ export default defineNuxtConfig({
     duffelToken: process.env.DUFFEL_TOKEN || '',
     // ID de afiliado de Travelpayouts (respaldo Aviasales cuando FLIGHT_PROVIDER=affiliate).
     travelpayoutsMarker: process.env.TRAVELPAYOUTS_MARKER || '',
+    // Claudia 2025-12-07: correo de confirmación de reserva (Resend). Vacío = desactivado.
+    resendApiKey: process.env.RESEND_API_KEY || '',
+    emailFrom: process.env.EMAIL_FROM || '',
+    emailFromName: process.env.EMAIL_FROM_NAME || '',
     // Dominio público (URLs canónicas, enlaces absolutos). Override: NUXT_PUBLIC_SITE_URL.
     public: {
       siteUrl

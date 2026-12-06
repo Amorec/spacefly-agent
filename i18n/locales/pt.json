@@ -6,13 +6,15 @@
   "nav": {
     "flights": "Voos",
     "agent": "Agente",
+    "myBookings": "As minhas reservas",
     "hotels": "Hotéis",
     "packages": "Pacotes",
     "soon": "Brevemente",
     "language": "Idioma"
   },
   "footer": {
-    "notice": "Preços de demonstração enquanto não estiver ligado um fornecedor de dados real."
+    "notice": "Preços de demonstração enquanto não estiver ligado um fornecedor de dados real.",
+    "help": "Ajuda"
   },
   "home": {
     "title": "Encontre voos baratos e",
@@ -50,6 +52,7 @@
   "results": {
     "fallback": "Ainda não temos preços em direto para esta rota. Pode ajustar a sua pesquisa acima ou ver os preços no nosso parceiro:",
     "fallbackCta": "Ver preços no nosso parceiro",
+    "partnerNote": "O bilhete e o e-mail de confirmação são emitidos pelo nosso parceiro (Aviasales). Se não o vir, verifique a pasta de spam.",
     "selectPrompt": "Introduza uma origem, um destino e uma data para ver voos.",
     "onlyLastMinute": "Só de última hora",
     "sortValue": "Melhor escolha",
@@ -137,5 +140,34 @@
     "backToSearch": "Procurar voos",
     "titleMr": "Sr.",
     "titleMs": "Sra."
+  },
+  "bookings": {
+    "title": "As minhas reservas",
+    "subtitle": "Consulte uma reserva feita na Spacefly com o seu e-mail e a referência da reserva.",
+    "email": "E-mail",
+    "reference": "Referência da reserva",
+    "search": "Procurar reserva",
+    "searching": "A procurar…",
+    "error": "Não foi possível consultar a reserva.",
+    "resultTitle": "Reserva encontrada",
+    "route": "Rota",
+    "departure": "Ida",
+    "return": "Volta",
+    "passengers": "Passageiros",
+    "amount": "Montante",
+    "createdAt": "Criada a"
+  },
+  "help": {
+    "title": "Ajuda com a sua reserva",
+    "intro": "A maioria das reservas é concluída no site do nosso parceiro. Aqui está o essencial.",
+    "q1": "Onde está o meu bilhete?",
+    "a1": "O bilhete e o e-mail de confirmação são emitidos pelo nosso parceiro (Aviasales), não pela Spacefly. Verifique a sua caixa de entrada e também a pasta de spam.",
+    "q2": "Ainda não recebi o e-mail, é normal?",
+    "a2": "Sim. A confirmação pode demorar até 24 horas. Entretanto, o débito no seu cartão é o seu comprovativo de compra.",
+    "q3": "Porque é que a minha reserva não aparece em «As minhas reservas»?",
+    "a3": "«As minhas reservas» só mostra as reservas feitas dentro da Spacefly. As que conclui no site do parceiro não aparecem aqui.",
+    "q4": "Não recebo nada depois de 24 horas, o que faço?",
+    "a4": "Contacte o suporte do parceiro com a captura do débito do seu cartão, a rota, as datas e os dados dos passageiros. Se o bilhete não for emitido, o parceiro ou o seu banco reverte o débito.",
+    "backHome": "Voltar ao início"
   }
 }

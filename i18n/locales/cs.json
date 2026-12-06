@@ -6,13 +6,15 @@
   "nav": {
     "flights": "Letenky",
     "agent": "Agent",
+    "myBookings": "Moje rezervace",
     "hotels": "Hotely",
     "packages": "Balíčky",
     "soon": "Již brzy",
     "language": "Jazyk"
   },
   "footer": {
-    "notice": "Demo ceny, dokud není připojen skutečný poskytovatel dat."
+    "notice": "Demo ceny, dokud není připojen skutečný poskytovatel dat.",
+    "help": "Nápověda"
   },
   "home": {
     "title": "Najděte levné letenky a",
@@ -50,6 +52,7 @@
   "results": {
     "fallback": "Pro tuto trasu zatím nemáme živé ceny. Můžete upravit vyhledávání výše nebo se podívat na ceny u našeho partnera:",
     "fallbackCta": "Zobrazit ceny u našeho partnera",
+    "partnerNote": "Jízdenku a potvrzovací e-mail vydává náš partner (Aviasales). Pokud je nevidíte, zkontrolujte složku se spamem.",
     "selectPrompt": "Zadejte odlet, cíl a datum pro zobrazení letů.",
     "onlyLastMinute": "Pouze last minute",
     "sortValue": "Nejlepší volba",
@@ -137,5 +140,34 @@
     "backToSearch": "Hledat lety",
     "titleMr": "Pan",
     "titleMs": "Paní"
+  },
+  "bookings": {
+    "title": "Moje rezervace",
+    "subtitle": "Vyhledejte rezervaci provedenou na Spacefly pomocí e-mailu a reference rezervace.",
+    "email": "E-mail",
+    "reference": "Reference rezervace",
+    "search": "Hledat rezervaci",
+    "searching": "Hledání…",
+    "error": "Rezervaci se nepodařilo vyhledat.",
+    "resultTitle": "Rezervace nalezena",
+    "route": "Trasa",
+    "departure": "Odlet",
+    "return": "Návrat",
+    "passengers": "Cestující",
+    "amount": "Částka",
+    "createdAt": "Vytvořeno"
+  },
+  "help": {
+    "title": "Nápověda k rezervaci",
+    "intro": "Většina rezervací se dokončuje na webu našeho partnera. Zde je to nejdůležitější.",
+    "q1": "Kde je moje letenka?",
+    "a1": "Vaši letenku a potvrzovací e-mail vydává náš partner (Aviasales), nikoli Spacefly. Zkontrolujte svou doručenou poštu a také složku se spamem.",
+    "q2": "E-mail jsem ještě nedostal(a), je to normální?",
+    "a2": "Ano. Potvrzení může trvat až 24 hodin. Mezitím je zatížení vaší karty dokladem o nákupu.",
+    "q3": "Proč se moje rezervace nezobrazuje v „Moje rezervace“?",
+    "a3": "„Moje rezervace“ zobrazují pouze rezervace provedené v rámci Spacefly. Rezervace dokončené na webu partnera se zde nezobrazují.",
+    "q4": "Po 24 hodinách stále nic nedostávám, co mám dělat?",
+    "a4": "Kontaktujte podporu partnera a pošlete snímek obrazovky zatížení karty, trasu, data a údaje o cestujících. Pokud letenka není vydána, partner nebo vaše banka zatížení stornuje.",
+    "backHome": "Zpět na úvod"
   }
 }

@@ -186,6 +186,7 @@ function goToResults(params: FlightSearchParams) {
           >
             {{ $t('results.fallbackCta') }}
           </a>
+          <p class="mt-2 text-xs text-slate-500">{{ $t('results.partnerNote') }}</p>
         </div>
 
         <!-- Ofertas del radar instantáneo (get_hot_deals) -->

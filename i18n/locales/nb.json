@@ -6,13 +6,15 @@
   "nav": {
     "flights": "Fly",
     "agent": "Agent",
+    "myBookings": "Mine bestillinger",
     "hotels": "Hoteller",
     "packages": "Pakker",
     "soon": "Kommer snart",
     "language": "Språk"
   },
   "footer": {
-    "notice": "Demopriser så lenge ingen ekte dataleverandør er tilkoblet."
+    "notice": "Demopriser så lenge ingen ekte dataleverandør er tilkoblet.",
+    "help": "Hjelp"
   },
   "home": {
     "title": "Finn billige fly og",
@@ -50,6 +52,7 @@
   "results": {
     "fallback": "Vi har ikke live-priser for denne ruten ennå. Du kan justere søket ditt ovenfor eller se prisene hos partneren vår:",
     "fallbackCta": "Se priser hos partneren vår",
+    "partnerNote": "Billetten og bekreftelses-e-posten utstedes av partneren vår (Aviasales). Hvis du ikke ser den, sjekk spam-mappen.",
     "selectPrompt": "Oppgi avreise, ankomst og en dato for å se fly.",
     "onlyLastMinute": "Kun last minute",
     "sortValue": "Beste valg",
@@ -137,5 +140,34 @@
     "backToSearch": "Søk fly",
     "titleMr": "Herr",
     "titleMs": "Fru"
+  },
+  "bookings": {
+    "title": "Mine bestillinger",
+    "subtitle": "Slå opp en bestilling gjort på Spacefly med e-posten din og bestillingsreferansen.",
+    "email": "E-post",
+    "reference": "Bestillingsreferanse",
+    "search": "Søk bestilling",
+    "searching": "Søker…",
+    "error": "Bestillingen kunne ikke hentes.",
+    "resultTitle": "Bestilling funnet",
+    "route": "Rute",
+    "departure": "Utreise",
+    "return": "Retur",
+    "passengers": "Passasjerer",
+    "amount": "Beløp",
+    "createdAt": "Opprettet den"
+  },
+  "help": {
+    "title": "Hjelp med bestillingen din",
+    "intro": "De fleste bestillinger fullføres på nettsiden til partneren vår. Her er det viktigste.",
+    "q1": "Hvor er billetten min?",
+    "a1": "Billetten og bekreftelses-e-posten utstedes av partneren vår (Aviasales), ikke av Spacefly. Sjekk innboksen din og også spam-mappen.",
+    "q2": "Jeg har ikke mottatt e-posten ennå, er det normalt?",
+    "a2": "Ja. Bekreftelsen kan ta opptil 24 timer. I mellomtiden er belastningen på kortet ditt kvitteringen din.",
+    "q3": "Hvorfor vises ikke bestillingen min under «Mine bestillinger»?",
+    "a3": "«Mine bestillinger» viser bare bestillinger gjort i Spacefly. Bestillinger du fullfører på nettsiden til partneren, vises ikke her.",
+    "q4": "Jeg har fortsatt ingenting etter 24 timer, hva skal jeg gjøre?",
+    "a4": "Kontakt kundestøtten til partneren med et skjermbilde av kortbelastningen, ruten, datoene og passasjeropplysningene. Hvis billetten ikke utstedes, reverserer partneren eller banken din belastningen.",
+    "backHome": "Tilbake til forsiden"
   }
 }

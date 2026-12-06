@@ -6,6 +6,7 @@
   "nav": {
     "flights": "Vuelos",
     "agent": "Agente",
+    "myBookings": "Mis reservas",
     "hotels": "Hoteles",
     "packages": "Paquetes",
     "soon": "Próximamente",
@@ -13,6 +14,7 @@
   },
   "footer": {
     "notice": "Precios en tiempo real según disponibilidad de las aerolíneas.",
+    "help": "Ayuda",
     "contact": "Contacto",
     "terms": "Términos y condiciones",
     "privacy": "Privacidad"
@@ -53,6 +55,7 @@
   "results": {
     "fallback": "Aún no tenemos precios en directo para esta ruta. Puedes ajustar tu búsqueda aquí arriba o ver los precios en nuestro socio:",
     "fallbackCta": "Ver precios en nuestro socio",
+    "partnerNote": "El billete y el correo de confirmación los emite nuestro socio (Aviasales). Si no lo ves, revisa la carpeta de spam.",
     "selectPrompt": "Introduce un origen, un destino y una fecha para ver los vuelos.",
     "onlyLastMinute": "Solo last minute",
     "sortValue": "Mejor opción",
@@ -140,5 +143,34 @@
     "backToSearch": "Buscar vuelos",
     "titleMr": "Sr.",
     "titleMs": "Sra."
+  },
+  "bookings": {
+    "title": "Mis reservas",
+    "subtitle": "Consulta una reserva hecha en Spacefly con tu correo y la referencia de reserva.",
+    "email": "Correo electrónico",
+    "reference": "Referencia de reserva",
+    "search": "Buscar reserva",
+    "searching": "Buscando…",
+    "error": "No se pudo consultar la reserva.",
+    "resultTitle": "Reserva encontrada",
+    "route": "Ruta",
+    "departure": "Ida",
+    "return": "Vuelta",
+    "passengers": "Pasajeros",
+    "amount": "Importe",
+    "createdAt": "Creada el"
+  },
+  "help": {
+    "title": "Ayuda con tu reserva",
+    "intro": "La mayoría de reservas se cierran en la web de nuestro socio. Aquí tienes lo esencial.",
+    "q1": "¿Dónde está mi billete?",
+    "a1": "El billete y el correo de confirmación los emite nuestro socio (Aviasales), no Spacefly. Revisa tu correo y también la carpeta de spam.",
+    "q2": "Todavía no recibo el email, ¿es normal?",
+    "a2": "Sí. La confirmación puede tardar hasta 24 horas. Mientras tanto, el cargo en tu tarjeta es tu justificante de compra.",
+    "q3": "¿Por qué mi reserva no aparece en «Mis reservas»?",
+    "a3": "«Mis reservas» solo muestra las reservas hechas dentro de Spacefly. Las que cierras en la web del socio no aparecen aquí.",
+    "q4": "No me llega nada después de 24 horas, ¿qué hago?",
+    "a4": "Contacta al soporte del socio con la captura del cargo de tu tarjeta, la ruta, las fechas y los datos de los pasajeros. Si el billete no se emite, el cargo lo revierte el socio o tu banco.",
+    "backHome": "Volver al inicio"
   }
 }

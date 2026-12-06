@@ -6,13 +6,15 @@
   "nav": {
     "flights": "Vols",
     "agent": "Agent",
+    "myBookings": "Mes réservations",
     "hotels": "Hôtels",
     "packages": "Forfaits",
     "soon": "Bientôt disponible",
     "language": "Langue"
   },
   "footer": {
-    "notice": "Prix de démonstration tant qu'aucun fournisseur de données réel n'est connecté."
+    "notice": "Prix de démonstration tant qu'aucun fournisseur de données réel n'est connecté.",
+    "help": "Aide"
   },
   "home": {
     "title": "Trouvez des vols pas chers et",
@@ -50,6 +52,7 @@
   "results": {
     "fallback": "Nous n'avons pas encore de prix en direct pour cet itinéraire. Vous pouvez ajuster votre recherche ci-dessus ou voir les prix chez notre partenaire :",
     "fallbackCta": "Voir les prix chez notre partenaire",
+    "partnerNote": "Votre billet et l'e-mail de confirmation sont émis par notre partenaire (Aviasales). Si vous ne le voyez pas, vérifiez votre dossier de spam.",
     "selectPrompt": "Saisissez une origine, une destination et une date pour voir les vols.",
     "onlyLastMinute": "Dernière minute uniquement",
     "sortValue": "Meilleur choix",
@@ -137,5 +140,34 @@
     "backToSearch": "Rechercher des vols",
     "titleMr": "M.",
     "titleMs": "Mme"
+  },
+  "bookings": {
+    "title": "Mes réservations",
+    "subtitle": "Consultez une réservation effectuée sur Spacefly avec votre e-mail et la référence de réservation.",
+    "email": "E-mail",
+    "reference": "Référence de réservation",
+    "search": "Rechercher une réservation",
+    "searching": "Recherche…",
+    "error": "La réservation n'a pas pu être consultée.",
+    "resultTitle": "Réservation trouvée",
+    "route": "Itinéraire",
+    "departure": "Aller",
+    "return": "Retour",
+    "passengers": "Passagers",
+    "amount": "Montant",
+    "createdAt": "Créée le"
+  },
+  "help": {
+    "title": "Aide pour votre réservation",
+    "intro": "La plupart des réservations sont finalisées sur le site de notre partenaire. Voici l'essentiel.",
+    "q1": "Où est mon billet ?",
+    "a1": "Votre billet et l'e-mail de confirmation sont émis par notre partenaire (Aviasales), et non par Spacefly. Vérifiez votre boîte de réception ainsi que votre dossier de spam.",
+    "q2": "Je n'ai pas encore reçu l'e-mail, est-ce normal ?",
+    "a2": "Oui. La confirmation peut prendre jusqu'à 24 heures. En attendant, le débit sur votre carte est votre preuve d'achat.",
+    "q3": "Pourquoi ma réservation n'apparaît-elle pas dans « Mes réservations » ?",
+    "a3": "« Mes réservations » n'affiche que les réservations effectuées dans Spacefly. Celles finalisées sur le site du partenaire n'apparaissent pas ici.",
+    "q4": "Je n'ai toujours rien après 24 heures, que dois-je faire ?",
+    "a4": "Contactez le support du partenaire avec une capture d'écran du débit de votre carte, l'itinéraire, les dates et les informations des passagers. Si le billet n'est pas émis, le partenaire ou votre banque annulera le débit.",
+    "backHome": "Retour à l'accueil"
   }
 }
