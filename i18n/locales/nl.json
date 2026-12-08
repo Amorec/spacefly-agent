@@ -26,7 +26,17 @@
     "noDeals": "Momenteel zijn er geen aanbiedingen beschikbaar.",
     "withStop": "Met tussenstop",
     "direct": "Direct",
-    "view": "Bekijken"
+    "view": "Bekijken",
+    "benefitsTitle": "Waarom Spacefly?",
+    "benefit1Title": "Vergelijk in seconden",
+    "benefit1Text": "We zoeken in honderden vluchten en tonen je eerst de goedkoopste.",
+    "benefit2Title": "Een agent die je begrijpt",
+    "benefit2Text": "Vertel hem over je reis in je eigen woorden en hij vindt de beste opties.",
+    "benefit3Title": "Gratis voor jou",
+    "benefit3Text": "Zoeken en vergelijken kost je niets. Je betaalt de prijs van de luchtvaartmaatschappij.",
+    "agentCtaTitle": "Laat je het liever door een agent zoeken?",
+    "agentCtaText": "Vertel waar en wanneer je naartoe wilt, en onze AI-agent bereidt de beste opties voor je voor.",
+    "agentCtaButton": "Praat met de agent"
   },
   "form": {
     "origin": "Van",

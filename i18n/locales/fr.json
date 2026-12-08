@@ -26,7 +26,17 @@
     "noDeals": "Aucune offre disponible pour le moment.",
     "withStop": "Avec escale",
     "direct": "Direct",
-    "view": "Voir"
+    "view": "Voir",
+    "benefitsTitle": "Pourquoi Spacefly ?",
+    "benefit1Title": "Comparez en quelques secondes",
+    "benefit1Text": "Nous cherchons parmi des centaines de vols et vous montrons d'abord les moins chers.",
+    "benefit2Title": "Un agent qui vous comprend",
+    "benefit2Text": "Racontez-lui votre voyage avec vos propres mots et il trouve les meilleures options.",
+    "benefit3Title": "Gratuit pour vous",
+    "benefit3Text": "Chercher et comparer ne vous coûte rien. Vous payez le prix de la compagnie aérienne.",
+    "agentCtaTitle": "Vous préférez qu'un agent le trouve pour vous ?",
+    "agentCtaText": "Dites-lui où vous voulez aller et quand, et notre agent IA vous prépare les meilleures options.",
+    "agentCtaButton": "Parler à l'agent"
   },
   "form": {
     "origin": "De",

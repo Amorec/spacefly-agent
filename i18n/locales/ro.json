@@ -26,7 +26,17 @@
     "noDeals": "Momentan nu există oferte disponibile.",
     "withStop": "Cu escală",
     "direct": "Direct",
-    "view": "Vezi"
+    "view": "Vezi",
+    "benefitsTitle": "De ce Spacefly?",
+    "benefit1Title": "Compară în câteva secunde",
+    "benefit1Text": "Căutăm printre sute de zboruri și îți arătăm mai întâi pe cele mai ieftine.",
+    "benefit2Title": "Un agent care te înțelege",
+    "benefit2Text": "Povestește-i despre călătoria ta în propriile cuvinte și el găsește cele mai bune opțiuni.",
+    "benefit3Title": "Gratuit pentru tine",
+    "benefit3Text": "Căutarea și compararea nu te costă nimic. Plătești prețul companiei aeriene.",
+    "agentCtaTitle": "Preferi ca un agent să ți-l caute?",
+    "agentCtaText": "Spune-i unde vrei să mergi și când, iar agentul nostru AI îți pregătește cele mai bune opțiuni.",
+    "agentCtaButton": "Vorbește cu agentul"
   },
   "form": {
     "origin": "De la",

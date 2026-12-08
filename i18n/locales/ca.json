@@ -26,7 +26,17 @@
     "noDeals": "Ara mateix no hi ha ofertes disponibles.",
     "withStop": "Amb escala",
     "direct": "Directe",
-    "view": "Veure"
+    "view": "Veure",
+    "benefitsTitle": "Per què Spacefly?",
+    "benefit1Title": "Compara en segons",
+    "benefit1Text": "Busquem entre centenars de vols i et mostrem primer els més barats.",
+    "benefit2Title": "Un agent que t'entén",
+    "benefit2Text": "Explica-li el teu viatge amb les teves paraules i et troba les millors opcions.",
+    "benefit3Title": "Gratis per a tu",
+    "benefit3Text": "Cercar i comparar no et costa res. Pagues el preu de la companyia aèria.",
+    "agentCtaTitle": "Prefereixes que un agent t'ho busqui?",
+    "agentCtaText": "Digues-li on vols anar i quan, i el nostre agent d'IA et prepara les millors opcions.",
+    "agentCtaButton": "Parla amb l'agent"
   },
   "form": {
     "origin": "Des de",

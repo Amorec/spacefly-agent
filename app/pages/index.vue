@@ -27,6 +27,18 @@ const routes = [
 const deals = ref<Deal[]>([])
 const loadingDeals = ref(true)
 
+// Claudia 2025-12-07: razones de confianza de la portada. El icono es el trazo
+// SVG (atributo `d`) para no añadir componentes solo por tres tarjetas.
+const benefits = [
+  { title: 'home.benefit1Title', text: 'home.benefit1Text', icon: 'M13 2L3 14h9l-1 8 10-12h-9l1-8z' },
+  {
+    title: 'home.benefit2Title',
+    text: 'home.benefit2Text',
+    icon: 'M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z'
+  },
+  { title: 'home.benefit3Title', text: 'home.benefit3Text', icon: 'M20 6L9 17l-5-5' }
+]
+
 onMounted(async () => {
   const departureDate = isoDaysFromNow(5)
   const results = await Promise.all(
@@ -91,6 +103,34 @@ function openDeal(deal: Deal) {
       <FlightSearchForm @submit="onSearch" />
     </section>
 
+    <!-- Claudia 2025-12-07: bloque de confianza (por qué elegirnos). -->
+    <section class="mt-14">
+      <h2 class="mb-4 text-xl font-semibold text-slate-100">{{ $t('home.benefitsTitle') }}</h2>
+      <div class="grid grid-cols-1 gap-4 sm:grid-cols-3">
+        <div
+          v-for="benefit in benefits"
+          :key="benefit.title"
+          class="rounded-2xl border border-slate-800 bg-slate-900/60 p-5"
+        >
+          <div class="flex h-9 w-9 items-center justify-center rounded-full bg-sky-500/15 text-sky-300">
+            <svg
+              viewBox="0 0 24 24"
+              class="h-5 w-5"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path :d="benefit.icon" />
+            </svg>
+          </div>
+          <h3 class="mt-4 font-semibold text-slate-100">{{ $t(benefit.title) }}</h3>
+          <p class="mt-1 text-sm text-slate-400">{{ $t(benefit.text) }}</p>
+        </div>
+      </div>
+    </section>
+
     <section class="mt-12">
       <h2 class="mb-4 text-xl font-semibold text-slate-100">{{ $t('home.popularTitle') }}</h2>
 
@@ -123,6 +163,22 @@ function openDeal(deal: Deal) {
             </span>
           </div>
         </button>
+      </div>
+    </section>
+
+    <!-- Claudia 2025-12-07: CTA al agente IA. -->
+    <section class="mt-14 rounded-2xl border border-sky-600/40 bg-sky-500/5 p-6 sm:p-8">
+      <div class="flex flex-col items-start gap-4 sm:flex-row sm:items-center sm:justify-between">
+        <div>
+          <h2 class="text-xl font-semibold text-slate-100">{{ $t('home.agentCtaTitle') }}</h2>
+          <p class="mt-1 max-w-xl text-sm text-slate-400">{{ $t('home.agentCtaText') }}</p>
+        </div>
+        <NuxtLink
+          to="/agente"
+          class="shrink-0 rounded-lg bg-sky-500 px-5 py-2.5 text-sm font-semibold text-slate-950 transition hover:bg-sky-400"
+        >
+          {{ $t('home.agentCtaButton') }}
+        </NuxtLink>
       </div>
     </section>
   </div>

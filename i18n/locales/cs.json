@@ -26,7 +26,17 @@
     "noDeals": "Momentálně nejsou k dispozici žádné nabídky.",
     "withStop": "S přestupem",
     "direct": "Přímý",
-    "view": "Zobrazit"
+    "view": "Zobrazit",
+    "benefitsTitle": "Proč Spacefly?",
+    "benefit1Title": "Porovnávejte v sekundách",
+    "benefit1Text": "Prohledáváme stovky letů a jako první vám ukážeme ty nejlevnější.",
+    "benefit2Title": "Agent, který vám rozumí",
+    "benefit2Text": "Řekněte mu o své cestě vlastními slovy a on najde nejlepší možnosti.",
+    "benefit3Title": "Zdarma pro vás",
+    "benefit3Text": "Hledání a porovnávání vás nic nestojí. Platíte cenu letecké společnosti.",
+    "agentCtaTitle": "Chcete raději, aby vám to našel agent?",
+    "agentCtaText": "Řekněte mu, kam a kdy chcete letět, a náš AI agent vám připraví nejlepší možnosti.",
+    "agentCtaButton": "Mluvit s agentem"
   },
   "form": {
     "origin": "Odkud",

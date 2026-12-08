@@ -26,7 +26,17 @@
     "noDeals": "Inga erbjudanden tillgängliga just nu.",
     "withStop": "Med mellanlandning",
     "direct": "Direkt",
-    "view": "Visa"
+    "view": "Visa",
+    "benefitsTitle": "Varför Spacefly?",
+    "benefit1Title": "Jämför på några sekunder",
+    "benefit1Text": "Vi söker bland hundratals flyg och visar de billigaste först.",
+    "benefit2Title": "En agent som förstår dig",
+    "benefit2Text": "Berätta om din resa med egna ord och den hittar de bästa alternativen.",
+    "benefit3Title": "Gratis för dig",
+    "benefit3Text": "Att söka och jämföra kostar dig inget. Du betalar flygbolagets pris.",
+    "agentCtaTitle": "Vill du hellre att en agent hittar det åt dig?",
+    "agentCtaText": "Säg var och när du vill resa, så tar vår AI-agent fram de bästa alternativen.",
+    "agentCtaButton": "Prata med agenten"
   },
   "form": {
     "origin": "Från",

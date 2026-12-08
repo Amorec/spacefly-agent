@@ -26,7 +26,17 @@
     "noDeals": "Şu anda mevcut teklif yok.",
     "withStop": "Aktarmalı",
     "direct": "Direkt",
-    "view": "Görüntüle"
+    "view": "Görüntüle",
+    "benefitsTitle": "Neden Spacefly?",
+    "benefit1Title": "Saniyeler içinde karşılaştırın",
+    "benefit1Text": "Yüzlerce uçuş arasında arama yapıp önce en ucuzlarını gösteririz.",
+    "benefit2Title": "Sizi anlayan bir acenta",
+    "benefit2Text": "Seyahatinizi kendi kelimelerinizle anlatın, en iyi seçenekleri bulsun.",
+    "benefit3Title": "Sizin için ücretsiz",
+    "benefit3Text": "Arama ve karşılaştırma size hiçbir şeye mal olmaz. Havayolunun fiyatını ödersiniz.",
+    "agentCtaTitle": "Sizin için bir acentanın aramasını tercih eder misiniz?",
+    "agentCtaText": "Nereye ve ne zaman gitmek istediğinizi söyleyin, yapay zekâ acentamız sizin için en iyi seçenekleri hazırlasın.",
+    "agentCtaButton": "Acentayla konuşun"
   },
   "form": {
     "origin": "Nereden",

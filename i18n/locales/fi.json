@@ -26,7 +26,17 @@
     "noDeals": "Tarjouksia ei ole juuri nyt saatavilla.",
     "withStop": "Välilaskulla",
     "direct": "Suora",
-    "view": "Näytä"
+    "view": "Näytä",
+    "benefitsTitle": "Miksi Spacefly?",
+    "benefit1Title": "Vertaa sekunneissa",
+    "benefit1Text": "Etsimme satojen lentojen joukosta ja näytämme sinulle ensin edullisimmat.",
+    "benefit2Title": "Agentti, joka ymmärtää sinua",
+    "benefit2Text": "Kerro matkastasi omin sanoin, niin se löytää parhaat vaihtoehdot.",
+    "benefit3Title": "Ilmaista sinulle",
+    "benefit3Text": "Etsiminen ja vertailu ei maksa sinulle mitään. Maksat lentoyhtiön hinnan.",
+    "agentCtaTitle": "Haluaisitko, että agentti etsii sen puolestasi?",
+    "agentCtaText": "Kerro minne ja milloin haluat matkustaa, niin tekoälyagenttimme valmistelee sinulle parhaat vaihtoehdot.",
+    "agentCtaButton": "Keskustele agentin kanssa"
   },
   "form": {
     "origin": "Mistä",

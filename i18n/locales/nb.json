@@ -26,7 +26,17 @@
     "noDeals": "Ingen tilbud tilgjengelig akkurat nå.",
     "withStop": "Med mellomlanding",
     "direct": "Direkte",
-    "view": "Se"
+    "view": "Se",
+    "benefitsTitle": "Hvorfor Spacefly?",
+    "benefit1Title": "Sammenlign på sekunder",
+    "benefit1Text": "Vi søker blant hundrevis av fly og viser deg de billigste først.",
+    "benefit2Title": "En agent som forstår deg",
+    "benefit2Text": "Fortell den om reisen din med dine egne ord, og den finner de beste alternativene.",
+    "benefit3Title": "Gratis for deg",
+    "benefit3Text": "Å søke og sammenligne koster deg ingenting. Du betaler flyselskapets pris.",
+    "agentCtaTitle": "Vil du heller at en agent finner det for deg?",
+    "agentCtaText": "Si hvor og når du vil reise, og vår AI-agent finner de beste alternativene for deg.",
+    "agentCtaButton": "Snakk med agenten"
   },
   "form": {
     "origin": "Fra",
