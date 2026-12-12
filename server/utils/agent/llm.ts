@@ -192,12 +192,16 @@ export function createLlmEngine(config: LlmConfig): AgentEngine {
         if (!slots.departureDate) missing.push('departureDate')
       }
 
+      // El radar solo aplica cuando NO hay ruta completa. Si el usuario ya dio
+      // origen y destino, queremos pedirle la fecha, no enseñar ofertas sueltas.
+      const routeIncomplete = missing.includes('origin') || missing.includes('destination')
+
       let tool: AgentToolName = 'search_flexible_last_minute'
       if (offerId && isDuffelEnabled()) {
         tool = 'prepare_duffel_payment'
       } else if (isStay) {
         tool = 'search_stays'
-      } else if (parsed.tool === 'get_hot_deals' || (missing.length > 0 && wantsHotDeals(ctx.message))) {
+      } else if (routeIncomplete && (parsed.tool === 'get_hot_deals' || wantsHotDeals(ctx.message))) {
         tool = 'get_hot_deals'
       }
 

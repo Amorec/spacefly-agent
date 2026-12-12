@@ -402,7 +402,9 @@ export const rulesEngine: AgentEngine = {
     if (!slots.departureDate) missing.push('departureDate')
 
     // Radar: piden ofertas sin dar una ruta completa ("¿qué hay barato para salir ya?").
-    if (missing.length > 0 && wantsHotDeals(ctx.message)) {
+    // Si ya dieron origen y destino, no vamos al radar: falta la fecha y se la pedimos.
+    const routeIncomplete = missing.includes('origin') || missing.includes('destination')
+    if (routeIncomplete && wantsHotDeals(ctx.message)) {
       return {
         reply: '',
         slots,

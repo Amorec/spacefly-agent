@@ -62,7 +62,7 @@
   "results": {
     "fallback": "Non abbiamo ancora prezzi in tempo reale per questa rotta. Puoi modificare la ricerca qui sopra o vedere i prezzi sul nostro partner:",
     "fallbackCta": "Vedi i prezzi sul nostro partner",
-    "partnerNote": "Il biglietto e l'e-mail di conferma sono emessi dal nostro partner (Aviasales). Se non li vedi, controlla la cartella spam.",
+    "partnerNote": "Da qui in poi la prenotazione è gestita dal nostro partner (Aviasales): il biglietto, l'addebito, le modifiche e l'assistenza clienti sono suoi. Spacefly ti mostra solo le opzioni e ti collega.",
     "selectPrompt": "Inserisci una partenza, una destinazione e una data per vedere i voli.",
     "onlyLastMinute": "Solo last minute",
     "sortValue": "Scelta migliore",

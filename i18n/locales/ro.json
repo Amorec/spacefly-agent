@@ -62,7 +62,7 @@
   "results": {
     "fallback": "Momentan nu avem prețuri în timp real pentru această rută. Poți ajusta căutarea de mai sus sau vezi prețurile la partenerul nostru:",
     "fallbackCta": "Vezi prețurile la partenerul nostru",
-    "partnerNote": "Biletul și e-mailul de confirmare sunt emise de partenerul nostru (Aviasales). Dacă nu îl vezi, verifică folderul de spam.",
+    "partnerNote": "De acum înainte rezervarea este gestionată de partenerul nostru (Aviasales): biletul, plata, modificările și asistența clienților sunt ale acestuia. Spacefly doar îți arată opțiunile și te conectează.",
     "selectPrompt": "Introdu o plecare, o destinație și o dată pentru a vedea zboruri.",
     "onlyLastMinute": "Doar last minute",
     "sortValue": "Cea mai bună alegere",

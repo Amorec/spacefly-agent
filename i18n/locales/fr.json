@@ -62,7 +62,7 @@
   "results": {
     "fallback": "Nous n'avons pas encore de prix en direct pour cet itinéraire. Vous pouvez ajuster votre recherche ci-dessus ou voir les prix chez notre partenaire :",
     "fallbackCta": "Voir les prix chez notre partenaire",
-    "partnerNote": "Votre billet et l'e-mail de confirmation sont émis par notre partenaire (Aviasales). Si vous ne le voyez pas, vérifiez votre dossier de spam.",
+    "partnerNote": "À partir d'ici, la réservation est gérée par notre partenaire (Aviasales) : le billet, le paiement, les modifications et le service client sont de son ressort. Spacefly vous montre seulement les options et vous met en relation.",
     "selectPrompt": "Saisissez une origine, une destination et une date pour voir les vols.",
     "onlyLastMinute": "Dernière minute uniquement",
     "sortValue": "Meilleur choix",

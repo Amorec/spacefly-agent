@@ -62,7 +62,7 @@
   "results": {
     "fallback": "Vi har endnu ikke live-priser for denne rute. Du kan justere din søgning ovenfor eller se priserne hos vores partner:",
     "fallbackCta": "Se priser hos vores partner",
-    "partnerNote": "Din billet og bekræftelsesmail udstedes af vores partner (Aviasales). Hvis du ikke ser den, så tjek din spam-mappe.",
+    "partnerNote": "Fra dette punkt håndteres bookingen af vores partner (Aviasales): billetten, betalingen, ændringer og kundesupport er deres. Spacefly viser dig kun muligheder og forbinder dig.",
     "selectPrompt": "Angiv en afrejse, en ankomst og en dato for at se fly.",
     "onlyLastMinute": "Kun last minute",
     "sortValue": "Bedste valg",

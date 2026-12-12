@@ -62,7 +62,7 @@
   "results": {
     "fallback": "Pro tuto trasu zatím nemáme živé ceny. Můžete upravit vyhledávání výše nebo se podívat na ceny u našeho partnera:",
     "fallbackCta": "Zobrazit ceny u našeho partnera",
-    "partnerNote": "Jízdenku a potvrzovací e-mail vydává náš partner (Aviasales). Pokud je nevidíte, zkontrolujte složku se spamem.",
+    "partnerNote": "Od této chvíle rezervaci zajišťuje náš partner (Aviasales): letenka, platba, změny i zákaznická podpora závisí na něm. Spacefly vám pouze zobrazí možnosti a propojí vás.",
     "selectPrompt": "Zadejte odlet, cíl a datum pro zobrazení letů.",
     "onlyLastMinute": "Pouze last minute",
     "sortValue": "Nejlepší volba",

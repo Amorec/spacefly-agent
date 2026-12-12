@@ -62,7 +62,7 @@
   "results": {
     "fallback": "Encara no tenim preus en directe per a aquesta ruta. Pots ajustar la cerca aquí dalt o veure els preus al nostre soci:",
     "fallbackCta": "Veure preus al nostre soci",
-    "partnerNote": "El bitllet i el correu de confirmació els emet el nostre soci (Aviasales). Si no el veus, revisa la carpeta de correu brossa.",
+    "partnerNote": "A partir d'aquí la reserva la gestiona el nostre soci (Aviasales): el bitllet, el cobrament, els canvis i l'atenció al client són seus. Spacefly només et mostra opcions i et connecta.",
     "selectPrompt": "Introdueix un origen, una destinació i una data per veure vols.",
     "onlyLastMinute": "Només última hora",
     "sortValue": "Millor opció",

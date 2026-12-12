@@ -62,7 +62,7 @@
   "results": {
     "fallback": "Vi har inga live-priser för den här rutten än. Du kan justera din sökning ovan eller se priserna hos vår partner:",
     "fallbackCta": "Se priser hos vår partner",
-    "partnerNote": "Din biljett och ditt bekräftelsemail utfärdas av vår partner (Aviasales). Om du inte ser det, kontrollera skräpposten.",
+    "partnerNote": "Härefter hanteras bokningen av vår partner (Aviasales): biljetten, betalningen, ändringar och kundsupport är deras. Spacefly visar dig bara alternativ och kopplar dig vidare.",
     "selectPrompt": "Ange en avgångsort, en destination och ett datum för att se flyg.",
     "onlyLastMinute": "Endast last minute",
     "sortValue": "Bästa val",

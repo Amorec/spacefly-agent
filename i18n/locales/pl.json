@@ -62,7 +62,7 @@
   "results": {
     "fallback": "Nie mamy jeszcze cen na żywo dla tej trasy. Możesz dostosować wyszukiwanie powyżej lub zobaczyć ceny u naszego partnera:",
     "fallbackCta": "Zobacz ceny u naszego partnera",
-    "partnerNote": "Bilet i e-mail z potwierdzeniem są wystawiane przez naszego partnera (Aviasales). Jeśli go nie widzisz, sprawdź folder spam.",
+    "partnerNote": "Od tego momentu rezerwacją zajmuje się nasz partner (Aviasales): bilet, płatność, zmiany i obsługa klienta należą do niego. Spacefly jedynie pokazuje opcje i łączy Cię z partnerem.",
     "selectPrompt": "Podaj miejsce wylotu, miejsce przylotu i datę, aby zobaczyć loty.",
     "onlyLastMinute": "Tylko last minute",
     "sortValue": "Najlepszy wybór",

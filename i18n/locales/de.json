@@ -62,7 +62,7 @@
   "results": {
     "fallback": "Wir haben noch keine Live-Preise für diese Route. Sie können Ihre Suche oben anpassen oder die Preise bei unserem Partner ansehen:",
     "fallbackCta": "Preise bei unserem Partner ansehen",
-    "partnerNote": "Ihr Ticket und die Bestätigungs-E-Mail werden von unserem Partner (Aviasales) ausgestellt. Wenn Sie sie nicht sehen, prüfen Sie Ihren Spam-Ordner.",
+    "partnerNote": "Ab hier wird die Buchung von unserem Partner (Aviasales) abgewickelt: Ticket, Zahlung, Änderungen und Kundenservice liegen bei ihm. Spacefly zeigt dir nur Optionen und verbindet dich.",
     "selectPrompt": "Geben Sie einen Abflugort, ein Ziel und ein Datum ein, um Flüge zu sehen.",
     "onlyLastMinute": "Nur Last Minute",
     "sortValue": "Beste Wahl",

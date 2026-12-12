@@ -62,7 +62,7 @@
   "results": {
     "fallback": "Bu rota için henüz canlı fiyatlarımız yok. Yukarıdan aramanızı düzenleyebilir veya fiyatları iş ortağımızda görebilirsiniz:",
     "fallbackCta": "Fiyatları iş ortağımızda gör",
-    "partnerNote": "Biletiniz ve onay e-postanız iş ortağımız (Aviasales) tarafından düzenlenir. Görmüyorsanız spam klasörünüzü kontrol edin.",
+    "partnerNote": "Buradan itibaren rezervasyonu iş ortağımız (Aviasales) yönetir: bilet, ödeme, değişiklikler ve müşteri desteği ona aittir. Spacefly yalnızca seçenekleri gösterir ve sizi bağlar.",
     "selectPrompt": "Uçuşları görmek için kalkış, varış ve bir tarih girin.",
     "onlyLastMinute": "Yalnızca son dakika",
     "sortValue": "En iyi seçenek",
