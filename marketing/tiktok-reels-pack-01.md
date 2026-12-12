@@ -54,24 +54,24 @@
 
 ---
 
-## Reel 3 — "Para los que odiamos los formularios"
-**Ángulo:** dolor concreto (formularios). **Público:** general. **Duración:** ~10-12 s
+## Reel 3 — "El vuelo de Navidad"
+**Ángulo:** gancho navideño (estacional). **Público:** quien vuelve a casa por las fiestas. **Duración:** ~10-12 s
 
 ### ES
-- **Gancho:** Si odias rellenar formularios de vuelos, esto es para ti.
-- **Cuerpo:** Escríbele tu viaje como se lo contarías a un amigo. El agente IA de Spacefly te entiende, encuentra tu ruta y te conecta con las ofertas de su socio.
-- **CTA:** spacefly.io — gratis, link en la bio.
-- **Texto en pantalla:** "Odio los formularios" → "Cuéntaselo, sin más" → "Él encuentra la ruta" → "link en bio"
-- **Caption:** Rellena formularios… o simplemente cuéntale tu viaje a Spacefly. Tú eliges. Link en bio.
-- **Hashtags:** #vuelosbaratos #viajes2026 #ia #tipsdeviaje #spacefly
+- **Gancho (0-2s):** ¿Vuelves a casa por Navidad? No te pases la tarde buscando vuelo.
+- **Cuerpo:** Cuéntale a Spacefly a dónde y cuándo ("a Madrid, el 23 de diciembre") y te encuentra la ruta. Luego te lleva a las ofertas de su socio para que reserves. Sin formularios, sin volverte loco.
+- **CTA:** Gratis. Link en la bio → spacefly.io
+- **Texto en pantalla:** "Vuelos de Navidad" → "Cuéntaselo en una frase" → "Encuentra tu ruta" → "Tú reservas en el socio" → "link en bio"
+- **Caption:** Vuelve a casa por Navidad sin perder la tarde. Dile a Spacefly adónde y cuándo y te lleva a las ofertas. Link en bio 🎄✈️
+- **Hashtags:** #Navidad #vuelosnavidad #volveracasa #viajes #spacefly
 
 ### EN
-- **Hook:** If you hate filling in flight forms, this is for you.
-- **Body:** Type your trip like you'd tell a friend. Spacefly's AI agent understands you, finds your route and connects you with the offers on its partner.
-- **CTA:** spacefly.io — free, link in bio.
-- **On-screen:** "I hate forms" → "Just tell it" → "It finds your route" → "link in bio"
-- **Caption:** Fill in forms… or just tell Spacefly about your trip. Your call. Link in bio.
-- **Hashtags:** #cheapflights #travel2026 #aitravel #traveltips #spacefly
+- **Hook (0-2s):** Going home for Christmas? Don't spend the whole evening hunting for flights.
+- **Body:** Tell Spacefly where and when ("to Madrid, on the 23rd") and it finds your route. Then it takes you to the offers on its partner so you can book. No forms, no stress.
+- **CTA:** Free. Link in bio → spacefly.io
+- **On-screen:** "Christmas flights" → "Tell it in one sentence" → "It finds your route" → "You book on the partner" → "link in bio"
+- **Caption:** Get home for Christmas without losing your evening. Tell Spacefly where and when and it takes you to the offers. Link in bio 🎄✈️
+- **Hashtags:** #christmas #christmasflights #goinghome #travel #spacefly
 
 ---
 
@@ -93,14 +93,14 @@
 |-----|-------|--------|---------------|----------|
 | Lunes | Reel 1 — El agente que te entiende | ES | Roma en mayo | Arrancar la semana con ángulo novedad |
 | Miércoles | Reel 2 — Se acabó abrir 10 pestañas | ES | Lisboa | Golpear el dolor del tiempo |
-| Viernes | Reel 3 — Odiamos los formularios | ES | Nueva York | Ángulo dolor, fin de semana |
+| Viernes | Reel 3 — El vuelo de Navidad | ES | Madrid el 23 dic | Ángulo navideño, fin de semana |
 | Sábado | Reel 1 — The AI that gets you | EN | Rome in May | Testear el público EN |
 
 ### Semana 2
 | Día | Pieza | Idioma | Ruta del copy | Objetivo |
 |-----|-------|--------|---------------|----------|
 | Lunes | Reel 2 — 10 tabs is over | EN | Lisbon | Ahorro de tiempo en EN |
-| Miércoles | Reel 3 — I hate forms | EN | New York | Dolor en EN |
+| Miércoles | Reel 3 — Christmas flight | EN | Madrid on Dec 23 | Navideño en EN |
 | Viernes | Mejor reel de S1 (nº 1 en retención) | ES | **Ruta nueva** | Doblar sobre el ganador |
 | Domingo | Mejor reel de S1 (nº 1 en retención) | EN | **Ruta nueva** | Exportar el ganador a EN |
 
