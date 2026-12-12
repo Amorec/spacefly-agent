@@ -13,13 +13,13 @@
     "language": "Limbă"
   },
   "footer": {
-    "notice": "Prețuri demonstrative până când este conectat un furnizor real de date.",
+    "notice": "Prețurile și disponibilitatea sunt afișate de partenerul nostru la rezervare.",
     "help": "Ajutor"
   },
   "home": {
     "title": "Găsește zboruri ieftine și",
     "titleHighlight": "oferte last minute",
-    "subtitle": "Comparăm cele mai bune tarife și îți arătăm mai întâi plecările cele mai ieftine și cele mai urgente.",
+    "subtitle": "Caută după rută sau spune-i pur și simplu agentului: te ducem direct la ofertele partenerului nostru.",
     "dealsTitle": "Oferte last minute",
     "dealsBadge": "Plecări viitoare",
     "popularTitle": "Destinații populare",
@@ -28,14 +28,14 @@
     "direct": "Direct",
     "view": "Vezi",
     "benefitsTitle": "De ce Spacefly?",
-    "benefit1Title": "Compară în câteva secunde",
-    "benefit1Text": "Căutăm printre sute de zboruri și îți arătăm mai întâi pe cele mai ieftine.",
+    "benefit1Title": "Găsește în câteva secunde",
+    "benefit1Text": "Spune-ne unde vrei să mergi și te ducem direct la ofertele partenerului nostru.",
     "benefit2Title": "Un agent care te înțelege",
-    "benefit2Text": "Povestește-i despre călătoria ta în propriile cuvinte și el găsește cele mai bune opțiuni.",
+    "benefit2Text": "Descrie-ți călătoria în propriile cuvinte, fără formulare. Îți găsește ruta și îți arată unde să rezervi.",
     "benefit3Title": "Gratuit pentru tine",
-    "benefit3Text": "Căutarea și compararea nu te costă nimic. Plătești prețul companiei aeriene.",
+    "benefit3Text": "Căutarea nu te costă nimic. Plătești prețul companiei aeriene.",
     "agentCtaTitle": "Preferi ca un agent să ți-l caute?",
-    "agentCtaText": "Spune-i unde vrei să mergi și când, iar agentul nostru AI îți pregătește cele mai bune opțiuni.",
+    "agentCtaText": "Spune-i unde vrei să mergi și când, iar agentul nostru AI îți găsește ruta și te conectează la ofertele partenerului nostru.",
     "agentCtaButton": "Vorbește cu agentul"
   },
   "form": {

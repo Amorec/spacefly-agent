@@ -13,13 +13,13 @@
     "language": "Idioma"
   },
   "footer": {
-    "notice": "Preços de demonstração enquanto não estiver ligado um fornecedor de dados real.",
+    "notice": "Os preços e a disponibilidade são mostrados pelo nosso parceiro ao reservar.",
     "help": "Ajuda"
   },
   "home": {
     "title": "Encontre voos baratos e",
     "titleHighlight": "promoções de última hora",
-    "subtitle": "Comparamos as melhores tarifas e mostramos-lhe primeiro as partidas mais baratas e mais urgentes.",
+    "subtitle": "Pesquise por rota ou diga simplesmente ao agente: levamos-lhe diretamente às ofertas do nosso parceiro.",
     "dealsTitle": "Promoções de última hora",
     "dealsBadge": "Próximas partidas",
     "popularTitle": "Destinos populares",
@@ -28,14 +28,14 @@
     "direct": "Direto",
     "view": "Ver",
     "benefitsTitle": "Porquê a Spacefly?",
-    "benefit1Title": "Compara em segundos",
-    "benefit1Text": "Procuramos entre centenas de voos e mostramos-lhe primeiro os mais baratos.",
+    "benefit1Title": "Encontre em segundos",
+    "benefit1Text": "Diga-nos para onde quer ir e levamos-lhe diretamente às ofertas do nosso parceiro.",
     "benefit2Title": "Um agente que o compreende",
-    "benefit2Text": "Conte-lhe a sua viagem com as suas palavras e ele encontra as melhores opções.",
+    "benefit2Text": "Descreva a sua viagem com as suas palavras, sem formulários. Encontra a sua rota e mostra-lhe onde reservar.",
     "benefit3Title": "Grátis para si",
-    "benefit3Text": "Procurar e comparar não lhe custa nada. Paga o preço da companhia aérea.",
+    "benefit3Text": "Pesquisar não lhe custa nada. Paga o preço da companhia aérea.",
     "agentCtaTitle": "Prefere que um agente o encontre por si?",
-    "agentCtaText": "Diga para onde quer ir e quando, e o nosso agente de IA prepara-lhe as melhores opções.",
+    "agentCtaText": "Diga para onde quer ir e quando, e o nosso agente de IA encontra a sua rota e liga-lhe às ofertas do nosso parceiro.",
     "agentCtaButton": "Falar com o agente"
   },
   "form": {

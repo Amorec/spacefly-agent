@@ -13,13 +13,13 @@
     "language": "Sprache"
   },
   "footer": {
-    "notice": "Demopreise, solange kein echter Datenanbieter verbunden ist.",
+    "notice": "Preise und Verfügbarkeit zeigt unser Partner bei der Buchung.",
     "help": "Hilfe"
   },
   "home": {
     "title": "Finden Sie günstige Flüge und",
     "titleHighlight": "Last-Minute-Angebote",
-    "subtitle": "Wir vergleichen die besten Tarife und zeigen Ihnen zuerst die günstigsten und dringendsten Abflüge.",
+    "subtitle": "Suchen Sie nach Route oder sagen Sie es einfach dem Agenten: Wir bringen Sie direkt zu den Angeboten unseres Partners.",
     "dealsTitle": "Last-Minute-Angebote",
     "dealsBadge": "Kommende Abflüge",
     "popularTitle": "Beliebte Reiseziele",
@@ -28,14 +28,14 @@
     "direct": "Direkt",
     "view": "Ansehen",
     "benefitsTitle": "Warum Spacefly?",
-    "benefit1Title": "In Sekunden vergleichen",
-    "benefit1Text": "Wir durchsuchen Hunderte von Flügen und zeigen Ihnen zuerst die günstigsten.",
+    "benefit1Title": "In Sekunden finden",
+    "benefit1Text": "Sagen Sie uns, wohin Sie möchten, und wir bringen Sie direkt zu den Angeboten unseres Partners.",
     "benefit2Title": "Ein Agent, der Sie versteht",
-    "benefit2Text": "Erzählen Sie ihm von Ihrer Reise in Ihren eigenen Worten, und er findet die besten Optionen.",
+    "benefit2Text": "Beschreiben Sie Ihre Reise in Ihren eigenen Worten, ganz ohne Formulare. Er findet Ihre Route und zeigt Ihnen, wo Sie buchen können.",
     "benefit3Title": "Für Sie kostenlos",
-    "benefit3Text": "Suchen und Vergleichen kostet Sie nichts. Sie zahlen den Preis der Fluggesellschaft.",
+    "benefit3Text": "Die Suche kostet Sie nichts. Sie zahlen den Preis der Fluggesellschaft.",
     "agentCtaTitle": "Soll ein Agent lieber für Sie suchen?",
-    "agentCtaText": "Sagen Sie ihm, wohin und wann Sie reisen möchten, und unser KI-Agent bereitet Ihnen die besten Optionen vor.",
+    "agentCtaText": "Sagen Sie ihm, wohin und wann Sie reisen möchten, und unser KI-Agent findet Ihre Route und verbindet Sie mit den Angeboten unseres Partners.",
     "agentCtaButton": "Mit dem Agenten sprechen"
   },
   "form": {

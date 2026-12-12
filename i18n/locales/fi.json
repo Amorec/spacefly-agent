@@ -13,13 +13,13 @@
     "language": "Kieli"
   },
   "footer": {
-    "notice": "Demohinnat, kunnes todellinen tietolähde on yhdistetty.",
+    "notice": "Hinnat ja saatavuuden näyttää kumppanimme varauksen yhteydessä.",
     "help": "Ohje"
   },
   "home": {
     "title": "Löydä edulliset lennot ja",
     "titleHighlight": "last minute -tarjoukset",
-    "subtitle": "Vertailemme parhaat hinnat ja näytämme sinulle ensin edullisimmat ja kiireellisimmät lähdöt.",
+    "subtitle": "Etsi reitin mukaan tai kerro se vain agentille: viemme sinut suoraan kumppanimme tarjouksiin.",
     "dealsTitle": "Last minute -tarjoukset",
     "dealsBadge": "Tulevat lähdöt",
     "popularTitle": "Suositut kohteet",
@@ -28,14 +28,14 @@
     "direct": "Suora",
     "view": "Näytä",
     "benefitsTitle": "Miksi Spacefly?",
-    "benefit1Title": "Vertaa sekunneissa",
-    "benefit1Text": "Etsimme satojen lentojen joukosta ja näytämme sinulle ensin edullisimmat.",
+    "benefit1Title": "Löydä sekunneissa",
+    "benefit1Text": "Kerro, minne haluat mennä, niin viemme sinut suoraan kumppanimme tarjouksiin.",
     "benefit2Title": "Agentti, joka ymmärtää sinua",
-    "benefit2Text": "Kerro matkastasi omin sanoin, niin se löytää parhaat vaihtoehdot.",
+    "benefit2Text": "Kuvaile matkasi omin sanoin ilman lomakkeita. Se löytää reittisi ja näyttää, mistä voit varata.",
     "benefit3Title": "Ilmaista sinulle",
-    "benefit3Text": "Etsiminen ja vertailu ei maksa sinulle mitään. Maksat lentoyhtiön hinnan.",
+    "benefit3Text": "Etsiminen ei maksa sinulle mitään. Maksat lentoyhtiön hinnan.",
     "agentCtaTitle": "Haluaisitko, että agentti etsii sen puolestasi?",
-    "agentCtaText": "Kerro minne ja milloin haluat matkustaa, niin tekoälyagenttimme valmistelee sinulle parhaat vaihtoehdot.",
+    "agentCtaText": "Kerro minne ja milloin haluat matkustaa, niin tekoälyagenttimme löytää reittisi ja vie sinut kumppanimme tarjouksiin.",
     "agentCtaButton": "Keskustele agentin kanssa"
   },
   "form": {

@@ -13,13 +13,13 @@
     "language": "Język"
   },
   "footer": {
-    "notice": "Ceny demonstracyjne, dopóki nie jest podłączony prawdziwy dostawca danych.",
+    "notice": "Ceny i dostępność pokazuje nasz partner przy rezerwacji.",
     "help": "Pomoc"
   },
   "home": {
     "title": "Znajdź tanie loty i",
     "titleHighlight": "oferty last minute",
-    "subtitle": "Porównujemy najlepsze taryfy i pokazujemy najpierw najtańsze oraz najbardziej pilne odloty.",
+    "subtitle": "Szukaj według trasy lub po prostu powiedz agentowi: prowadzimy cię prosto do ofert naszego partnera.",
     "dealsTitle": "Oferty last minute",
     "dealsBadge": "Najbliższe odloty",
     "popularTitle": "Popularne kierunki",
@@ -28,14 +28,14 @@
     "direct": "Bezpośredni",
     "view": "Zobacz",
     "benefitsTitle": "Dlaczego Spacefly?",
-    "benefit1Title": "Porównuj w sekundach",
-    "benefit1Text": "Przeszukujemy setki lotów i pokazujemy najpierw najtańsze.",
+    "benefit1Title": "Znajdź w kilka sekund",
+    "benefit1Text": "Powiedz nam, dokąd chcesz lecieć, a my prowadzimy cię prosto do ofert naszego partnera.",
     "benefit2Title": "Agent, który cię rozumie",
-    "benefit2Text": "Opowiedz mu o swojej podróży własnymi słowami, a znajdzie najlepsze opcje.",
+    "benefit2Text": "Opisz swoją podróż własnymi słowami, bez formularzy. Znajduje twoją trasę i pokazuje, gdzie zarezerwować.",
     "benefit3Title": "Bezpłatnie dla ciebie",
-    "benefit3Text": "Wyszukiwanie i porównywanie nic cię nie kosztuje. Płacisz cenę linii lotniczej.",
+    "benefit3Text": "Wyszukiwanie nic cię nie kosztuje. Płacisz cenę linii lotniczej.",
     "agentCtaTitle": "Wolisz, żeby znalazł to dla ciebie agent?",
-    "agentCtaText": "Powiedz mu, dokąd i kiedy chcesz lecieć, a nasz agent AI przygotuje dla ciebie najlepsze opcje.",
+    "agentCtaText": "Powiedz mu, dokąd i kiedy chcesz lecieć, a nasz agent AI znajdzie twoją trasę i połączy cię z ofertami naszego partnera.",
     "agentCtaButton": "Porozmawiaj z agentem"
   },
   "form": {

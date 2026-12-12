@@ -13,13 +13,13 @@
     "language": "Jazyk"
   },
   "footer": {
-    "notice": "Demo ceny, dokud není připojen skutečný poskytovatel dat.",
+    "notice": "Ceny a dostupnost zobrazuje náš partner při rezervaci.",
     "help": "Nápověda"
   },
   "home": {
     "title": "Najděte levné letenky a",
     "titleHighlight": "last minute nabídky",
-    "subtitle": "Porovnáváme nejlepší ceny a jako první vám ukážeme ty nejlevnější a nejnaléhavější odlety.",
+    "subtitle": "Hledejte podle trasy, nebo to prostě řekněte agentovi: dovedeme vás přímo k nabídkám našeho partnera.",
     "dealsTitle": "Last minute nabídky",
     "dealsBadge": "Nadcházející odlety",
     "popularTitle": "Oblíbené destinace",
@@ -28,14 +28,14 @@
     "direct": "Přímý",
     "view": "Zobrazit",
     "benefitsTitle": "Proč Spacefly?",
-    "benefit1Title": "Porovnávejte v sekundách",
-    "benefit1Text": "Prohledáváme stovky letů a jako první vám ukážeme ty nejlevnější.",
+    "benefit1Title": "Najděte za pár sekund",
+    "benefit1Text": "Řekněte nám, kam chcete letět, a dovedeme vás přímo k nabídkám našeho partnera.",
     "benefit2Title": "Agent, který vám rozumí",
-    "benefit2Text": "Řekněte mu o své cestě vlastními slovy a on najde nejlepší možnosti.",
+    "benefit2Text": "Popište svou cestu vlastními slovy, bez formulářů. Najde vaši trasu a ukáže, kde rezervovat.",
     "benefit3Title": "Zdarma pro vás",
-    "benefit3Text": "Hledání a porovnávání vás nic nestojí. Platíte cenu letecké společnosti.",
+    "benefit3Text": "Hledání vás nic nestojí. Platíte cenu letecké společnosti.",
     "agentCtaTitle": "Chcete raději, aby vám to našel agent?",
-    "agentCtaText": "Řekněte mu, kam a kdy chcete letět, a náš AI agent vám připraví nejlepší možnosti.",
+    "agentCtaText": "Řekněte mu, kam a kdy chcete letět, a náš AI agent najde vaši trasu a propojí vás s nabídkami našeho partnera.",
     "agentCtaButton": "Mluvit s agentem"
   },
   "form": {

@@ -13,13 +13,13 @@
     "language": "Taal"
   },
   "footer": {
-    "notice": "Demoprijzen zolang er geen echte dataprovider is aangesloten.",
+    "notice": "Prijzen en beschikbaarheid worden door onze partner getoond bij het boeken.",
     "help": "Help"
   },
   "home": {
     "title": "Vind goedkope vluchten en",
     "titleHighlight": "last minute aanbiedingen",
-    "subtitle": "We vergelijken de beste tarieven en tonen je eerst de goedkoopste en de meest dringende vertrekken.",
+    "subtitle": "Zoek op route of vertel het gewoon aan de agent: we brengen je direct naar de aanbiedingen van onze partner.",
     "dealsTitle": "Last minute aanbiedingen",
     "dealsBadge": "Aankomende vertrekken",
     "popularTitle": "Populaire bestemmingen",
@@ -28,14 +28,14 @@
     "direct": "Direct",
     "view": "Bekijken",
     "benefitsTitle": "Waarom Spacefly?",
-    "benefit1Title": "Vergelijk in seconden",
-    "benefit1Text": "We zoeken in honderden vluchten en tonen je eerst de goedkoopste.",
+    "benefit1Title": "Vind het in seconden",
+    "benefit1Text": "Vertel ons waar je naartoe wilt en we brengen je direct naar de aanbiedingen van onze partner.",
     "benefit2Title": "Een agent die je begrijpt",
-    "benefit2Text": "Vertel hem over je reis in je eigen woorden en hij vindt de beste opties.",
+    "benefit2Text": "Beschrijf je reis in je eigen woorden, zonder formulieren. Hij vindt je route en laat zien waar je kunt boeken.",
     "benefit3Title": "Gratis voor jou",
-    "benefit3Text": "Zoeken en vergelijken kost je niets. Je betaalt de prijs van de luchtvaartmaatschappij.",
+    "benefit3Text": "Zoeken kost je niets. Je betaalt de prijs van de luchtvaartmaatschappij.",
     "agentCtaTitle": "Laat je het liever door een agent zoeken?",
-    "agentCtaText": "Vertel waar en wanneer je naartoe wilt, en onze AI-agent bereidt de beste opties voor je voor.",
+    "agentCtaText": "Vertel waar en wanneer je naartoe wilt, en onze AI-agent vindt je route en brengt je naar de aanbiedingen van onze partner.",
     "agentCtaButton": "Praat met de agent"
   },
   "form": {

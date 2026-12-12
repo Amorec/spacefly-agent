@@ -13,13 +13,13 @@
     "language": "Dil"
   },
   "footer": {
-    "notice": "Gerçek bir veri sağlayıcı bağlanana kadar gösterilen demo fiyatlar.",
+    "notice": "Fiyatlar ve müsaitlik, rezervasyon sırasında iş ortağımız tarafından gösterilir.",
     "help": "Yardım"
   },
   "home": {
     "title": "Ucuz uçuşlar bulun ve",
     "titleHighlight": "son dakika fırsatları",
-    "subtitle": "En iyi fiyatları karşılaştırır, size önce en ucuz ve en acil kalkışları gösteririz.",
+    "subtitle": "Rotaya göre arayın ya da doğrudan acentaya söyleyin: sizi iş ortağımızın tekliflerine yönlendiririz.",
     "dealsTitle": "Son dakika fırsatları",
     "dealsBadge": "Yaklaşan kalkışlar",
     "popularTitle": "Popüler destinasyonlar",
@@ -28,14 +28,14 @@
     "direct": "Direkt",
     "view": "Görüntüle",
     "benefitsTitle": "Neden Spacefly?",
-    "benefit1Title": "Saniyeler içinde karşılaştırın",
-    "benefit1Text": "Yüzlerce uçuş arasında arama yapıp önce en ucuzlarını gösteririz.",
+    "benefit1Title": "Saniyeler içinde bulun",
+    "benefit1Text": "Nereye gitmek istediğinizi söyleyin, sizi doğrudan iş ortağımızın tekliflerine yönlendiririz.",
     "benefit2Title": "Sizi anlayan bir acenta",
-    "benefit2Text": "Seyahatinizi kendi kelimelerinizle anlatın, en iyi seçenekleri bulsun.",
+    "benefit2Text": "Seyahatinizi kendi kelimelerinizle anlatın, form doldurmanıza gerek yok. Rotanızı bulur ve nereden rezervasyon yapacağınızı gösterir.",
     "benefit3Title": "Sizin için ücretsiz",
-    "benefit3Text": "Arama ve karşılaştırma size hiçbir şeye mal olmaz. Havayolunun fiyatını ödersiniz.",
+    "benefit3Text": "Arama size hiçbir şeye mal olmaz. Havayolunun fiyatını ödersiniz.",
     "agentCtaTitle": "Sizin için bir acentanın aramasını tercih eder misiniz?",
-    "agentCtaText": "Nereye ve ne zaman gitmek istediğinizi söyleyin, yapay zekâ acentamız sizin için en iyi seçenekleri hazırlasın.",
+    "agentCtaText": "Nereye ve ne zaman gitmek istediğinizi söyleyin, yapay zekâ acentamız rotanızı bulur ve sizi iş ortağımızın teklifleriyle buluşturur.",
     "agentCtaButton": "Acentayla konuşun"
   },
   "form": {

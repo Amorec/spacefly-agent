@@ -13,13 +13,13 @@
     "language": "Langue"
   },
   "footer": {
-    "notice": "Prix de démonstration tant qu'aucun fournisseur de données réel n'est connecté.",
+    "notice": "Les prix et la disponibilité sont affichés par notre partenaire lors de la réservation.",
     "help": "Aide"
   },
   "home": {
     "title": "Trouvez des vols pas chers et",
     "titleHighlight": "des offres de dernière minute",
-    "subtitle": "Nous comparons les meilleurs tarifs et vous montrons d'abord les départs les moins chers et les plus urgents.",
+    "subtitle": "Cherchez par itinéraire ou dites-le simplement à l'agent : nous vous emmenons directement vers les offres de notre partenaire.",
     "dealsTitle": "Offres de dernière minute",
     "dealsBadge": "Départs à venir",
     "popularTitle": "Destinations populaires",
@@ -28,14 +28,14 @@
     "direct": "Direct",
     "view": "Voir",
     "benefitsTitle": "Pourquoi Spacefly ?",
-    "benefit1Title": "Comparez en quelques secondes",
-    "benefit1Text": "Nous cherchons parmi des centaines de vols et vous montrons d'abord les moins chers.",
+    "benefit1Title": "Trouvez en quelques secondes",
+    "benefit1Text": "Dites-nous où vous voulez aller et nous vous emmenons directement vers les offres de notre partenaire.",
     "benefit2Title": "Un agent qui vous comprend",
-    "benefit2Text": "Racontez-lui votre voyage avec vos propres mots et il trouve les meilleures options.",
+    "benefit2Text": "Décrivez votre voyage avec vos propres mots, sans formulaires. Il trouve votre itinéraire et vous montre où réserver.",
     "benefit3Title": "Gratuit pour vous",
-    "benefit3Text": "Chercher et comparer ne vous coûte rien. Vous payez le prix de la compagnie aérienne.",
+    "benefit3Text": "La recherche ne vous coûte rien. Vous payez le prix de la compagnie aérienne.",
     "agentCtaTitle": "Vous préférez qu'un agent le trouve pour vous ?",
-    "agentCtaText": "Dites-lui où vous voulez aller et quand, et notre agent IA vous prépare les meilleures options.",
+    "agentCtaText": "Dites-lui où vous voulez aller et quand, et notre agent IA trouve votre itinéraire et vous connecte aux offres de notre partenaire.",
     "agentCtaButton": "Parler à l'agent"
   },
   "form": {

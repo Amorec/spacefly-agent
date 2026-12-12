@@ -13,13 +13,13 @@
     "language": "Språk"
   },
   "footer": {
-    "notice": "Demopriser så länge ingen riktig dataleverantör är ansluten.",
+    "notice": "Priser och tillgänglighet visas av vår partner vid bokning.",
     "help": "Hjälp"
   },
   "home": {
     "title": "Hitta billiga flyg och",
     "titleHighlight": "last minute-erbjudanden",
-    "subtitle": "Vi jämför de bästa priserna och visar de billigaste och mest brådskande avgångarna först.",
+    "subtitle": "Sök på rutt eller berätta bara för agenten: vi tar dig direkt till erbjudandena hos vår partner.",
     "dealsTitle": "Last minute-erbjudanden",
     "dealsBadge": "Kommande avgångar",
     "popularTitle": "Populära destinationer",
@@ -28,14 +28,14 @@
     "direct": "Direkt",
     "view": "Visa",
     "benefitsTitle": "Varför Spacefly?",
-    "benefit1Title": "Jämför på några sekunder",
-    "benefit1Text": "Vi söker bland hundratals flyg och visar de billigaste först.",
+    "benefit1Title": "Hitta på några sekunder",
+    "benefit1Text": "Berätta vart du vill åka och vi tar dig direkt till erbjudandena hos vår partner.",
     "benefit2Title": "En agent som förstår dig",
-    "benefit2Text": "Berätta om din resa med egna ord och den hittar de bästa alternativen.",
+    "benefit2Text": "Beskriv din resa med egna ord, utan formulär. Den hittar din rutt och visar var du kan boka.",
     "benefit3Title": "Gratis för dig",
-    "benefit3Text": "Att söka och jämföra kostar dig inget. Du betalar flygbolagets pris.",
+    "benefit3Text": "Att söka kostar dig inget. Du betalar flygbolagets pris.",
     "agentCtaTitle": "Vill du hellre att en agent hittar det åt dig?",
-    "agentCtaText": "Säg var och när du vill resa, så tar vår AI-agent fram de bästa alternativen.",
+    "agentCtaText": "Säg var och när du vill resa, så hittar vår AI-agent din rutt och kopplar dig till erbjudandena hos vår partner.",
     "agentCtaButton": "Prata med agenten"
   },
   "form": {
