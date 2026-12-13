@@ -89,19 +89,31 @@ function openDeal(deal: Deal) {
 </script>
 
 <template>
-  <div class="mx-auto max-w-6xl px-4 py-10">
-    <section class="mx-auto max-w-3xl text-center">
-      <h1 class="text-3xl font-bold text-slate-100 sm:text-4xl">
-        {{ $t('home.title') }} <span class="text-sky-400">{{ $t('home.titleHighlight') }}</span>
-      </h1>
-      <p class="mt-3 text-slate-400">
-        {{ $t('home.subtitle') }}
-      </p>
+  <div>
+    <!-- Claudia 2025-12-13: portada con imagen de fondo (avión + sol + Navidad). -->
+    <section class="relative isolate overflow-hidden border-b border-slate-800">
+      <img
+        src="/hero-bg.jpg"
+        alt=""
+        class="absolute inset-0 -z-10 h-full w-full object-cover"
+      >
+      <div class="absolute inset-0 -z-10 bg-slate-950/65" />
+      <div class="absolute inset-0 -z-10 bg-gradient-to-t from-slate-950 via-slate-950/40 to-transparent" />
+
+      <div class="mx-auto max-w-3xl px-4 py-16 text-center sm:py-24">
+        <h1 class="text-3xl font-bold text-white drop-shadow-lg sm:text-4xl">
+          {{ $t('home.title') }} <span class="text-sky-300">{{ $t('home.titleHighlight') }}</span>
+        </h1>
+        <p class="mt-3 text-slate-200 drop-shadow">
+          {{ $t('home.subtitle') }}
+        </p>
+      </div>
     </section>
 
-    <section class="mt-8">
-      <FlightSearchForm @submit="onSearch" />
-    </section>
+    <div class="mx-auto max-w-6xl px-4 py-10">
+      <section>
+        <FlightSearchForm @submit="onSearch" />
+      </section>
 
     <!-- Claudia 2025-12-07: bloque de confianza (por qué elegirnos). -->
     <section class="mt-14">
@@ -181,5 +193,6 @@ function openDeal(deal: Deal) {
         </NuxtLink>
       </div>
     </section>
+    </div>
   </div>
 </template>
