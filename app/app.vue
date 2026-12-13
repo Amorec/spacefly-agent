@@ -5,7 +5,7 @@
     <header class="border-b border-slate-800 bg-slate-950/80 backdrop-blur">
       <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-4">
         <NuxtLink to="/" class="flex items-center gap-2 text-lg font-bold text-slate-100">
-          <span class="text-sky-400">✈</span>
+          <img src="/spacefly-logo.png" alt="" class="h-8 w-8 shrink-0 rounded-full">
           {{ $t('app.brand') }}
         </NuxtLink>
         <nav class="flex items-center gap-4 text-sm text-slate-400">

@@ -107,7 +107,14 @@ function goToResults(params: FlightSearchParams) {
 <template>
   <div class="mx-auto flex h-[calc(100vh-9rem)] max-w-3xl flex-col px-4 py-6">
     <div class="mb-4 flex items-center justify-between">
-      <h1 class="text-xl font-semibold text-slate-100">{{ $t('agent.title') }}</h1>
+      <div class="flex items-center gap-3">
+        <img
+          src="/aria-avatar.png"
+          alt="Aria"
+          class="h-11 w-11 shrink-0 rounded-full object-cover ring-1 ring-sky-500/40"
+        >
+        <h1 class="text-xl font-semibold text-slate-100">{{ $t('agent.title') }}</h1>
+      </div>
       <button
         type="button"
         class="rounded-lg border border-slate-700 px-3 py-1.5 text-sm text-slate-300 transition hover:bg-slate-800"
@@ -125,14 +132,25 @@ function goToResults(params: FlightSearchParams) {
         :class="message.role === 'user' ? 'items-end' : 'items-start'"
       >
         <div
-          class="max-w-[85%] whitespace-pre-line rounded-2xl px-4 py-3 text-sm"
-          :class="
-            message.role === 'user'
-              ? 'rounded-br-sm bg-sky-500 font-medium text-slate-950'
-              : 'rounded-bl-sm border border-slate-800 bg-slate-900/70 text-slate-100'
-          "
+          class="flex w-full items-start gap-2"
+          :class="message.role === 'user' ? 'justify-end' : 'justify-start'"
         >
-          {{ message.content }}
+          <img
+            v-if="message.role === 'assistant'"
+            src="/aria-avatar.png"
+            alt="Aria"
+            class="mt-0.5 h-7 w-7 shrink-0 rounded-full object-cover ring-1 ring-sky-500/30"
+          >
+          <div
+            class="max-w-[85%] whitespace-pre-line rounded-2xl px-4 py-3 text-sm"
+            :class="
+              message.role === 'user'
+                ? 'rounded-br-sm bg-sky-500 font-medium text-slate-950'
+                : 'rounded-bl-sm border border-slate-800 bg-slate-900/70 text-slate-100'
+            "
+          >
+            {{ message.content }}
+          </div>
         </div>
 
         <!-- Botones grandes de respuesta rápida -->
@@ -224,9 +242,18 @@ function goToResults(params: FlightSearchParams) {
 
       <div
         v-if="loading"
-        class="w-fit rounded-2xl rounded-bl-sm border border-slate-800 bg-slate-900/70 px-4 py-3 text-sm text-slate-400"
+        class="flex w-full items-start gap-2"
       >
-        {{ $t('agent.searching') }}
+        <img
+          src="/aria-avatar.png"
+          alt="Aria"
+          class="mt-0.5 h-7 w-7 shrink-0 rounded-full object-cover ring-1 ring-sky-500/30"
+        >
+        <div
+          class="w-fit rounded-2xl rounded-bl-sm border border-slate-800 bg-slate-900/70 px-4 py-3 text-sm text-slate-400"
+        >
+          {{ $t('agent.searching') }}
+        </div>
       </div>
     </div>
 
