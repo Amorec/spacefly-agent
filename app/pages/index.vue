@@ -101,6 +101,12 @@ function openDeal(deal: Deal) {
       <div class="absolute inset-0 -z-10 bg-gradient-to-t from-slate-950 via-slate-950/40 to-transparent" />
 
       <div class="mx-auto max-w-3xl px-4 py-16 text-center sm:py-24">
+        <!-- Claudia 2025-12-13: franja navideña (bolas doradas + gorritos) sobre el titular. -->
+        <img
+          src="/xmas-strip.png"
+          alt=""
+          class="mx-auto mb-6 h-auto w-full max-w-xl select-none [-webkit-mask-image:linear-gradient(to_right,transparent,black_7%,black_93%,transparent)] [mask-image:linear-gradient(to_right,transparent,black_7%,black_93%,transparent)]"
+        >
         <h1 class="text-3xl font-bold text-white drop-shadow-lg sm:text-4xl">
           {{ $t('home.title') }} <span class="text-sky-300">{{ $t('home.titleHighlight') }}</span>
         </h1>
