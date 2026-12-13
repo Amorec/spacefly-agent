@@ -34,9 +34,9 @@
     "benefit2Text": "Popište svou cestu vlastními slovy, bez formulářů. Najde vaši trasu a ukáže, kde rezervovat.",
     "benefit3Title": "Zdarma pro vás",
     "benefit3Text": "Hledání vás nic nestojí. Platíte cenu letecké společnosti.",
-    "agentCtaTitle": "Chcete raději, aby vám to našel agent?",
-    "agentCtaText": "Řekněte mu, kam a kdy chcete letět, a náš AI agent najde vaši trasu a propojí vás s nabídkami našeho partnera.",
-    "agentCtaButton": "Mluvit s agentem"
+    "agentCtaTitle": "Chcete raději, aby vám to našla Aria?",
+    "agentCtaText": "Řekněte jí, kam a kdy chcete letět, a Aria najde vaši trasu a propojí vás s nabídkami našeho partnera.",
+    "agentCtaButton": "Mluvit se Aria"
   },
   "form": {
     "origin": "Odkud",
@@ -90,8 +90,8 @@
     "viewOffer": "Zobrazit nabídku"
   },
   "agent": {
-    "title": "Cestovní agent",
-    "intro": "Ahoj! Řekněte mi o své cestě a najdu vám nejlepší letenky. Například: „levné letenky z Madridu do Lisabonu v březnu“.",
+    "title": "Aria, váš cestovní agent",
+    "intro": "Ahoj! Jsem Aria, váš cestovní agent. Řekněte mi o své cestě a dovedu vás k nabídkám našeho partnera. Například: „levné letenky z Madridu do Lisabonu v březnu“.",
     "examples": [
       "Levné letenky z Madridu do Lisabonu",
       "V dubnu chci jet z Barcelony do Říma",

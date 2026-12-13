@@ -34,9 +34,9 @@
     "benefit2Text": "Kuvaile matkasi omin sanoin ilman lomakkeita. Se löytää reittisi ja näyttää, mistä voit varata.",
     "benefit3Title": "Ilmaista sinulle",
     "benefit3Text": "Etsiminen ei maksa sinulle mitään. Maksat lentoyhtiön hinnan.",
-    "agentCtaTitle": "Haluaisitko, että agentti etsii sen puolestasi?",
-    "agentCtaText": "Kerro minne ja milloin haluat matkustaa, niin tekoälyagenttimme löytää reittisi ja vie sinut kumppanimme tarjouksiin.",
-    "agentCtaButton": "Keskustele agentin kanssa"
+    "agentCtaTitle": "Haluaisitko, että Aria etsii sen puolestasi?",
+    "agentCtaText": "Kerro minne ja milloin haluat matkustaa, niin Aria löytää reittisi ja vie sinut kumppanimme tarjouksiin.",
+    "agentCtaButton": "Keskustele Arian kanssa"
   },
   "form": {
     "origin": "Mistä",
@@ -90,8 +90,8 @@
     "viewOffer": "Näytä tarjous"
   },
   "agent": {
-    "title": "Matka-agentti",
-    "intro": "Hei! Kerro matkastasi, niin etsin parhaat lennot. Esimerkiksi: “edulliset lennot Madridista Lissaboniin maaliskuussa”.",
+    "title": "Aria, matka-agenttisi",
+    "intro": "Hei! Olen Aria, matka-agenttisi. Kerro matkastasi, niin vien sinut kumppanimme tarjouksiin. Esimerkiksi: “edulliset lennot Madridista Lissaboniin maaliskuussa”.",
     "examples": [
       "Edulliset lennot Madridista Lissaboniin",
       "Haluan mennä Roomaan huhtikuussa Barcelonasta",

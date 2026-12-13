@@ -34,9 +34,9 @@
     "benefit2Text": "Beschreiben Sie Ihre Reise in Ihren eigenen Worten, ganz ohne Formulare. Er findet Ihre Route und zeigt Ihnen, wo Sie buchen können.",
     "benefit3Title": "Für Sie kostenlos",
     "benefit3Text": "Die Suche kostet Sie nichts. Sie zahlen den Preis der Fluggesellschaft.",
-    "agentCtaTitle": "Soll ein Agent lieber für Sie suchen?",
-    "agentCtaText": "Sagen Sie ihm, wohin und wann Sie reisen möchten, und unser KI-Agent findet Ihre Route und verbindet Sie mit den Angeboten unseres Partners.",
-    "agentCtaButton": "Mit dem Agenten sprechen"
+    "agentCtaTitle": "Soll Aria lieber für Sie suchen?",
+    "agentCtaText": "Sagen Sie ihr, wohin und wann Sie reisen möchten, und Aria findet Ihre Route und verbindet Sie mit den Angeboten unseres Partners.",
+    "agentCtaButton": "Mit Aria sprechen"
   },
   "form": {
     "origin": "Von",
@@ -90,8 +90,8 @@
     "viewOffer": "Angebot ansehen"
   },
   "agent": {
-    "title": "Reiseagent",
-    "intro": "Hallo! Erzählen Sie mir von Ihrer Reise und ich finde die besten Flüge. Zum Beispiel: „günstige Flüge von Madrid nach Lissabon im März“.",
+    "title": "Aria, Ihr Reiseagent",
+    "intro": "Hallo! Ich bin Aria, Ihr Reiseagent. Erzählen Sie mir von Ihrer Reise und ich bringe Sie zu den Angeboten unseres Partners. Zum Beispiel: „günstige Flüge von Madrid nach Lissabon im März“.",
     "examples": [
       "Günstige Flüge von Madrid nach Lissabon",
       "Ich möchte im April von Barcelona nach Rom",

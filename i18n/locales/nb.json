@@ -34,9 +34,9 @@
     "benefit2Text": "Beskriv reisen din med dine egne ord, uten skjemaer. Den finner ruten din og viser deg hvor du kan bestille.",
     "benefit3Title": "Gratis for deg",
     "benefit3Text": "Å søke koster deg ingenting. Du betaler flyselskapets pris.",
-    "agentCtaTitle": "Vil du heller at en agent finner det for deg?",
-    "agentCtaText": "Si hvor og når du vil reise, og vår AI-agent finner ruten din og kobler deg til tilbudene hos partneren vår.",
-    "agentCtaButton": "Snakk med agenten"
+    "agentCtaTitle": "Vil du heller at Aria finner det for deg?",
+    "agentCtaText": "Si hvor og når du vil reise, og Aria finner ruten din og kobler deg til tilbudene hos partneren vår.",
+    "agentCtaButton": "Snakk med Aria"
   },
   "form": {
     "origin": "Fra",
@@ -90,8 +90,8 @@
     "viewOffer": "Se tilbud"
   },
   "agent": {
-    "title": "Reiseagent",
-    "intro": "Hei! Fortell meg om reisen din, så finner jeg de beste flyene. For eksempel: “billige fly fra Madrid til Lisboa i mars”.",
+    "title": "Aria, reiseagenten din",
+    "intro": "Hei! Jeg er Aria, reiseagenten din. Fortell meg om reisen din, så tar jeg deg til tilbudene hos partneren vår. For eksempel: “billige fly fra Madrid til Lisboa i mars”.",
     "examples": [
       "Billige fly fra Madrid til Lisboa",
       "Jeg vil til Roma i april fra Barcelona",

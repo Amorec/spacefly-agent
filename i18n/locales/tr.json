@@ -34,9 +34,9 @@
     "benefit2Text": "Seyahatinizi kendi kelimelerinizle anlatın, form doldurmanıza gerek yok. Rotanızı bulur ve nereden rezervasyon yapacağınızı gösterir.",
     "benefit3Title": "Sizin için ücretsiz",
     "benefit3Text": "Arama size hiçbir şeye mal olmaz. Havayolunun fiyatını ödersiniz.",
-    "agentCtaTitle": "Sizin için bir acentanın aramasını tercih eder misiniz?",
-    "agentCtaText": "Nereye ve ne zaman gitmek istediğinizi söyleyin, yapay zekâ acentamız rotanızı bulur ve sizi iş ortağımızın teklifleriyle buluşturur.",
-    "agentCtaButton": "Acentayla konuşun"
+    "agentCtaTitle": "Sizin için Aria'nın aramasını tercih eder misiniz?",
+    "agentCtaText": "Nereye ve ne zaman gitmek istediğinizi söyleyin, Aria rotanızı bulur ve sizi iş ortağımızın teklifleriyle buluşturur.",
+    "agentCtaButton": "Aria'yla konuşun"
   },
   "form": {
     "origin": "Nereden",
@@ -90,8 +90,8 @@
     "viewOffer": "Teklifi görüntüle"
   },
   "agent": {
-    "title": "Seyahat acentesi",
-    "intro": "Merhaba! Bana seyahatinizden bahsedin, size en iyi uçuşları bulayım. Örneğin: \"Mart ayında Madrid'den Lizbon'a ucuz uçuşlar\".",
+    "title": "Aria, seyahat acenteniz",
+    "intro": "Merhaba! Ben Aria, seyahat acenteniz. Bana seyahatinizden bahsedin, sizi iş ortağımızın tekliflerine yönlendireyim. Örneğin: \"Mart ayında Madrid'den Lizbon'a ucuz uçuşlar\".",
     "examples": [
       "Madrid'den Lizbon'a ucuz uçuşlar",
       "Nisan ayında Barselona'dan Roma'ya gitmek istiyorum",

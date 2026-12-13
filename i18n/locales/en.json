@@ -37,9 +37,9 @@
     "benefit2Text": "Describe your trip in your own words, no forms needed. It finds your route and shows you where to book.",
     "benefit3Title": "Free for you",
     "benefit3Text": "Searching costs you nothing. You pay the airline's price.",
-    "agentCtaTitle": "Rather have an agent find it for you?",
-    "agentCtaText": "Just say where and when, and our AI agent finds your route and connects you with the offers on our partner.",
-    "agentCtaButton": "Talk to the agent"
+    "agentCtaTitle": "Rather have Aria find it for you?",
+    "agentCtaText": "Just say where and when, and Aria finds your route and connects you with the offers on our partner.",
+    "agentCtaButton": "Talk to Aria"
   },
   "form": {
     "origin": "From",
@@ -93,8 +93,8 @@
     "viewOffer": "View offer"
   },
   "agent": {
-    "title": "Travel agent",
-    "intro": "Hi! Tell me about your trip and I'll find the best flights. For example: “cheap flights from Madrid to Lisbon in March”.",
+    "title": "Aria, your travel agent",
+    "intro": "Hi! I'm Aria, your travel agent. Tell me about your trip and I'll take you to the offers on our partner. For example: “cheap flights from Madrid to Lisbon in March”.",
     "examples": [
       "Cheap flights from Madrid to Lisbon",
       "I want to go to Rome in April from Barcelona",

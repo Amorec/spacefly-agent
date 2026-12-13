@@ -37,9 +37,9 @@
     "benefit2Text": "Cuéntale tu viaje con tus palabras, sin formularios. Encuentra tu ruta y te dice dónde reservar.",
     "benefit3Title": "Gratis para ti",
     "benefit3Text": "Buscar no te cuesta nada. Pagas el precio de la aerolínea.",
-    "agentCtaTitle": "¿Prefieres que te lo busque un agente?",
-    "agentCtaText": "Dile a dónde quieres ir y cuándo, y nuestro agente IA encuentra la ruta y te conecta con las ofertas del socio.",
-    "agentCtaButton": "Hablar con el agente"
+    "agentCtaTitle": "¿Prefieres que te lo busque Aria?",
+    "agentCtaText": "Dile a dónde quieres ir y cuándo, y Aria encuentra la ruta y te conecta con las ofertas del socio.",
+    "agentCtaButton": "Hablar con Aria"
   },
   "form": {
     "origin": "Origen",
@@ -93,8 +93,8 @@
     "viewOffer": "Ver oferta"
   },
   "agent": {
-    "title": "Agente de viajes",
-    "intro": "¡Hola! Cuéntame tu viaje y te busco los mejores vuelos. Por ejemplo: «vuelos baratos de Madrid a Lisboa en marzo».",
+    "title": "Aria, tu agente de viajes",
+    "intro": "¡Hola! Soy Aria, tu agente de viajes. Cuéntame tu viaje y te llevo a las ofertas de nuestro socio. Por ejemplo: «vuelos baratos de Madrid a Lisboa en marzo».",
     "examples": [
       "Vuelos baratos de Madrid a Lisboa",
       "Quiero ir a Roma en abril desde Barcelona",

@@ -34,9 +34,9 @@
     "benefit2Text": "Descrie-ți călătoria în propriile cuvinte, fără formulare. Îți găsește ruta și îți arată unde să rezervi.",
     "benefit3Title": "Gratuit pentru tine",
     "benefit3Text": "Căutarea nu te costă nimic. Plătești prețul companiei aeriene.",
-    "agentCtaTitle": "Preferi ca un agent să ți-l caute?",
-    "agentCtaText": "Spune-i unde vrei să mergi și când, iar agentul nostru AI îți găsește ruta și te conectează la ofertele partenerului nostru.",
-    "agentCtaButton": "Vorbește cu agentul"
+    "agentCtaTitle": "Preferi ca Aria să ți-l caute?",
+    "agentCtaText": "Spune-i unde vrei să mergi și când, iar Aria îți găsește ruta și te conectează la ofertele partenerului nostru.",
+    "agentCtaButton": "Vorbește cu Aria"
   },
   "form": {
     "origin": "De la",
@@ -90,8 +90,8 @@
     "viewOffer": "Vezi oferta"
   },
   "agent": {
-    "title": "Agent de călătorie",
-    "intro": "Bună! Povestește-mi despre călătoria ta și îți voi găsi cele mai bune zboruri. De exemplu: „zboruri ieftine de la Madrid la Lisabona în martie”.",
+    "title": "Aria, agentul tău de călătorie",
+    "intro": "Bună! Sunt Aria, agentul tău de călătorie. Povestește-mi despre călătoria ta și te duc la ofertele partenerului nostru. De exemplu: „zboruri ieftine de la Madrid la Lisabona în martie”.",
     "examples": [
       "Zboruri ieftine de la Madrid la Lisabona",
       "Vreau să merg la Roma în aprilie din Barcelona",

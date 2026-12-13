@@ -34,9 +34,9 @@
     "benefit2Text": "Beschrijf je reis in je eigen woorden, zonder formulieren. Hij vindt je route en laat zien waar je kunt boeken.",
     "benefit3Title": "Gratis voor jou",
     "benefit3Text": "Zoeken kost je niets. Je betaalt de prijs van de luchtvaartmaatschappij.",
-    "agentCtaTitle": "Laat je het liever door een agent zoeken?",
-    "agentCtaText": "Vertel waar en wanneer je naartoe wilt, en onze AI-agent vindt je route en brengt je naar de aanbiedingen van onze partner.",
-    "agentCtaButton": "Praat met de agent"
+    "agentCtaTitle": "Laat je het liever door Aria zoeken?",
+    "agentCtaText": "Vertel waar en wanneer je naartoe wilt, en Aria vindt je route en brengt je naar de aanbiedingen van onze partner.",
+    "agentCtaButton": "Praat met Aria"
   },
   "form": {
     "origin": "Van",
@@ -90,8 +90,8 @@
     "viewOffer": "Bekijk aanbod"
   },
   "agent": {
-    "title": "Reisagent",
-    "intro": "Hallo! Vertel me over je reis en ik vind de beste vluchten. Bijvoorbeeld: „goedkope vluchten van Madrid naar Lissabon in maart”.",
+    "title": "Aria, je reisagent",
+    "intro": "Hallo! Ik ben Aria, je reisagent. Vertel me over je reis en ik breng je naar de aanbiedingen van onze partner. Bijvoorbeeld: „goedkope vluchten van Madrid naar Lissabon in maart”.",
     "examples": [
       "Goedkope vluchten van Madrid naar Lissabon",
       "Ik wil in april van Barcelona naar Rome",

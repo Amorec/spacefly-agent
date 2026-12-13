@@ -34,9 +34,9 @@
     "benefit2Text": "Opisz swoją podróż własnymi słowami, bez formularzy. Znajduje twoją trasę i pokazuje, gdzie zarezerwować.",
     "benefit3Title": "Bezpłatnie dla ciebie",
     "benefit3Text": "Wyszukiwanie nic cię nie kosztuje. Płacisz cenę linii lotniczej.",
-    "agentCtaTitle": "Wolisz, żeby znalazł to dla ciebie agent?",
-    "agentCtaText": "Powiedz mu, dokąd i kiedy chcesz lecieć, a nasz agent AI znajdzie twoją trasę i połączy cię z ofertami naszego partnera.",
-    "agentCtaButton": "Porozmawiaj z agentem"
+    "agentCtaTitle": "Wolisz, żeby znalazła to dla ciebie Aria?",
+    "agentCtaText": "Powiedz jej, dokąd i kiedy chcesz lecieć, a Aria znajdzie twoją trasę i połączy cię z ofertami naszego partnera.",
+    "agentCtaButton": "Porozmawiaj z Aria"
   },
   "form": {
     "origin": "Skąd",
@@ -90,8 +90,8 @@
     "viewOffer": "Zobacz ofertę"
   },
   "agent": {
-    "title": "Agent podróży",
-    "intro": "Cześć! Opowiedz mi o swojej podróży, a znajdę najlepsze loty. Na przykład: “tanie loty z Madrytu do Lizbony w marcu”.",
+    "title": "Aria, twój agent podróży",
+    "intro": "Cześć! Jestem Aria, twój agent podróży. Opowiedz mi o swojej podróży, a zaprowadzę cię do ofert naszego partnera. Na przykład: “tanie loty z Madrytu do Lizbony w marcu”.",
     "examples": [
       "Tanie loty z Madrytu do Lizbony",
       "Chcę pojechać do Rzymu w kwietniu z Barcelony",
